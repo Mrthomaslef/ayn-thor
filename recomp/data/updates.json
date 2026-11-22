@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-21T08:00:32+00:00",
- "aynConnected": true,
+ "generatedAt": "2026-11-22T08:30:37+00:00",
+ "aynConnected": false,
  "stats": {
   "recommended": 8,
   "optional": 3,
@@ -36,19 +36,141 @@
       "installedAt": "2026-11-05T22:32:00+00:00",
       "seenAt": "2026-11-21T08:00:23+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
-      "score": 39,
+      "score": 46,
       "top": [
-       "4 GB de RAM: perto de 20 fps no mundo, e o fps cai quando o aparelho esquenta.",
-       "4 GB RAM: close to 20 fps in the world, and fps drops as the device heats up.",
+       "Nothing changes on the POCO F7 Ultra (Adreno 830). I tested a simulated out-of-memory there: the game kept going without freezing, at the same performance.",
+       "O que muda: num Adreno 6xx com 8 GB de RAM ou menos, o Automático agora deixa essa opção desligada, e o jogo trabalha com cópias. A tela inicial avisa isso embaixo da opção. Com cópias, o mesmo aparel…",
        "4 GB de RAM: perto de 20 fps no mundo, e o fps cai quando o aparelho esquenta."
       ]
      },
-     "latest": "v0.4.9-beta",
-     "latestDate": "2026-11-21T04:30:22Z",
+     "latest": "v0.4.11-beta",
+     "latestDate": "2026-11-21T23:30:59Z",
      "basis": "version",
      "releases": [
+      {
+       "tag": "v0.4.11-beta",
+       "name": "BOTWRecompAndroid 0.4.11 (beta 43): o jogo não fecha mais por falta de memória no Adreno 640",
+       "date": "2026-11-21T23:30:59Z",
+       "pre": true,
+       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.4.11-beta",
+       "highlights": [
+        {
+         "text": "Nothing changes on the POCO F7 Ultra (Adreno 830). I tested a simulated out-of-memory there: the game kept going without freezing, at the same performance.",
+         "tags": [
+          "perf",
+          "fix",
+          "android"
+         ]
+        },
+        {
+         "text": "O que muda: num Adreno 6xx com 8 GB de RAM ou menos, o Automático agora deixa essa opção desligada, e o jogo trabalha com cópias. A tela inicial avisa isso embaixo da opção. Com cópias, o mesmo aparel…",
+         "tags": [
+          "perf",
+          "android"
+         ]
+        },
+        {
+         "text": "4 GB de RAM: perto de 20 fps no mundo, e o fps cai quando o aparelho esquenta.",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "4 GB RAM: close to 20 fps in the world, and fps drops as the device heats up.",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "A causa: no Turnip, a opção Memória do jogo na GPU (Turnip) no Automático coloca os ~3,1 GB da memória do jogo direto na GPU. Num aparelho com 8 GB, isso deixava pouca memória para o próprio driver.",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "No POCO F7 Ultra (Adreno 830) nada muda. Testei lá a falta de memória simulada: o jogo continuou sem travar e com o mesmo desempenho.",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Quem tem um Adreno 6xx com 8 GB: jogue como antes e conte se o jogo ainda fecha. Se fechar, mande o botwrecomp-log-previous.txt (Configurações Arquivos).",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "The cause: on Turnip, Game memory on the GPU (Turnip) on Automatic puts the game's ~3.1 GB of memory straight on the GPU. On an 8 GB device, that left little memory for the driver itself.",
+         "tags": [
+          "android"
+         ]
+        }
+       ],
+       "more": 14
+      },
+      {
+       "tag": "v0.4.10-beta",
+       "name": "BOTWRecompAndroid 0.4.10 (beta 42): uma correção para o travamento na Mali",
+       "date": "2026-11-21T15:06:56Z",
+       "pre": true,
+       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.4.10-beta",
+       "highlights": [
+        {
+         "text": "On the POCO F7 Ultra (Turnip) the game's memory lives on the GPU and nothing is copied back, which is why it never froze there. Also tested there in copy mode, with no performance cost.",
+         "tags": [
+          "perf",
+          "android"
+         ]
+        },
+        {
+         "text": "4 GB de RAM: perto de 20 fps no mundo, e o fps cai quando o aparelho esquenta.",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "4 GB RAM: close to 20 fps in the world, and fps drops as the device heats up.",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Adreno 640 com 8 GB: \"Memória do jogo na GPU (Turnip)\" no Automático pode esgotar a memória do driver e fechar o jogo depois de alguns minutos (520). Desligue em Configurações Prelaunch Compatibilidad…",
+         "tags": [
+          "compat",
+          "android"
+         ]
+        },
+        {
+         "text": "Adreno 640 with 8 GB: \"Game memory on the GPU (Turnip)\" on Automatic can exhaust the driver's memory and close the game after a few minutes (520). Turn it off in Settings Prelaunch Driver compatibilit…",
+         "tags": [
+          "compat",
+          "android"
+         ]
+        },
+        {
+         "text": "No POCO F7 Ultra (Turnip) a memória do jogo fica na própria GPU e nada volta, por isso ele nunca travou. Testada lá também no modo cópia, sem perda de desempenho.",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "The fix: only what the GPU changed goes back, word by word, and each word is written only if the game hasn't changed it meanwhile. The game's write is never lost.",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "The Switch-style core turns option stays in Settings, but it didn't help with this freeze: you can leave it off.",
+         "tags": [
+          "fix"
+         ]
+        }
+       ],
+       "more": 14
+      },
       {
        "tag": "v0.4.9-beta",
        "name": "BOTWRecompAndroid 0.4.9 (beta 41): uma opção contra o travamento, e telas mais quadradas",
@@ -289,129 +411,12 @@
         }
        ],
        "more": 32
-      },
-      {
-       "tag": "v0.4.5-beta",
-       "name": "BOTWRecompAndroid 0.4.5 (beta 37): menos memória presa e melhorias vindas do TOTK",
-       "date": "2026-11-16T18:47:36Z",
-       "pre": true,
-       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.4.5-beta",
-       "highlights": [
-        {
-         "text": "4 GB de RAM: perto de 20 fps no mundo, mas ainda abaixo disso na média, e o fps cai quando o aparelho esquenta.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "4 GB RAM: close to 20 fps in the world, but still below that on average, and fps drops as the device heats up.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "Shaders sem uso liberados na Mali e nas outras GPUs não Adreno (450): os shaders nunca eram liberados durante o jogo (1513 vivos depois de 30 min, quando uma Mali-G720 fechou no limite de memória do A…",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "Modo Nativo nos MediaTek (Dimensity): o contador de tempo desses aparelhos corre a 13 MHz, não aos 19,2 MHz do Switch, então no modo Nativo todo intervalo que o jogo media saía com 68% da duração. Ago…",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "FSR 1 mais leve: a análise de bordas é feita uma vez, e onde não há borda vira um filtro simples (no TOTK: 1,00 para 0,50 ms no Adreno 830). Não foi exercitado aqui, então se o FSR 1 der algum problem…",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "Unused shaders freed on Mali and other non-Adreno GPUs (450): shaders were never freed during play (1513 alive after 30 min, when a Mali-G720 closed at Android's memory limit). Now, past 1000, the one…",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "Native Mode on MediaTek (Dimensity): these phones' time counter runs at 13 MHz, not the Switch's 19.2 MHz, so in Native Mode every span the game timed came out at 68% of its length. Counter reads are …",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "Lighter FSR 1: edges are analysed once, and where there is no edge it becomes a simple filter (in TOTK: 1.00 to 0.50 ms on the Adreno 830). It wasn't exercised here, so if FSR 1 shows any image proble…",
-         "tags": [
-          "android"
-         ]
-        }
-       ],
-       "more": 26
-      },
-      {
-       "tag": "v0.4.4-beta",
-       "name": "BOTWRecompAndroid 0.4.4 (beta 36): sem queda de fps depois dos menus",
-       "date": "2026-11-15T23:51:58Z",
-       "pre": true,
-       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.4.4-beta",
-       "highlights": [
-        {
-         "text": "4 GB de RAM: perto de 20 fps no mundo, mas ainda abaixo disso na média, e o fps cai quando o aparelho esquenta.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "4 GB RAM: close to 20 fps in the world, but still below that on average, and fps drops as the device heats up.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "New button: Video Frame generation Import Lossless.dll picks the file with Android's file picker and keeps a copy in the app's own files, which it can always read.",
-         "tags": [
-          "android",
-          "controller"
-         ]
-        },
-        {
-         "text": "Preso em 20 fps depois de um engasgo: um engasgo isolado (save, menu, shaders compilando) não leva mais o jogo para 20 fps. E, se ele estiver em 20 fps, tenta voltar a 30 a cada poucos segundos, em ve…",
-         "tags": [
-          "save"
-         ]
-        },
-        {
-         "text": "Geração de quadros: \"no Lossless.dll\" com o arquivo no lugar certo (437, 385): o Android mostra o arquivo em Download/ para o app, mas não deixa abrir sem a permissão de acesso a todos os arquivos.",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "Botão novo: Vídeo Geração de quadros Importar Lossless.dll escolhe o arquivo pelo seletor do Android e guarda uma cópia nos arquivos do próprio app, que o app sempre consegue ler.",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "Stuck at 20 fps after a hitch: a single hitch (a save, a menu, shaders compiling) no longer takes the game to 20 fps. And at 20 fps it tries 30 again every few seconds, instead of waiting for the work…",
-         "tags": [
-          "save"
-         ]
-        },
-        {
-         "text": "Frame generation: \"no Lossless.dll\" with the file in the right place (437, 385): Android shows the file in Download/ to the app but doesn't let it open it without All files access.",
-         "tags": [
-          "android"
-         ]
-        }
-       ],
-       "more": 26
       }
      ],
-     "olderHidden": 7,
+     "olderHidden": 9,
      "newerPre": null,
      "status": "recommended",
-     "reason": "13 nouvelles versions · spécifique Android, Performances, Correctifs, Compatibilité"
+     "reason": "15 nouvelles versions · spécifique Android, Performances, Correctifs, Compatibilité"
     }
    ]
   },
@@ -430,21 +435,46 @@
      "installed": {
       "version": "a00f03b",
       "installedAt": "2026-11-08T14:21:34+08:00",
-      "seenAt": "2026-11-15T08:30:33+00:00"
+      "seenAt": "2026-11-22T08:30:31+00:00"
      },
-     "live": false,
-     "latest": "f9e00f4",
-     "latestDate": "2026-11-21T07:50:00Z",
+     "live": true,
+     "latest": "cb12675",
+     "latestDate": "2026-11-22T08:08:16Z",
      "basis": "commit",
      "newerPre": null,
      "releases": [
       {
-       "tag": "778 commits",
+       "tag": "841 commits",
        "name": "Nouveaux commits sur main",
-       "date": "2026-11-21T07:50:00Z",
+       "date": "2026-11-22T08:08:16Z",
        "pre": false,
        "url": "https://github.com/seedds/nxnative/compare/a00f03b...main",
        "highlights": [
+        {
+         "text": "docs/frame-rate: record fixed-rate fullscreen stutter",
+         "tags": [
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "nvn/present: honor an explicit display link at 30 fps (PR #2730)",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "game: default Hitman Absolution to 60 fps",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "game: default South Park to 60 fps",
+         "tags": [
+          "perf"
+         ]
+        },
         {
          "text": "game: run Skywalker Saga at 60 fps by default",
          "tags": [
@@ -480,48 +510,21 @@
          "tags": [
           "perf"
          ]
-        },
-        {
-         "text": "docs/mkw: trace the Grand Prix race-entry hitch",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "game/ocarina: record GPU hang regression isolation",
-         "tags": [
-          "focus",
-          "fix"
-         ]
-        },
-        {
-         "text": "game: Ocarina of Time refreshes its BAHS shader map (PR #3010)",
-         "tags": [
-          "focus"
-         ]
-        },
-        {
-         "text": "vulkan: support Minecraft 1.26.62 RenderDragon on Mac",
-         "tags": [
-          "compat",
-          "mac",
-          "graphics"
-         ]
         }
        ],
-       "more": 228
+       "more": 227
       }
      ],
      "perf": {
-      "score": 7,
+      "score": 11,
       "top": [
-       "game: run Skywalker Saga at 60 fps by default",
-       "game: Bloodstained: Ritual of the Night defaults to 60 fps",
-       "game: default Persona 5 Tactica to 60 fps"
+       "docs/frame-rate: record fixed-rate fullscreen stutter",
+       "nvn/present: honor an explicit display link at 30 fps (PR #2730)",
+       "game: default Hitman Absolution to 60 fps"
       ]
      },
      "status": "recommended",
-     "reason": "778 commits depuis ta compilation · spécifique Mac, Performances, Correctifs, Compatibilité"
+     "reason": "841 commits depuis ta compilation · Performances, Correctifs"
     }
    ]
   },
@@ -540,7 +543,7 @@
      "installed": {
       "version": "2.0.3",
       "installedAt": "2026-11-06T05:36:58+00:00",
-      "seenAt": "2026-11-21T08:00:22+00:00"
+      "seenAt": "2026-11-22T08:30:26+00:00"
      },
      "live": true,
      "perf": {
@@ -564,7 +567,7 @@
       "installedAt": "2026-07-28T07:05:23+00:00",
       "seenAt": "2026-11-21T08:00:22+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 5,
       "top": [
@@ -851,7 +854,7 @@
      "installed": {
       "version": "0.5.1",
       "installedAt": "2026-11-11T10:39:01+00:00",
-      "seenAt": "2026-11-21T08:00:23+00:00"
+      "seenAt": "2026-11-22T08:30:27+00:00"
      },
      "live": true,
      "perf": {
@@ -879,7 +882,7 @@
       "installedAt": "2026-11-05T16:42:04+00:00",
       "seenAt": "2026-11-21T08:00:23+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 3,
       "top": [
@@ -983,9 +986,9 @@
      "installed": {
       "version": "v0.3.0",
       "installedAt": "2026-11-05T07:18:57+00:00",
-      "seenAt": "2026-11-15T08:30:38+00:00"
+      "seenAt": "2026-11-22T08:30:35+00:00"
      },
-     "live": false,
+     "live": true,
      "perf": {
       "score": 2,
       "top": [
@@ -1083,7 +1086,7 @@
      "installed": {
       "version": "0.1-12442-gdd4a0eb77",
       "installedAt": "2026-10-25T01:51:16+00:00",
-      "seenAt": "2026-11-21T08:00:18+00:00"
+      "seenAt": "2026-11-22T08:30:23+00:00"
      },
      "live": true,
      "perf": {
@@ -1228,7 +1231,7 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "preview",
-      "date": "2026-11-20T13:52:06Z",
+      "date": "2026-11-22T07:16:50Z",
       "url": "https://github.com/stenzek/duckstation/releases/tag/preview"
      },
      "status": "recommended",
@@ -1253,7 +1256,7 @@
       "installedAt": "2026-11-05T22:32:10+00:00",
       "seenAt": "2026-11-21T08:00:13+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 0,
       "top": []
@@ -1399,18 +1402,18 @@
      "installed": {
       "version": "5843ee5",
       "installedAt": "2026-11-04T22:50:36+01:00",
-      "seenAt": "2026-11-15T08:30:31+00:00"
+      "seenAt": "2026-11-22T08:30:28+00:00"
      },
-     "live": false,
-     "latest": "c6851e4",
-     "latestDate": "2026-11-21T01:03:25Z",
+     "live": true,
+     "latest": "4a19455",
+     "latestDate": "2026-11-22T02:17:50Z",
      "basis": "commit",
      "newerPre": null,
      "releases": [
       {
        "tag": "11 commits",
        "name": "Nouveaux commits sur main",
-       "date": "2026-11-21T01:03:25Z",
+       "date": "2026-11-22T02:17:50Z",
        "pre": false,
        "url": "https://github.com/ly05010419/MacNativeGames/compare/5843ee5...main",
        "highlights": [
@@ -1515,7 +1518,7 @@
       "installedAt": "2026-08-06T05:58:30+00:00",
       "seenAt": "2026-11-21T08:00:16+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 0,
       "top": []
@@ -1565,7 +1568,7 @@
      "installed": {
       "version": "2609a",
       "installedAt": "2026-10-08T01:08:05+00:00",
-      "seenAt": "2026-11-21T08:00:10+00:00"
+      "seenAt": "2026-11-22T08:30:16+00:00"
      },
      "live": true,
      "perf": {
@@ -1599,7 +1602,7 @@
       "installedAt": "2026-06-25T15:35:59+00:00",
       "seenAt": "2026-11-21T08:00:10+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 0,
       "top": []
@@ -1667,7 +1670,7 @@
      "installed": {
       "version": "2126.2",
       "installedAt": "2026-10-08T21:50:54+00:00",
-      "seenAt": "2026-11-21T08:00:06+00:00"
+      "seenAt": "2026-11-22T08:30:12+00:00"
      },
      "live": true,
      "perf": {
@@ -1695,7 +1698,7 @@
       "installedAt": "2026-11-11T10:38:13+00:00",
       "seenAt": "2026-11-21T08:00:06+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 0,
       "top": []
@@ -1730,7 +1733,7 @@
      "installed": {
       "version": "2.6.0",
       "installedAt": "2025-02-06T12:03:46+00:00",
-      "seenAt": "2026-11-21T08:00:11+00:00"
+      "seenAt": "2026-11-22T08:30:17+00:00"
      },
      "live": true,
      "perf": {
@@ -1765,7 +1768,7 @@
       "installedAt": "2026-06-23T09:48:51+00:00",
       "seenAt": "2026-11-21T08:00:12+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 0,
       "top": []
@@ -1798,7 +1801,7 @@
       "installedAt": "2026-11-11T10:38:35+00:00",
       "seenAt": "2026-11-21T08:00:21+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 0,
       "top": []
@@ -1833,7 +1836,7 @@
      "installed": {
       "version": "2.4.1",
       "installedAt": "2023-12-30T00:16:26+00:00",
-      "seenAt": "2026-11-21T08:00:20+00:00"
+      "seenAt": "2026-11-22T08:30:25+00:00"
      },
      "live": true,
      "perf": {
@@ -1866,7 +1869,7 @@
      "installed": {
       "version": "v2.8.2",
       "installedAt": "2026-09-04T16:20:46+00:00",
-      "seenAt": "2026-11-21T08:00:14+00:00"
+      "seenAt": "2026-11-22T08:30:20+00:00"
      },
      "live": true,
      "perf": {
@@ -1879,9 +1882,9 @@
      "releases": [],
      "olderHidden": 0,
      "newerPre": {
-      "tag": "v2.9.186",
-      "date": "2026-11-20T20:30:48Z",
-      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.186"
+      "tag": "v2.9.189",
+      "date": "2026-11-21T22:05:14Z",
+      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.189"
      },
      "status": "uptodate",
      "reason": "Tu as la dernière version."
@@ -1903,9 +1906,9 @@
      "installed": {
       "version": "v39",
       "installedAt": "2026-11-09T21:40:19+00:00",
-      "seenAt": "2026-11-15T08:30:42+00:00"
+      "seenAt": "2026-11-22T08:30:37+00:00"
      },
-     "live": false,
+     "live": true,
      "perf": {
       "score": 0,
       "top": []
@@ -1936,7 +1939,7 @@
      "installed": {
       "version": "1.20.4",
       "installedAt": "2026-05-16T12:44:42+00:00",
-      "seenAt": "2026-11-21T08:00:18+00:00"
+      "seenAt": "2026-11-22T08:30:24+00:00"
      },
      "live": true,
      "perf": {
@@ -1960,7 +1963,7 @@
       "installedAt": "2026-06-23T09:50:03+00:00",
       "seenAt": "2026-11-21T08:00:19+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 0,
       "top": []
@@ -1991,7 +1994,7 @@
      "installed": {
       "version": "1.22.2",
       "installedAt": "2025-11-20T02:38:16+00:00",
-      "seenAt": "2026-11-21T08:00:19+00:00"
+      "seenAt": "2026-11-22T08:30:24+00:00"
      },
      "live": true,
      "perf": {
@@ -2015,7 +2018,7 @@
       "installedAt": "2026-06-23T09:50:39+00:00",
       "seenAt": "2026-11-21T08:00:19+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 0,
       "top": []
@@ -2046,7 +2049,7 @@
      "installed": {
       "version": "0.0.43",
       "installedAt": "2026-10-30T13:26:30+00:00",
-      "seenAt": "2026-11-21T08:00:15+00:00"
+      "seenAt": "2026-11-22T08:30:21+00:00"
      },
      "live": true,
      "perf": {
@@ -2081,7 +2084,7 @@
       "installedAt": "2026-06-23T09:50:15+00:00",
       "seenAt": "2026-11-21T08:00:16+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 0,
       "top": []
@@ -2112,9 +2115,9 @@
      "installed": {
       "version": "1.3.3",
       "installedAt": "2025-10-11T07:19:21+00:00",
-      "seenAt": "2026-11-15T08:30:17+00:00"
+      "seenAt": "2026-11-22T08:30:18+00:00"
      },
-     "live": false,
+     "live": true,
      "perf": {
       "score": 0,
       "top": []
@@ -2145,7 +2148,7 @@
      "installed": {
       "version": "2.0.2",
       "installedAt": "2026-11-05T22:41:43+00:00",
-      "seenAt": "2026-11-21T08:00:30+00:00"
+      "seenAt": "2026-11-22T08:30:36+00:00"
      },
      "live": true,
      "perf": {
@@ -2180,7 +2183,7 @@
       "installedAt": "2026-11-05T22:18:36+00:00",
       "seenAt": "2026-11-21T08:00:31+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 0,
       "top": []
@@ -2213,7 +2216,7 @@
       "installedAt": "2026-08-27T07:15:30+00:00",
       "seenAt": "2026-11-21T08:00:17+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 0,
       "top": []
