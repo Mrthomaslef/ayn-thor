@@ -1,5 +1,5 @@
 {
-  "generatedAt": "21/11/2026 03:00:52",
+  "generatedAt": "22/11/2026 03:00:56",
   "host": {
     "name": "Mac-mini-de-Thomas.local",
     "lanIp": "192.168.1.111",
@@ -26,8 +26,8 @@
   },
   "summary": {
     "saveFoldersCount": 27,
-    "saveFilesCount": 52591,
-    "saveTotalMB": 10194.1,
+    "saveFilesCount": 52594,
+    "saveTotalMB": 10199.5,
     "romSystemsCount": 20,
     "romGamesCount": 156,
     "romTotalGB": 161.84,
@@ -409,9 +409,9 @@
       "icon": "💎",
       "localPath": "/Volumes/GamingSSD/Games/Sauvegardes_AYN_Thor/Standalone_Saves",
       "androidPath": "/sdcard/Android/data/org.wwhdrecomp.wwhd/files/save",
-      "fileCount": 37019,
-      "sizeBytes": 815709530,
-      "sizeMB": 777.92,
+      "fileCount": 37022,
+      "sizeBytes": 821352722,
+      "sizeMB": 783.3,
       "sampleFiles": [
         "WindWakerHD_Recomp/save/user/cking.sav",
         "WindWakerHD_Recomp/save/user/cking_pic0_0.sav",
@@ -420,7 +420,7 @@
         "WindWakerHD_Recomp/save/user/cking_pic0_11.sav",
         "WindWakerHD_Recomp/save/user/cking_pic0_2.sav"
       ],
-      "updatedAt": "15/11/2026 22:57"
+      "updatedAt": "21/11/2026 09:39"
     },
     {
       "id": "Switch2_Lichii_Mac",
