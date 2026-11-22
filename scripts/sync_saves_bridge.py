@@ -279,15 +279,69 @@ def run_adb(args: List[str], timeout: int = 30) -> Tuple[int, str, str]:
         return -1, "", str(e)
 
 
-def get_active_thor_serial() -> Optional[str]:
+AYN_WIFI_STATE = os.path.expanduser("~/.local/state/ayn_wifi_ip")
+
+
+def _list_adb_devices() -> List[str]:
     rc, out, _ = run_adb(["devices"], timeout=5)
     if rc != 0:
-        return None
+        return []
+    devs = []
     for line in out.splitlines()[1:]:
         parts = line.strip().split()
         if len(parts) >= 2 and parts[1] == "device":
-            return parts[0]
-    return None
+            devs.append(parts[0])
+    return devs
+
+
+def _reconnect_thor_wifi() -> None:
+    """AYN en Wi-Fi (adb tcpip 5555) : reconnecte la dernière IP connue, sinon cherche le port 5555 sur le LAN
+    (l'IP change car l'AYN utilise une adresse MAC aléatoire)."""
+    import socket
+    from concurrent.futures import ThreadPoolExecutor
+
+    def is_open(ip: str) -> bool:
+        try:
+            with socket.create_connection((ip, 5555), timeout=0.5):
+                return True
+        except OSError:
+            return False
+
+    candidates = []
+    try:
+        candidates.append(open(AYN_WIFI_STATE).read().strip())
+    except OSError:
+        pass
+    for ip in candidates:
+        if ip and is_open(ip):
+            run_adb(["connect", f"{ip}:5555"], timeout=6)
+            if f"{ip}:5555" in _list_adb_devices():
+                return
+    subnet = "192.168.1."
+    with ThreadPoolExecutor(max_workers=64) as ex:
+        ips = [subnet + str(i) for i in range(2, 255)]
+        hits = [ip for ip, ok in zip(ips, ex.map(is_open, ips)) if ok]
+    for ip in hits:
+        run_adb(["connect", f"{ip}:5555"], timeout=6)
+        rc, model, _ = run_adb(["-s", f"{ip}:5555", "shell", "getprop", "ro.product.model"], timeout=6)
+        if rc == 0 and "AYN" in model:
+            os.makedirs(os.path.dirname(AYN_WIFI_STATE), exist_ok=True)
+            with open(AYN_WIFI_STATE, "w") as f:
+                f.write(ip)
+            return
+        run_adb(["disconnect", f"{ip}:5555"], timeout=4)
+
+
+def get_active_thor_serial() -> Optional[str]:
+    devs = _list_adb_devices()
+    if not devs:
+        _reconnect_thor_wifi()
+        devs = _list_adb_devices()
+    if not devs:
+        return None
+    # USB prioritaire (même AYN visible deux fois : USB + Wi-Fi)
+    usb = [d for d in devs if ":" not in d]
+    return (usb or devs)[0]
 
 
 def file_md5(path: str) -> str:
