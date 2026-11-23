@@ -1,10 +1,10 @@
 {
-  "timestamp": "22/11/2026 03:00:41",
+  "timestamp": "23/11/2026 03:00:55",
   "mode": "smart",
   "thorConnected": true,
   "serial": "ef1ee24",
   "totalFilesChecked": 378,
-  "updatedOnMacCount": 3,
+  "updatedOnMacCount": 0,
   "updatedOnThorCount": 0,
   "profiles": [
     {
@@ -209,12 +209,8 @@
       "mode": "smart",
       "thorConnected": true,
       "totalFiles": 10,
-      "identical": 7,
-      "updatedOnMac": [
-        "G00.bak-20261115/CMNDAT.BIN",
-        "G00.bak-20261115/SCSHDAT.BIN",
-        "G00.bak-20261115/STGDAT01.BIN"
-      ],
+      "identical": 10,
+      "updatedOnMac": [],
       "updatedOnThor": [],
       "details": [],
       "status": "ok"

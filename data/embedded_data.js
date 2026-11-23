@@ -1,5 +1,5 @@
 window.AYN_THOR_DATA = {
-  "generatedAt": "22/11/2026 03:00:56",
+  "generatedAt": "23/11/2026 03:01:03",
   "host": {
     "name": "Mac-mini-de-Thomas.local",
     "lanIp": "192.168.1.111",
@@ -20,14 +20,19 @@ window.AYN_THOR_DATA = {
       {
         "id": "ef1ee24",
         "state": "device",
-        "raw": "ef1ee24                device usb:17825792X product:kalama model:AYN_Thor device:kalama transport_id:16"
+        "raw": "ef1ee24                device usb:17825792X product:kalama model:AYN_Thor device:kalama transport_id:18"
+      },
+      {
+        "id": "192.168.1.192:5555",
+        "state": "device",
+        "raw": "192.168.1.192:5555     device product:kalama model:AYN_Thor device:kalama transport_id:21"
       }
     ]
   },
   "summary": {
     "saveFoldersCount": 27,
     "saveFilesCount": 52594,
-    "saveTotalMB": 10199.5,
+    "saveTotalMB": 10200.3,
     "romSystemsCount": 20,
     "romGamesCount": 156,
     "romTotalGB": 161.84,
@@ -410,8 +415,8 @@ window.AYN_THOR_DATA = {
       "localPath": "/Volumes/GamingSSD/Games/Sauvegardes_AYN_Thor/Standalone_Saves",
       "androidPath": "/sdcard/Android/data/org.wwhdrecomp.wwhd/files/save",
       "fileCount": 37022,
-      "sizeBytes": 821352722,
-      "sizeMB": 783.3,
+      "sizeBytes": 822258326,
+      "sizeMB": 784.17,
       "sampleFiles": [
         "WindWakerHD_Recomp/save/user/cking.sav",
         "WindWakerHD_Recomp/save/user/cking_pic0_0.sav",
@@ -420,7 +425,7 @@ window.AYN_THOR_DATA = {
         "WindWakerHD_Recomp/save/user/cking_pic0_11.sav",
         "WindWakerHD_Recomp/save/user/cking_pic0_2.sav"
       ],
-      "updatedAt": "21/11/2026 09:39"
+      "updatedAt": "22/11/2026 18:38"
     },
     {
       "id": "Switch2_Lichii_Mac",
