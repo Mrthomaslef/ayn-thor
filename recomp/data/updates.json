@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-11-22T08:30:37+00:00",
- "aynConnected": false,
+ "generatedAt": "2026-11-24T08:00:31+00:00",
+ "aynConnected": true,
  "stats": {
-  "recommended": 8,
+  "recommended": 11,
   "optional": 3,
-  "uptodate": 20
+  "uptodate": 17
  },
  "tagLabels": {
   "focus": "Ton jeu",
@@ -34,9 +34,9 @@
      "installed": {
       "version": "0.3.1-beta",
       "installedAt": "2026-11-05T22:32:00+00:00",
-      "seenAt": "2026-11-21T08:00:23+00:00"
+      "seenAt": "2026-11-24T08:00:21+00:00"
      },
-     "live": false,
+     "live": true,
      "perf": {
       "score": 46,
       "top": [
@@ -437,19 +437,34 @@
       "installedAt": "2026-11-08T14:21:34+08:00",
       "seenAt": "2026-11-22T08:30:31+00:00"
      },
-     "live": true,
-     "latest": "cb12675",
-     "latestDate": "2026-11-22T08:08:16Z",
+     "live": false,
+     "latest": "73150dd",
+     "latestDate": "2026-11-24T07:47:09Z",
      "basis": "commit",
      "newerPre": null,
      "releases": [
       {
-       "tag": "841 commits",
+       "tag": "1002 commits",
        "name": "Nouveaux commits sur main",
-       "date": "2026-11-22T08:08:16Z",
+       "date": "2026-11-24T07:47:09Z",
        "pre": false,
        "url": "https://github.com/seedds/nxnative/compare/a00f03b...main",
        "highlights": [
+        {
+         "text": "games/ocarina: scale dynamic-resolution threshold to target fps (PR #1954)",
+         "tags": [
+          "focus",
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "nvn/fstep: 40 fps in ticks of 1/120 s (Ocarina of Time)",
+         "tags": [
+          "focus",
+          "perf"
+         ]
+        },
         {
          "text": "docs/frame-rate: record fixed-rate fullscreen stutter",
          "tags": [
@@ -458,55 +473,43 @@
          ]
         },
         {
-         "text": "nvn/present: honor an explicit display link at 30 fps (PR #2730)",
+         "text": "game: default Assassin's Creed III Remastered to 60 fps",
          "tags": [
           "perf"
          ]
         },
         {
-         "text": "game: default Hitman Absolution to 60 fps",
+         "text": "games/010013C00E930000: offer 120 fps for Hollow Knight: Silksong (PR #2479)",
          "tags": [
           "perf"
          ]
         },
         {
-         "text": "game: default South Park to 60 fps",
+         "text": "games/0100633007D48000: offer 120 fps for Hollow Knight (PR #2478)",
          "tags": [
           "perf"
          ]
         },
         {
-         "text": "game: run Skywalker Saga at 60 fps by default",
+         "text": "game: Oceanhorn 2 defaults to 60 fps",
          "tags": [
           "perf"
          ]
         },
         {
-         "text": "game: Bloodstained: Ritual of the Night defaults to 60 fps",
+         "text": "game: Mario + Rabbids Kingdom Battle defaults to 60 fps",
          "tags": [
           "perf"
          ]
         },
         {
-         "text": "game: default Persona 5 Tactica to 60 fps",
+         "text": "game: Mario + Rabbids Sparks of Hope defaults to 60 fps",
          "tags": [
           "perf"
          ]
         },
         {
-         "text": "game: run Borderlands at 60 fps by default",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "rewriter/catherine: enable the game's 60 fps mode",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "game: add The Witcher 3 and its REDengine shader cache readers",
+         "text": "games/01008CB0156BC000: target 60 fps in Trails into Reverie",
          "tags": [
           "perf"
          ]
@@ -516,15 +519,222 @@
       }
      ],
      "perf": {
-      "score": 11,
+      "score": 16,
       "top": [
-       "docs/frame-rate: record fixed-rate fullscreen stutter",
-       "nvn/present: honor an explicit display link at 30 fps (PR #2730)",
-       "game: default Hitman Absolution to 60 fps"
+       "games/ocarina: scale dynamic-resolution threshold to target fps (PR #1954)",
+       "nvn/fstep: 40 fps in ticks of 1/120 s (Ocarina of Time)",
+       "docs/frame-rate: record fixed-rate fullscreen stutter"
       ]
      },
      "status": "recommended",
-     "reason": "841 commits depuis ta compilation · Performances, Correctifs"
+     "reason": "1002 commits depuis ta compilation · Performances, Correctifs, Graphismes"
+    }
+   ]
+  },
+  {
+   "id": "azahar",
+   "name": "Azahar",
+   "kind": "emu",
+   "sys": "3DS",
+   "repo": "https://github.com/azahar-emu/azahar",
+   "notesUrl": null,
+   "rebuild": false,
+   "targets": [
+    {
+     "device": "mac",
+     "label": null,
+     "installed": {
+      "version": "2126.2",
+      "installedAt": "2026-10-08T21:50:54+00:00",
+      "seenAt": "2026-11-24T08:00:04+00:00"
+     },
+     "live": true,
+     "perf": {
+      "score": 9,
+      "top": [
+       "Fixes OpenGL shader cache not working properly on Android vanilla and MacOS builds.",
+       "Added a visual warning that prompts users to reset the vulkan shader cache if the emulator crashes during cache loading.",
+       "Improves performance on most Android devices, with a 15% performance boost observed on a Mali device."
+      ]
+     },
+     "latest": "2127.0",
+     "latestDate": "2026-11-23T18:58:11Z",
+     "basis": "version",
+     "releases": [
+      {
+       "tag": "2127.0",
+       "name": "Azahar 2127.0",
+       "date": "2026-11-23T18:58:11Z",
+       "pre": false,
+       "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.0",
+       "highlights": [
+        {
+         "text": "Fixes OpenGL shader cache not working properly on Android vanilla and MacOS builds.",
+         "tags": [
+          "perf",
+          "fix",
+          "mac",
+          "android"
+         ]
+        },
+        {
+         "text": "Added a visual warning that prompts users to reset the vulkan shader cache if the emulator crashes during cache loading.",
+         "tags": [
+          "perf",
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Improves performance on most Android devices, with a 15% performance boost observed on a Mali device.",
+         "tags": [
+          "perf",
+          "android"
+         ]
+        },
+        {
+         "text": "Fixes a stuttering music issue in Shinobi 3D.",
+         "tags": [
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "Implemented improvements for Azahar's texture codec, resulting in greatly improved texture handling performance and general performance improvements in many games.",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Fixed an issue in the video core which could cause performance slowdowns on weaker devices when running non-60fps games.",
+         "tags": [
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "Implemented a significantly faster new interpreter for JIT-less environments, named FastInterp, which replaces the old DynCom interpreter.",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Added a new \"Limit frames ahead of GPU\" setting which further improves latency at the cost of some performance.",
+         "tags": [
+          "perf"
+         ]
+        }
+       ],
+       "more": 112
+      }
+     ],
+     "olderHidden": 0,
+     "newerPre": {
+      "tag": "2127.0-rc5",
+      "date": "2026-11-21T02:41:39Z",
+      "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.0-rc5"
+     },
+     "status": "recommended",
+     "reason": "1 nouvelle version · spécifique Mac, Performances, Correctifs, Graphismes"
+    },
+    {
+     "device": "ayn",
+     "label": null,
+     "installed": {
+      "version": "2126.2-vanilla",
+      "installedAt": "2026-11-11T10:38:13+00:00",
+      "seenAt": "2026-11-24T08:00:04+00:00"
+     },
+     "live": true,
+     "perf": {
+      "score": 9,
+      "top": [
+       "Fixes OpenGL shader cache not working properly on Android vanilla and MacOS builds.",
+       "Added a visual warning that prompts users to reset the vulkan shader cache if the emulator crashes during cache loading.",
+       "Improves performance on most Android devices, with a 15% performance boost observed on a Mali device."
+      ]
+     },
+     "latest": "2127.0",
+     "latestDate": "2026-11-23T18:58:11Z",
+     "basis": "version",
+     "releases": [
+      {
+       "tag": "2127.0",
+       "name": "Azahar 2127.0",
+       "date": "2026-11-23T18:58:11Z",
+       "pre": false,
+       "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.0",
+       "highlights": [
+        {
+         "text": "Fixes OpenGL shader cache not working properly on Android vanilla and MacOS builds.",
+         "tags": [
+          "perf",
+          "fix",
+          "mac",
+          "android"
+         ]
+        },
+        {
+         "text": "Added a visual warning that prompts users to reset the vulkan shader cache if the emulator crashes during cache loading.",
+         "tags": [
+          "perf",
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Improves performance on most Android devices, with a 15% performance boost observed on a Mali device.",
+         "tags": [
+          "perf",
+          "android"
+         ]
+        },
+        {
+         "text": "Fixes a stuttering music issue in Shinobi 3D.",
+         "tags": [
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "Implemented improvements for Azahar's texture codec, resulting in greatly improved texture handling performance and general performance improvements in many games.",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Fixed an issue in the video core which could cause performance slowdowns on weaker devices when running non-60fps games.",
+         "tags": [
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "Implemented a significantly faster new interpreter for JIT-less environments, named FastInterp, which replaces the old DynCom interpreter.",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Added a new \"Limit frames ahead of GPU\" setting which further improves latency at the cost of some performance.",
+         "tags": [
+          "perf"
+         ]
+        }
+       ],
+       "more": 112
+      }
+     ],
+     "olderHidden": 0,
+     "newerPre": {
+      "tag": "2127.0-rc5",
+      "date": "2026-11-21T02:41:39Z",
+      "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.0-rc5"
+     },
+     "status": "recommended",
+     "reason": "1 nouvelle version · spécifique Android, Performances, Correctifs, Graphismes"
     }
    ]
   },
@@ -543,7 +753,7 @@
      "installed": {
       "version": "2.0.3",
       "installedAt": "2026-11-06T05:36:58+00:00",
-      "seenAt": "2026-11-22T08:30:26+00:00"
+      "seenAt": "2026-11-24T08:00:19+00:00"
      },
      "live": true,
      "perf": {
@@ -565,9 +775,9 @@
      "installed": {
       "version": "0.1.0",
       "installedAt": "2026-07-28T07:05:23+00:00",
-      "seenAt": "2026-11-21T08:00:22+00:00"
+      "seenAt": "2026-11-24T08:00:19+00:00"
      },
-     "live": false,
+     "live": true,
      "perf": {
       "score": 5,
       "top": [
@@ -854,7 +1064,7 @@
      "installed": {
       "version": "0.5.1",
       "installedAt": "2026-11-11T10:39:01+00:00",
-      "seenAt": "2026-11-22T08:30:27+00:00"
+      "seenAt": "2026-11-24T08:00:21+00:00"
      },
      "live": true,
      "perf": {
@@ -880,9 +1090,9 @@
      "installed": {
       "version": "0.5.0",
       "installedAt": "2026-11-05T16:42:04+00:00",
-      "seenAt": "2026-11-21T08:00:23+00:00"
+      "seenAt": "2026-11-24T08:00:21+00:00"
      },
-     "live": false,
+     "live": true,
      "perf": {
       "score": 3,
       "top": [
@@ -988,7 +1198,7 @@
       "installedAt": "2026-11-05T07:18:57+00:00",
       "seenAt": "2026-11-22T08:30:35+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 2,
       "top": [
@@ -1086,7 +1296,7 @@
      "installed": {
       "version": "0.1-12442-gdd4a0eb77",
       "installedAt": "2026-10-25T01:51:16+00:00",
-      "seenAt": "2026-11-22T08:30:23+00:00"
+      "seenAt": "2026-11-24T08:00:15+00:00"
      },
      "live": true,
      "perf": {
@@ -1231,7 +1441,7 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "preview",
-      "date": "2026-11-22T07:16:50Z",
+      "date": "2026-11-24T01:53:52Z",
       "url": "https://github.com/stenzek/duckstation/releases/tag/preview"
      },
      "status": "recommended",
@@ -1254,9 +1464,9 @@
      "installed": {
       "version": "1.3.4",
       "installedAt": "2026-11-05T22:32:10+00:00",
-      "seenAt": "2026-11-21T08:00:13+00:00"
+      "seenAt": "2026-11-24T08:00:10+00:00"
      },
-     "live": false,
+     "live": true,
      "perf": {
       "score": 0,
       "top": []
@@ -1404,16 +1614,16 @@
       "installedAt": "2026-11-04T22:50:36+01:00",
       "seenAt": "2026-11-22T08:30:28+00:00"
      },
-     "live": true,
-     "latest": "4a19455",
-     "latestDate": "2026-11-22T02:17:50Z",
+     "live": false,
+     "latest": "97eafb6",
+     "latestDate": "2026-11-23T17:10:41Z",
      "basis": "commit",
      "newerPre": null,
      "releases": [
       {
-       "tag": "11 commits",
+       "tag": "19 commits",
        "name": "Nouveaux commits sur main",
-       "date": "2026-11-22T02:17:50Z",
+       "date": "2026-11-23T17:10:41Z",
        "pre": false,
        "url": "https://github.com/ly05010419/MacNativeGames/compare/5843ee5...main",
        "highlights": [
@@ -1422,6 +1632,30 @@
          "tags": [
           "focus",
           "fix",
+          "mac",
+          "graphics"
+         ]
+        },
+        {
+         "text": "fix(botw): bind a cube-array view where a shader samples a plain cube map as texturecube_array",
+         "tags": [
+          "focus",
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "fix: Breath of the Wild keeps the mods verification record only for the player's mods folder, so the button icons, which load like a mod, no longer overwrite it and the shipped app reuses the record a…",
+         "tags": [
+          "focus",
+          "fix",
+          "controller"
+         ]
+        },
+        {
+         "text": "perf: Breath of the Wild on the Mac keeps a verification record for the player's mods, so a start with the HD texture pack no longer hashes 24.5 GB of files (61 s cold, 25 s warm on the M2 Air; 0.23 s…",
+         "tags": [
+          "focus",
           "mac",
           "graphics"
          ]
@@ -1443,6 +1677,20 @@
          ]
         },
         {
+         "text": "fix(botw): small read-only storage buffers are copied at the encode by default, so the Game Over title keeps its glyphs (after PR #2201)",
+         "tags": [
+          "focus",
+          "fix"
+         ]
+        },
+        {
+         "text": "fix: Breath of the Wild trusts the mods record only while the build's own RomFS overlays are the same, so a mod line made from a build overlay's edit is hashed again when that overlay changes or is tu…",
+         "tags": [
+          "focus",
+          "fix"
+         ]
+        },
+        {
          "text": "feat(vr): BotW 1.6.0 Quest buttons, first-person eye height and hidden face",
          "tags": [
           "focus",
@@ -1455,41 +1703,9 @@
           "focus",
           "fix"
          ]
-        },
-        {
-         "text": "fix: the work-folder copy writes links into shared/ as their files, so TotK and BotW build again",
-         "tags": [
-          "focus",
-          "fix"
-         ]
-        },
-        {
-         "text": "fix: BOTW 1.9.0 write-back has 16 late-landing slots instead of 8, so the 512x512 grass mask still gets one when many small every-frame targets are learned first and its flush no longer waits for the …",
-         "tags": [
-          "focus",
-          "fix"
-         ]
-        },
-        {
-         "text": "test(botw): mfxup_draw's order test follows the compose path's new test",
-         "tags": [
-          "focus"
-         ]
-        },
-        {
-         "text": "test(botw): the scene pair carries the custom width, 960x540 without one",
-         "tags": [
-          "focus"
-         ]
-        },
-        {
-         "text": "feat(botw): ios custom scene up to 1920x1080, held at each mode's canvas",
-         "tags": [
-          "focus"
-         ]
         }
        ],
-       "more": 1
+       "more": 9
       }
      ],
      "perf": {
@@ -1497,7 +1713,67 @@
       "top": []
      },
      "status": "recommended",
-     "reason": "11 commits sur ton jeu depuis ta compilation · spécifique Mac, Correctifs, Graphismes, Manettes"
+     "reason": "19 commits sur ton jeu depuis ta compilation · spécifique Mac, Correctifs, Graphismes, Manettes"
+    }
+   ]
+  },
+  {
+   "id": "turnip",
+   "name": "Pilote Turnip (Adreno)",
+   "kind": "driver",
+   "sys": "GPU AYN Thor",
+   "repo": "https://github.com/StevenMXZ/freedreno_turnip-CI",
+   "notesUrl": null,
+   "rebuild": false,
+   "targets": [
+    {
+     "device": "ayn",
+     "label": null,
+     "installed": {
+      "version": "v39",
+      "installedAt": "2026-11-09T21:40:19+00:00",
+      "seenAt": "2026-11-22T08:30:37+00:00"
+     },
+     "live": false,
+     "perf": {
+      "score": 0,
+      "top": []
+     },
+     "latest": "v40",
+     "latestDate": "2026-11-23T13:20:22Z",
+     "basis": "version",
+     "releases": [
+      {
+       "tag": "v40",
+       "name": "Turnip v27.0.0-R3",
+       "date": "2026-11-23T13:20:22Z",
+       "pre": false,
+       "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v40",
+       "highlights": [
+        {
+         "text": "v27-R3/v40 build from upstream mesa",
+         "tags": []
+        },
+        {
+         "text": "Now, a6xx, a7xx, a8xx, and all patches are built into a single driver, making future builds easier to maintain.",
+         "tags": []
+        },
+        {
+         "text": "If you encounter any problems, please report them under Issues.",
+         "tags": []
+        },
+        {
+         "text": "and here the Patches and Credits",
+         "tags": []
+        }
+       ],
+       "more": 0
+      }
+     ],
+     "olderHidden": 0,
+     "newerPre": null,
+     "status": "recommended",
+     "reason": "1 nouvelle version"
     }
    ]
   },
@@ -1516,9 +1792,9 @@
      "installed": {
       "version": "2.41",
       "installedAt": "2026-08-06T05:58:30+00:00",
-      "seenAt": "2026-11-21T08:00:16+00:00"
+      "seenAt": "2026-11-24T08:00:13+00:00"
      },
-     "live": false,
+     "live": true,
      "perf": {
       "score": 0,
       "top": []
@@ -1568,7 +1844,7 @@
      "installed": {
       "version": "2609a",
       "installedAt": "2026-10-08T01:08:05+00:00",
-      "seenAt": "2026-11-22T08:30:16+00:00"
+      "seenAt": "2026-11-24T08:00:08+00:00"
      },
      "live": true,
      "perf": {
@@ -1600,9 +1876,9 @@
      "installed": {
       "version": "2606",
       "installedAt": "2026-06-25T15:35:59+00:00",
-      "seenAt": "2026-11-21T08:00:10+00:00"
+      "seenAt": "2026-11-24T08:00:08+00:00"
      },
-     "live": false,
+     "live": true,
      "perf": {
       "score": 0,
       "top": []
@@ -1656,69 +1932,6 @@
    ]
   },
   {
-   "id": "azahar",
-   "name": "Azahar",
-   "kind": "emu",
-   "sys": "3DS",
-   "repo": "https://github.com/azahar-emu/azahar",
-   "notesUrl": null,
-   "rebuild": false,
-   "targets": [
-    {
-     "device": "mac",
-     "label": null,
-     "installed": {
-      "version": "2126.2",
-      "installedAt": "2026-10-08T21:50:54+00:00",
-      "seenAt": "2026-11-22T08:30:12+00:00"
-     },
-     "live": true,
-     "perf": {
-      "score": 0,
-      "top": []
-     },
-     "latest": "2126.2",
-     "latestDate": "2026-10-08T23:12:19Z",
-     "basis": "version",
-     "releases": [],
-     "olderHidden": 0,
-     "newerPre": {
-      "tag": "2127.0-rc5",
-      "date": "2026-11-21T02:41:39Z",
-      "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.0-rc5"
-     },
-     "status": "uptodate",
-     "reason": "Tu as la dernière version."
-    },
-    {
-     "device": "ayn",
-     "label": null,
-     "installed": {
-      "version": "2126.2-vanilla",
-      "installedAt": "2026-11-11T10:38:13+00:00",
-      "seenAt": "2026-11-21T08:00:06+00:00"
-     },
-     "live": false,
-     "perf": {
-      "score": 0,
-      "top": []
-     },
-     "latest": "2126.2",
-     "latestDate": "2026-10-08T23:12:19Z",
-     "basis": "version",
-     "releases": [],
-     "olderHidden": 0,
-     "newerPre": {
-      "tag": "2127.0-rc5",
-      "date": "2026-11-21T02:41:39Z",
-      "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.0-rc5"
-     },
-     "status": "uptodate",
-     "reason": "Tu as la dernière version."
-    }
-   ]
-  },
-  {
    "id": "cemu",
    "name": "Cemu",
    "kind": "emu",
@@ -1733,7 +1946,7 @@
      "installed": {
       "version": "2.6.0",
       "installedAt": "2025-02-06T12:03:46+00:00",
-      "seenAt": "2026-11-22T08:30:17+00:00"
+      "seenAt": "2026-11-24T08:00:09+00:00"
      },
      "live": true,
      "perf": {
@@ -1766,9 +1979,9 @@
      "installed": {
       "version": "1f6734c",
       "installedAt": "2026-06-23T09:48:51+00:00",
-      "seenAt": "2026-11-21T08:00:12+00:00"
+      "seenAt": "2026-11-24T08:00:10+00:00"
      },
-     "live": false,
+     "live": true,
      "perf": {
       "score": 0,
       "top": []
@@ -1799,9 +2012,9 @@
      "installed": {
       "version": "1.4.0",
       "installedAt": "2026-11-11T10:38:35+00:00",
-      "seenAt": "2026-11-21T08:00:21+00:00"
+      "seenAt": "2026-11-24T08:00:19+00:00"
      },
-     "live": false,
+     "live": true,
      "perf": {
       "score": 0,
       "top": []
@@ -1836,7 +2049,7 @@
      "installed": {
       "version": "2.4.1",
       "installedAt": "2023-12-30T00:16:26+00:00",
-      "seenAt": "2026-11-22T08:30:25+00:00"
+      "seenAt": "2026-11-24T08:00:18+00:00"
      },
      "live": true,
      "perf": {
@@ -1869,7 +2082,7 @@
      "installed": {
       "version": "v2.8.2",
       "installedAt": "2026-09-04T16:20:46+00:00",
-      "seenAt": "2026-11-22T08:30:20+00:00"
+      "seenAt": "2026-11-24T08:00:12+00:00"
      },
      "live": true,
      "perf": {
@@ -1882,43 +2095,10 @@
      "releases": [],
      "olderHidden": 0,
      "newerPre": {
-      "tag": "v2.9.189",
-      "date": "2026-11-21T22:05:14Z",
-      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.189"
+      "tag": "v2.9.192",
+      "date": "2026-11-23T14:03:00Z",
+      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.192"
      },
-     "status": "uptodate",
-     "reason": "Tu as la dernière version."
-    }
-   ]
-  },
-  {
-   "id": "turnip",
-   "name": "Pilote Turnip (Adreno)",
-   "kind": "driver",
-   "sys": "GPU AYN Thor",
-   "repo": "https://github.com/StevenMXZ/freedreno_turnip-CI",
-   "notesUrl": null,
-   "rebuild": false,
-   "targets": [
-    {
-     "device": "ayn",
-     "label": null,
-     "installed": {
-      "version": "v39",
-      "installedAt": "2026-11-09T21:40:19+00:00",
-      "seenAt": "2026-11-22T08:30:37+00:00"
-     },
-     "live": true,
-     "perf": {
-      "score": 0,
-      "top": []
-     },
-     "latest": "v39",
-     "latestDate": "2026-11-07T15:51:23Z",
-     "basis": "version",
-     "releases": [],
-     "olderHidden": 0,
-     "newerPre": null,
      "status": "uptodate",
      "reason": "Tu as la dernière version."
     }
@@ -1939,7 +2119,7 @@
      "installed": {
       "version": "1.20.4",
       "installedAt": "2026-05-16T12:44:42+00:00",
-      "seenAt": "2026-11-22T08:30:24+00:00"
+      "seenAt": "2026-11-24T08:00:16+00:00"
      },
      "live": true,
      "perf": {
@@ -1961,9 +2141,9 @@
      "installed": {
       "version": "v1.20.4",
       "installedAt": "2026-06-23T09:50:03+00:00",
-      "seenAt": "2026-11-21T08:00:19+00:00"
+      "seenAt": "2026-11-24T08:00:16+00:00"
      },
-     "live": false,
+     "live": true,
      "perf": {
       "score": 0,
       "top": []
@@ -1994,7 +2174,7 @@
      "installed": {
       "version": "1.22.2",
       "installedAt": "2025-11-20T02:38:16+00:00",
-      "seenAt": "2026-11-22T08:30:24+00:00"
+      "seenAt": "2026-11-24T08:00:17+00:00"
      },
      "live": true,
      "perf": {
@@ -2016,9 +2196,9 @@
      "installed": {
       "version": "1.22.2_GIT",
       "installedAt": "2026-06-23T09:50:39+00:00",
-      "seenAt": "2026-11-21T08:00:19+00:00"
+      "seenAt": "2026-11-24T08:00:17+00:00"
      },
-     "live": false,
+     "live": true,
      "perf": {
       "score": 0,
       "top": []
@@ -2049,7 +2229,7 @@
      "installed": {
       "version": "0.0.43",
       "installedAt": "2026-10-30T13:26:30+00:00",
-      "seenAt": "2026-11-22T08:30:21+00:00"
+      "seenAt": "2026-11-24T08:00:13+00:00"
      },
      "live": true,
      "perf": {
@@ -2082,9 +2262,9 @@
      "installed": {
       "version": "20250425",
       "installedAt": "2026-06-23T09:50:15+00:00",
-      "seenAt": "2026-11-21T08:00:16+00:00"
+      "seenAt": "2026-11-24T08:00:14+00:00"
      },
-     "live": false,
+     "live": true,
      "perf": {
       "score": 0,
       "top": []
@@ -2117,7 +2297,7 @@
       "installedAt": "2025-10-11T07:19:21+00:00",
       "seenAt": "2026-11-22T08:30:18+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 0,
       "top": []
@@ -2148,7 +2328,7 @@
      "installed": {
       "version": "2.0.2",
       "installedAt": "2026-11-05T22:41:43+00:00",
-      "seenAt": "2026-11-22T08:30:36+00:00"
+      "seenAt": "2026-11-24T08:00:29+00:00"
      },
      "live": true,
      "perf": {
@@ -2181,9 +2361,9 @@
      "installed": {
       "version": "2.1.0",
       "installedAt": "2026-11-05T22:18:36+00:00",
-      "seenAt": "2026-11-21T08:00:31+00:00"
+      "seenAt": "2026-11-24T08:00:30+00:00"
      },
-     "live": false,
+     "live": true,
      "perf": {
       "score": 0,
       "top": []
@@ -2214,9 +2394,9 @@
      "installed": {
       "version": "0b11201",
       "installedAt": "2026-08-27T07:15:30+00:00",
-      "seenAt": "2026-11-21T08:00:17+00:00"
+      "seenAt": "2026-11-24T08:00:14+00:00"
      },
-     "live": false,
+     "live": true,
      "perf": {
       "score": 0,
       "top": []
