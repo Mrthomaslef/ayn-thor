@@ -1,5 +1,5 @@
 {
-  "generatedAt": "24/11/2026 03:00:53",
+  "generatedAt": "25/11/2026 03:01:01",
   "host": {
     "name": "Mac-mini-de-Thomas.local",
     "lanIp": "192.168.1.111",
@@ -20,7 +20,7 @@
       {
         "id": "ef1ee24",
         "state": "device",
-        "raw": "ef1ee24                device usb:17825792X product:kalama model:AYN_Thor device:kalama transport_id:18"
+        "raw": "ef1ee24                device usb:17825792X product:kalama model:AYN_Thor device:kalama transport_id:24"
       },
       {
         "id": "192.168.1.192:5555",
