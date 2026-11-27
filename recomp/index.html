@@ -143,11 +143,18 @@
 
     const pass = (g) => state.f === "both" ? g.m4 && g.ayn : state.f === "ayn" ? g.ayn : state.f === "m4" ? g.m4 : true;
 
+    // Jaquette introuvable : on affiche le nom de la console au lieu d'une case vide
+    window.coverFail = (img) => {
+      const box = img.parentNode, ph = document.createElement("div");
+      ph.className = "ph"; ph.textContent = img.dataset.ph || "";
+      box.querySelectorAll("img").forEach(i => i.remove()); box.prepend(ph);
+    };
+
     function art(g) {
       if (!g.cover) return `<div class="ph">${esc(DATA.systemLabels[g.systems[0]] || "")}</div>`;
       const u = esc(g.cover);
       return `<img class="blur" src="${u}" alt="" loading="lazy" referrerpolicy="no-referrer">
-              <img class="img" src="${u}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.querySelectorAll('img').forEach(i=>i.remove())">`;
+              <img class="img" src="${u}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="coverFail(this)" data-ph="${esc(DATA.systemLabels[g.systems[0]] || "")}">`;
     }
 
     function render() {

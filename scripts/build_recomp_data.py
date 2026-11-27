@@ -60,7 +60,8 @@ CANON = {
 
 
 # Jaquettes des portages rétro (libretro-thumbnails Named_Boxarts, sinon Wikipédia)
-LR = "https://thumbnails.libretro.com/"
+# thumbnails.libretro.com renvoie 404 (11/2026) -> miroir GitHub officiel libretro-thumbnails
+LR = "https://raw.githubusercontent.com/libretro-thumbnails/"
 COVERS = {
     "The Legend of Zelda: A Link to the Past": ("Nintendo - Super Nintendo Entertainment System", "Legend of Zelda, The - A Link to the Past (USA)"),
     "Pokémon Émeraude": ("Nintendo - Game Boy Advance", "Pokemon - Emerald Version (USA, Europe)"),
@@ -94,7 +95,7 @@ def retro_cover(title: str):
     c = COVERS.get(title)
     if isinstance(c, tuple):
         q = lambda x: urllib.parse.quote(x, safe="")
-        return f"{LR}{q(c[0])}/Named_Boxarts/{q(c[1])}.png"
+        return f"{LR}{q(c[0].replace(' ', '_'))}/master/Named_Boxarts/{q(c[1])}.png"
     return c
 
 
@@ -155,7 +156,8 @@ def build_switch():
             "aynStatus": prof["status"] if prof else ("playable" if rc.get("ayn") else None),
             "note": rc.get("note"),
             "installed": False,
-            "cover": f"https://img-eshop.cdn.nintendo.net/i/{g['icon']}.jpg" if g.get("icon") else None,
+            "cover": (g["icon"] if str(g.get("icon", "")).startswith("http")
+                      else f"https://img-eshop.cdn.nintendo.net/i/{g['icon']}.jpg") if g.get("icon") else None,
         }
     # Profils nx2android non présents dans le catalogue nxbrew
     for p in prof_by_name.values():
