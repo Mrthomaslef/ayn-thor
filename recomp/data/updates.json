@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-11-27T08:00:32+00:00",
+ "generatedAt": "2026-11-30T08:00:33+00:00",
  "aynConnected": true,
  "stats": {
-  "recommended": 13,
+  "recommended": 14,
   "optional": 3,
-  "uptodate": 15
+  "uptodate": 14
  },
  "tagLabels": {
   "focus": "Ton jeu",
@@ -34,21 +34,234 @@
      "installed": {
       "version": "0.3.1-beta",
       "installedAt": "2026-11-05T22:32:00+00:00",
-      "seenAt": "2026-11-27T08:00:24+00:00"
+      "seenAt": "2026-11-30T08:00:25+00:00"
      },
      "live": true,
      "perf": {
-      "score": 51,
+      "score": 54,
       "top": [
-       "Configurações do overlay recolhidas: em Mostrar FPS, um item Configurações do overlay mostra ou esconde o estilo, o tamanho e a opacidade. Os itens do que o overlay mostra só aparecem no estilo detalh…",
-       "Overlay settings folded: under Show FPS, an Overlay settings row shows or hides the style, size and opacity. The rows for what the overlay shows appear only with the detailed style.",
-       "Leitura direta da imagem desenhada no Automático (549): numa Mali-G615, decalques e efeitos que leem a imagem sobre a qual desenham passaram a ler direto, sem cópias: de 27,6 para 29,7 fps em média, e…"
+       "No POCO F7 Ultra, a 1.9.0 no modo Nativo jogou 165 s a 30 fps e 160 s a 60 fps sem crash. Na velocidade, 51,4 fps contra 50,2 sem as proteções novas: nenhum custo que dê para medir.",
+       "On the POCO F7 Ultra, 1.9.0 in Native mode played 165 s at 30 fps and 160 s at 60 fps with no crash. Speed: 51.4 fps against 50.2 without the new guards, so no measurable cost.",
+       "These pads' sensor clock ran almost 2x faster than real time, and the aim sprang back after a movement. That's fixed."
       ]
      },
-     "latest": "v0.5.0-beta",
-     "latestDate": "2026-11-25T14:30:28Z",
+     "latest": "v0.5.4-beta",
+     "latestDate": "2026-11-29T12:03:48Z",
      "basis": "version",
      "releases": [
+      {
+       "tag": "v0.5.4-beta",
+       "name": "BOTWRecompAndroid 0.5.4 (beta 50): mods de código só quando ligados, crash do ator que já sumiu, Maleoon",
+       "date": "2026-11-29T12:03:48Z",
+       "pre": true,
+       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.5.4-beta",
+       "highlights": [
+        {
+         "text": "No POCO F7 Ultra, a 1.9.0 no modo Nativo jogou 165 s a 30 fps e 160 s a 60 fps sem crash. Na velocidade, 51,4 fps contra 50,2 sem as proteções novas: nenhum custo que dê para medir.",
+         "tags": [
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "On the POCO F7 Ultra, 1.9.0 in Native mode played 165 s at 30 fps and 160 s at 60 fps with no crash. Speed: 51.4 fps against 50.2 without the new guards, so no measurable cost.",
+         "tags": [
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "Modo Nativo: não tinha nenhuma dessas proteções. A correção que havia rodava uma instrução depois da que caía, que é exatamente o crash da 611.",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "Native mode: had none of these guards. The fix it had ran one instruction after the one that crashed, which is exactly 611's crash.",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "RADV on Xclipse 530: it runs, but with freezes of a few seconds (383). PanVK isn't supported yet.",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "Página de Mods: um mod com subsdk1 a subsdk9 na pasta exefs ganha uma segunda linha, \": código próprio (módulos exefs)\". Ela vem desligada.",
+         "tags": []
+        },
+        {
+         "text": "Enquanto estiver desligada, o exefs inteiro do mod fica de fora: os módulos e os patches IPS que pulam para eles. Mods só com patches IPS carregam como antes.",
+         "tags": []
+        },
+        {
+         "text": "Quem usa a tradução árabe (que traz o subsdk6): ligue a linha do código próprio dela na página de Mods.",
+         "tags": []
+        }
+       ],
+       "more": 11
+      },
+      {
+       "tag": "v0.5.3-beta",
+       "name": "BOTWRecompAndroid 0.5.3 (beta 49): profundidade de 16 bits, para os Huawei Maleoon",
+       "date": "2026-11-27T18:13:43Z",
+       "pre": true,
+       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.5.3-beta",
+       "highlights": [
+        {
+         "text": "Opção nova: tela inicial Compatibilidade do driver Profundidade de 16 bits (sombras): Automático, D16, D32 ou D24.",
+         "tags": [
+          "compat"
+         ]
+        },
+        {
+         "text": "New option: start screen Driver compatibility 16-bit depth (shadows): Automatic, D16, D32 or D24.",
+         "tags": [
+          "compat"
+         ]
+        },
+        {
+         "text": "RADV on Xclipse 530: it runs, but with freezes of a few seconds (383). PanVK isn't supported yet.",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "Automático nos Maleoon agora é D24, e D32 só se o driver não aceitar o D24. No POCO, o D24 sai praticamente igual ao D16. Nas outras GPUs nada muda: continua D16.",
+         "tags": []
+        },
+        {
+         "text": "Se um formato não puder ser usado para tudo nesse driver, o app troca por outro que possa, e o log diz qual.",
+         "tags": []
+        },
+        {
+         "text": "No Maleoon 920C (240), o driver recusa o D16 e o D32, então o D24 é a opção a testar.",
+         "tags": []
+        },
+        {
+         "text": "O log mostra o formato em uso na linha [vk] depth16:.",
+         "tags": []
+        },
+        {
+         "text": "Mali-G720 / G615: o app pode fechar depois de ~30 min (496, 560). Desde a 0.4.13, alguns jogadores com G720 relatam que os mapeamentos de memória ficam bem abaixo do limite (595); seguimos acompanhand…",
+         "tags": []
+        }
+       ],
+       "more": 10
+      },
+      {
+       "tag": "v0.5.2-beta",
+       "name": "BOTWRecompAndroid 0.5.2 (beta 48): mods de código",
+       "date": "2026-11-27T16:51:47Z",
+       "pre": true,
+       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.5.2-beta",
+       "highlights": [
+        {
+         "text": "Huawei Maleoon: cenas escuras desde a 0.4.0 (516), e um crash no 920C (240): os dois estão ligados ao formato de profundidade; uma opção para testar vem na próxima versão.",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "Huawei Maleoon: dark scenes since 0.4.0 (516), and a crash on the 920C (240): both are tied to the depth format; an option to test comes in the next version.",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "RADV on Xclipse 530: it runs, but with freezes of a few seconds (383). PanVK isn't supported yet.",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "Patches IPS do código do jogo (exefs/.ips, IPS ou IPS32): entram no código do jogo quando ele é compilado.",
+         "tags": []
+        },
+        {
+         "text": "Módulos extras (exefs/subsdk1 a subsdk9, como os feitos com exlaunch): também são compilados e ficam logo depois do código do jogo, onde o Switch os coloca.",
+         "tags": []
+        },
+        {
+         "text": "Em Configurações Mods Importar pasta de mod, escolha a pasta do mod, a que tem romfs e/ou exefs dentro. A tela de Mods ainda fala só em romfs, mas as duas são importadas.",
+         "tags": []
+        },
+        {
+         "text": "No modo Recompilado, ligar, desligar ou trocar um mod de código pede para compilar o código do jogo de novo. A tela inicial avisa, e leva uns 15 minutos no POCO F7 Ultra. No modo Nativo não precisa: v…",
+         "tags": []
+        },
+        {
+         "text": "Os patches valem só para a versão do jogo para a qual foram feitos: o nome do .ips é o build id dessa versão. Um patch de outra versão é ignorado, e o log diz isso.",
+         "tags": []
+        }
+       ],
+       "more": 16
+      },
+      {
+       "tag": "v0.5.1-beta",
+       "name": "BOTWRecompAndroid 0.5.1 (beta 47): crash dos alvos da Pedra Sheikah, movimento dos controles",
+       "date": "2026-11-27T12:52:07Z",
+       "pre": true,
+       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.5.1-beta",
+       "highlights": [
+        {
+         "text": "These pads' sensor clock ran almost 2x faster than real time, and the aim sprang back after a movement. That's fixed.",
+         "tags": [
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "Pro Controller, Joy-Con e controles no modo Switch, ligados pelo driver do Android, agora têm os eixos do giroscópio na ordem certa.",
+         "tags": [
+          "android",
+          "controller"
+         ]
+        },
+        {
+         "text": "A thread de espera da GPU ligada por padrão (PR 466, maxi000q): na Mali, ler o progresso da GPU parava a thread de render até a GPU terminar. Agora ela usa a mesma thread de espera que o Turnip já usa…",
+         "tags": [
+          "android",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Pro Controller, Joy-Con and pads in Switch mode, connected through Android's driver, now get their gyroscope axes in the right order.",
+         "tags": [
+          "android",
+          "controller"
+         ]
+        },
+        {
+         "text": "The GPU-progress waiter thread on by default (PR 466, maxi000q): on Mali, reading the GPU's progress stopped the render thread until the GPU finished. Now it uses the same waiter thread Turnip already…",
+         "tags": [
+          "android",
+          "graphics"
+         ]
+        },
+        {
+         "text": "A correção é do SavageWindRecomp (MIT), o recomp de PC do BOTW, que achou o mesmo crash.",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "O crash da f100a1fb80 (558, 568), com a Estase, é outro ponto e continua aberto.",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "Crash com a Estase em f100a1fb80 (558, 568, 546).",
+         "tags": [
+          "fix"
+         ]
+        }
+       ],
+       "more": 28
+      },
       {
        "tag": "v0.5.0-beta",
        "name": "BOTWRecompAndroid 0.5.0 (beta 46): amiibo",
@@ -167,252 +380,12 @@
         }
        ],
        "more": 12
-      },
-      {
-       "tag": "v0.4.12-beta",
-       "name": "BOTWRecompAndroid 0.4.12 (beta 44): eixos do giroscópio do controle e FIFO no Adreno 7xx",
-       "date": "2026-11-24T13:33:45Z",
-       "pre": true,
-       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.4.12-beta",
-       "highlights": [
-        {
-         "text": "Wait for the screen (FIFO) (start screen, under Driver compatibility; 367): on an Adreno 730 the picture froze for seconds while the sound and the game went on. Waiting for the screen fixed it. The op…",
-         "tags": [
-          "fix",
-          "compat",
-          "android"
-         ]
-        },
-        {
-         "text": "Esperar a tela (FIFO) (tela inicial, em Compatibilidade do driver; 367): num Adreno 730, a imagem congelava por segundos enquanto o som e o jogo continuavam. Esperar a tela resolveu. A opção tem Autom…",
-         "tags": [
-          "compat",
-          "android"
-         ]
-        },
-        {
-         "text": "Mali, mapeamentos de memória (450, 496): no modo de cópias da Mali, cada página que o jogo escrevia era liberada sozinha, e isso partia o mapa de memória até o limite do Android (~65 mil) depois de me…",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "Leitura dos alvos no lugar na Mali (PR 507, Propinbo): a opção \"Leitura direta da imagem desenhada\" (tela inicial, em Compatibilidade do driver) agora também pode ser ligada na Mali.",
-         "tags": [
-          "compat"
-         ]
-        },
-        {
-         "text": "O log agora registra o clock da GPU quando o jogo cai para 20 fps, nos aparelhos em que o Android deixa o app ler (no POCO não deixa).",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "Controller gyro axes (Settings Controls; 511, 521): for controllers whose gyroscope reports its axes in another order, like the DataFrog B01 and the Flydigi Direwolf 4, where the aim moves sideways wh…",
-         "tags": [
-          "controller"
-         ]
-        },
-        {
-         "text": "Mali, memory mappings (450, 496): in Mali's copy mode, each page the game wrote was opened on its own, which split the memory map until Android's limit (~65,000) after half an hour. Now one write open…",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "Mali, 16 and 8-bit integer targets: the shader now writes the low bits of the value, as the Switch does, instead of Mali saturating it. From Savage Wind Recomp, where it fixed the NPCs' speech bubbles…",
-         "tags": [
-          "fix"
-         ]
-        }
-       ],
-       "more": 18
-      },
-      {
-       "tag": "v0.4.11-beta",
-       "name": "BOTWRecompAndroid 0.4.11 (beta 43): o jogo não fecha mais por falta de memória no Adreno 640",
-       "date": "2026-11-21T23:30:59Z",
-       "pre": true,
-       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.4.11-beta",
-       "highlights": [
-        {
-         "text": "Nothing changes on the POCO F7 Ultra (Adreno 830). I tested a simulated out-of-memory there: the game kept going without freezing, at the same performance.",
-         "tags": [
-          "perf",
-          "fix",
-          "android"
-         ]
-        },
-        {
-         "text": "O que muda: num Adreno 6xx com 8 GB de RAM ou menos, o Automático agora deixa essa opção desligada, e o jogo trabalha com cópias. A tela inicial avisa isso embaixo da opção. Com cópias, o mesmo aparel…",
-         "tags": [
-          "perf",
-          "android"
-         ]
-        },
-        {
-         "text": "4 GB de RAM: perto de 20 fps no mundo, e o fps cai quando o aparelho esquenta.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "4 GB RAM: close to 20 fps in the world, and fps drops as the device heats up.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "A causa: no Turnip, a opção Memória do jogo na GPU (Turnip) no Automático coloca os ~3,1 GB da memória do jogo direto na GPU. Num aparelho com 8 GB, isso deixava pouca memória para o próprio driver.",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "No POCO F7 Ultra (Adreno 830) nada muda. Testei lá a falta de memória simulada: o jogo continuou sem travar e com o mesmo desempenho.",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "Quem tem um Adreno 6xx com 8 GB: jogue como antes e conte se o jogo ainda fecha. Se fechar, mande o botwrecomp-log-previous.txt (Configurações Arquivos).",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "The cause: on Turnip, Game memory on the GPU (Turnip) on Automatic puts the game's ~3.1 GB of memory straight on the GPU. On an 8 GB device, that left little memory for the driver itself.",
-         "tags": [
-          "android"
-         ]
-        }
-       ],
-       "more": 14
-      },
-      {
-       "tag": "v0.4.10-beta",
-       "name": "BOTWRecompAndroid 0.4.10 (beta 42): uma correção para o travamento na Mali",
-       "date": "2026-11-21T15:06:56Z",
-       "pre": true,
-       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.4.10-beta",
-       "highlights": [
-        {
-         "text": "On the POCO F7 Ultra (Turnip) the game's memory lives on the GPU and nothing is copied back, which is why it never froze there. Also tested there in copy mode, with no performance cost.",
-         "tags": [
-          "perf",
-          "android"
-         ]
-        },
-        {
-         "text": "4 GB de RAM: perto de 20 fps no mundo, e o fps cai quando o aparelho esquenta.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "4 GB RAM: close to 20 fps in the world, and fps drops as the device heats up.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "Adreno 640 com 8 GB: \"Memória do jogo na GPU (Turnip)\" no Automático pode esgotar a memória do driver e fechar o jogo depois de alguns minutos (520). Desligue em Configurações Prelaunch Compatibilidad…",
-         "tags": [
-          "compat",
-          "android"
-         ]
-        },
-        {
-         "text": "Adreno 640 with 8 GB: \"Game memory on the GPU (Turnip)\" on Automatic can exhaust the driver's memory and close the game after a few minutes (520). Turn it off in Settings Prelaunch Driver compatibilit…",
-         "tags": [
-          "compat",
-          "android"
-         ]
-        },
-        {
-         "text": "No POCO F7 Ultra (Turnip) a memória do jogo fica na própria GPU e nada volta, por isso ele nunca travou. Testada lá também no modo cópia, sem perda de desempenho.",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "The fix: only what the GPU changed goes back, word by word, and each word is written only if the game hasn't changed it meanwhile. The game's write is never lost.",
-         "tags": [
-          "fix"
-         ]
-        },
-        {
-         "text": "The Switch-style core turns option stays in Settings, but it didn't help with this freeze: you can leave it off.",
-         "tags": [
-          "fix"
-         ]
-        }
-       ],
-       "more": 14
-      },
-      {
-       "tag": "v0.4.9-beta",
-       "name": "BOTWRecompAndroid 0.4.9 (beta 41): uma opção contra o travamento, e telas mais quadradas",
-       "date": "2026-11-21T04:30:22Z",
-       "pre": true,
-       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.4.9-beta",
-       "highlights": [
-        {
-         "text": "4 GB de RAM: perto de 20 fps no mundo, e o fps cai quando o aparelho esquenta.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "4 GB RAM: close to 20 fps in the world, and fps drops as the device heats up.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "The game can freeze after a few minutes (401 on Mali-G1, 489 on an Adreno 710): try the new option above.",
-         "tags": [
-          "fix",
-          "android"
-         ]
-        },
-        {
-         "text": "O jogo pode travar depois de alguns minutos (401 na Mali-G1, 489 numa Adreno 710): experimente a opção nova acima.",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "New option: Settings Switch-style core turns (experimental). Threads that share a core take turns on cores 0 to 2, not only on core 0. It's off by default. If you get the freeze: turn it on, play as b…",
-         "tags": [
-          "fix"
-         ]
-        },
-        {
-         "text": "Freeze report: running threads say which app function they're in and which core's turn they hold, and threads stuck in an app function or holding a turn show where they are.",
-         "tags": [
-          "fix"
-         ]
-        },
-        {
-         "text": "RADV on Xclipse 530: the game crashes inside the RADV driver when entering the world (383). PanVK isn't supported yet (497, 503).",
-         "tags": [
-          "fix"
-         ]
-        },
-        {
-         "text": "Nova opção: Configurações Turnos por núcleo como no Switch (experimental). As threads que dividem um núcleo se revezam nos núcleos 0 a 2, e não só no 0. Vem desligada. Quem tem o travamento: ligue, jo…",
-         "tags": []
-        }
-       ],
-       "more": 12
       }
      ],
-     "olderHidden": 12,
+     "olderHidden": 16,
      "newerPre": null,
      "status": "recommended",
-     "reason": "18 nouvelles versions · spécifique Android, Performances, Correctifs, Compatibilité"
+     "reason": "22 nouvelles versions · spécifique Android, Performances, Correctifs, Compatibilité"
     }
    ]
   },
@@ -434,93 +407,503 @@
       "seenAt": "2026-11-22T08:30:31+00:00"
      },
      "live": false,
-     "latest": "80f2749",
-     "latestDate": "2026-11-27T07:11:13Z",
+     "latest": "a12f590",
+     "latestDate": "2026-11-30T07:59:51Z",
      "basis": "commit",
      "newerPre": null,
      "releases": [
       {
-       "tag": "1229 commits",
+       "tag": "1684 commits",
        "name": "Nouveaux commits sur main",
-       "date": "2026-11-27T07:11:13Z",
+       "date": "2026-11-30T07:59:51Z",
        "pre": false,
        "url": "https://github.com/seedds/nxnative/compare/a00f03b...main",
        "highlights": [
         {
-         "text": "games/naruto-storm3: enable native 60 fps",
+         "text": "game/sonic-forces: render gameplay at 60 fps",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "mac/front: keep variable refresh at 60 and 30 fps on the 120 Hz link (PR #3448)",
          "tags": [
           "perf",
           "mac"
          ]
         },
         {
-         "text": "game: Pokémon: Let's Go, Eevee! targets 60 fps",
+         "text": "game: run Overcooked! Special Edition at 60 fps",
          "tags": [
           "perf"
          ]
         },
         {
-         "text": "game/pikachu: target 60 fps with matched timing functions",
+         "text": "game: default Overcooked! 2 to 60 fps",
          "tags": [
           "perf"
          ]
         },
         {
-         "text": "game/alien-isolation: default to 60 fps",
+         "text": "game: Romancing SaGa 3 adds an experimental 60 fps mode",
          "tags": [
           "perf"
          ]
         },
         {
-         "text": "game: run Naruto Storm Connections at 60 fps",
+         "text": "game/torna: default to 60 fps with matched camera timing",
          "tags": [
           "perf"
          ]
         },
         {
-         "text": "host/nvn: honour fps_hold at 120 fps (PR #3339)",
+         "text": "game: ACE COMBAT 7 targets 60 fps",
          "tags": [
           "perf"
          ]
         },
         {
-         "text": "games/dsr: floor 60 fps FXR emitter intervals to 30 Hz",
+         "text": "game: default Romancing SaGa 2 to 60 fps",
          "tags": [
           "perf"
          ]
         },
         {
-         "text": "game: target 60 fps in Outer Wilds",
+         "text": "games/hogwarts: default to 60 fps",
          "tags": [
           "perf"
          ]
         },
         {
-         "text": "game: target 60 fps in Apollo Justice: Ace Attorney Trilogy",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "game: Captain Tsubasa 2 World Fighters defaults to 60 fps",
+         "text": "game: Tomodachi Life targets 60 fps with host pacing",
          "tags": [
           "perf"
          ]
         }
        ],
-       "more": 234
+       "more": 207
       }
      ],
      "perf": {
-      "score": 11,
+      "score": 16,
       "top": [
-       "games/naruto-storm3: enable native 60 fps",
-       "game: Pokémon: Let's Go, Eevee! targets 60 fps",
-       "game/pikachu: target 60 fps with matched timing functions"
+       "game/sonic-forces: render gameplay at 60 fps",
+       "mac/front: keep variable refresh at 60 and 30 fps on the 120 Hz link (PR #3448)",
+       "game: run Overcooked! Special Edition at 60 fps"
       ]
      },
      "status": "recommended",
-     "reason": "1229 commits depuis ta compilation · spécifique Mac, Performances"
+     "reason": "1684 commits depuis ta compilation · spécifique Mac, Performances, Graphismes"
+    }
+   ]
+  },
+  {
+   "id": "azahar",
+   "name": "Azahar",
+   "kind": "emu",
+   "sys": "3DS",
+   "repo": "https://github.com/azahar-emu/azahar",
+   "notesUrl": null,
+   "rebuild": false,
+   "targets": [
+    {
+     "device": "mac",
+     "label": null,
+     "installed": {
+      "version": "2126.2",
+      "installedAt": "2026-10-08T21:50:54+00:00",
+      "seenAt": "2026-11-30T08:00:07+00:00"
+     },
+     "live": true,
+     "perf": {
+      "score": 12,
+      "top": [
+       "Addressed a performance regression caused by broken surface recycling first introduced in 2126.1, which primarily resulted in reduced performance when using the OpenGL renderer.",
+       "Fixed an issue which could prevent shader cache from working correctly when using the OpenGL renderer.",
+       "Addressed a performance issue in the Vulkan renderer when Skip Duplicate Frames is enabled."
+      ]
+     },
+     "latest": "2127.1",
+     "latestDate": "2026-11-29T21:38:39Z",
+     "basis": "version",
+     "releases": [
+      {
+       "tag": "2127.1",
+       "name": "Azahar 2127.1",
+       "date": "2026-11-29T21:38:39Z",
+       "pre": false,
+       "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.1",
+       "highlights": [
+        {
+         "text": "Addressed a performance regression caused by broken surface recycling first introduced in 2126.1, which primarily resulted in reduced performance when using the OpenGL renderer.",
+         "tags": [
+          "perf",
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Fixed an issue which could prevent shader cache from working correctly when using the OpenGL renderer.",
+         "tags": [
+          "perf",
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Addressed a performance issue in the Vulkan renderer when Skip Duplicate Frames is enabled.",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Previous issues present when using the Anime4K texture filter with the Vulkan renderer have now been fixed, and because of this, Anime4K is now selectable again when using the Vulkan renderer.",
+         "tags": [
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Fixed an issue where DLC wouldn't work correctly if used with a ROM bundle which had been \"inserted\" into the emulated 3DS's game cartridge slot.",
+         "tags": [
+          "fix",
+          "compat"
+         ]
+        },
+        {
+         "text": "Fixed an issue which could cause phantom inputs on the emulated touchscreen when certain hotkeys were used.",
+         "tags": [
+          "fix",
+          "controller"
+         ]
+        },
+        {
+         "text": "Fixed an issue where the initially generated touch overlay layout after a fresh install could be built with an incorrect screen area measurement, resulting in buttons sometimes being placed partially …",
+         "tags": [
+          "fix",
+          "controller"
+         ]
+        },
+        {
+         "text": "Because of recent changes to how Azahar's settings are handled on Android, this likely doesn't change anything on the user's end, and is mostly a correctness fix.",
+         "tags": [
+          "fix",
+          "android"
+         ]
+        }
+       ],
+       "more": 6
+      },
+      {
+       "tag": "2127.0.1",
+       "name": "Azahar 2127.0.1",
+       "date": "2026-11-24T22:55:12Z",
+       "pre": false,
+       "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.0.1",
+       "highlights": [
+        {
+         "text": "Fixed an issue which prevented the universal macOS build from launching on ARM64 devices due to missing libraries.",
+         "tags": [
+          "fix",
+          "mac"
+         ]
+        },
+        {
+         "text": "The other is a problem which prevented the universal macOS build of Azahar from loading correctly on ARM64 (aka \"Apple Silicon\") devices.",
+         "tags": [
+          "mac"
+         ]
+        },
+        {
+         "text": "Fixed an issue where, in certain areas of Azahar's user interface, ROMs with certain file extensions would sometimes not be recognized correctly as valid 3DS ROMs.",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "One is an issue which could prevent certain ROM types from being correctly recognized in Azahar's user interface in certain scenarios.",
+         "tags": []
+        }
+       ],
+       "more": 0
+      },
+      {
+       "tag": "2127.0",
+       "name": "Azahar 2127.0",
+       "date": "2026-11-23T18:58:11Z",
+       "pre": false,
+       "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.0",
+       "highlights": [
+        {
+         "text": "Fixes OpenGL shader cache not working properly on Android vanilla and MacOS builds.",
+         "tags": [
+          "perf",
+          "fix",
+          "mac",
+          "android"
+         ]
+        },
+        {
+         "text": "Added a visual warning that prompts users to reset the vulkan shader cache if the emulator crashes during cache loading.",
+         "tags": [
+          "perf",
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Improves performance on most Android devices, with a 15% performance boost observed on a Mali device.",
+         "tags": [
+          "perf",
+          "android"
+         ]
+        },
+        {
+         "text": "Fixes a stuttering music issue in Shinobi 3D.",
+         "tags": [
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "Implemented improvements for Azahar's texture codec, resulting in greatly improved texture handling performance and general performance improvements in many games.",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Fixed an issue in the video core which could cause performance slowdowns on weaker devices when running non-60fps games.",
+         "tags": [
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "Implemented a significantly faster new interpreter for JIT-less environments, named FastInterp, which replaces the old DynCom interpreter.",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Added a new \"Limit frames ahead of GPU\" setting which further improves latency at the cost of some performance.",
+         "tags": [
+          "perf"
+         ]
+        }
+       ],
+       "more": 112
+      }
+     ],
+     "olderHidden": 0,
+     "newerPre": {
+      "tag": "2127.1-rc1",
+      "date": "2026-11-27T21:19:05Z",
+      "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.1-rc1"
+     },
+     "status": "recommended",
+     "reason": "3 nouvelles versions · spécifique Mac, Performances, Correctifs, Compatibilité"
+    },
+    {
+     "device": "ayn",
+     "label": null,
+     "installed": {
+      "version": "2126.2-vanilla",
+      "installedAt": "2026-11-11T10:38:13+00:00",
+      "seenAt": "2026-11-30T08:00:07+00:00"
+     },
+     "live": true,
+     "perf": {
+      "score": 12,
+      "top": [
+       "Addressed a performance regression caused by broken surface recycling first introduced in 2126.1, which primarily resulted in reduced performance when using the OpenGL renderer.",
+       "Fixed an issue which could prevent shader cache from working correctly when using the OpenGL renderer.",
+       "Addressed a performance issue in the Vulkan renderer when Skip Duplicate Frames is enabled."
+      ]
+     },
+     "latest": "2127.1",
+     "latestDate": "2026-11-29T21:38:39Z",
+     "basis": "version",
+     "releases": [
+      {
+       "tag": "2127.1",
+       "name": "Azahar 2127.1",
+       "date": "2026-11-29T21:38:39Z",
+       "pre": false,
+       "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.1",
+       "highlights": [
+        {
+         "text": "Addressed a performance regression caused by broken surface recycling first introduced in 2126.1, which primarily resulted in reduced performance when using the OpenGL renderer.",
+         "tags": [
+          "perf",
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Fixed an issue which could prevent shader cache from working correctly when using the OpenGL renderer.",
+         "tags": [
+          "perf",
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Addressed a performance issue in the Vulkan renderer when Skip Duplicate Frames is enabled.",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Previous issues present when using the Anime4K texture filter with the Vulkan renderer have now been fixed, and because of this, Anime4K is now selectable again when using the Vulkan renderer.",
+         "tags": [
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Fixed an issue where DLC wouldn't work correctly if used with a ROM bundle which had been \"inserted\" into the emulated 3DS's game cartridge slot.",
+         "tags": [
+          "fix",
+          "compat"
+         ]
+        },
+        {
+         "text": "Fixed an issue which could cause phantom inputs on the emulated touchscreen when certain hotkeys were used.",
+         "tags": [
+          "fix",
+          "controller"
+         ]
+        },
+        {
+         "text": "Fixed an issue where the initially generated touch overlay layout after a fresh install could be built with an incorrect screen area measurement, resulting in buttons sometimes being placed partially …",
+         "tags": [
+          "fix",
+          "controller"
+         ]
+        },
+        {
+         "text": "Because of recent changes to how Azahar's settings are handled on Android, this likely doesn't change anything on the user's end, and is mostly a correctness fix.",
+         "tags": [
+          "fix",
+          "android"
+         ]
+        }
+       ],
+       "more": 6
+      },
+      {
+       "tag": "2127.0.1",
+       "name": "Azahar 2127.0.1",
+       "date": "2026-11-24T22:55:12Z",
+       "pre": false,
+       "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.0.1",
+       "highlights": [
+        {
+         "text": "Fixed an issue which prevented the universal macOS build from launching on ARM64 devices due to missing libraries.",
+         "tags": [
+          "fix",
+          "mac"
+         ]
+        },
+        {
+         "text": "The other is a problem which prevented the universal macOS build of Azahar from loading correctly on ARM64 (aka \"Apple Silicon\") devices.",
+         "tags": [
+          "mac"
+         ]
+        },
+        {
+         "text": "Fixed an issue where, in certain areas of Azahar's user interface, ROMs with certain file extensions would sometimes not be recognized correctly as valid 3DS ROMs.",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "One is an issue which could prevent certain ROM types from being correctly recognized in Azahar's user interface in certain scenarios.",
+         "tags": []
+        }
+       ],
+       "more": 0
+      },
+      {
+       "tag": "2127.0",
+       "name": "Azahar 2127.0",
+       "date": "2026-11-23T18:58:11Z",
+       "pre": false,
+       "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.0",
+       "highlights": [
+        {
+         "text": "Fixes OpenGL shader cache not working properly on Android vanilla and MacOS builds.",
+         "tags": [
+          "perf",
+          "fix",
+          "mac",
+          "android"
+         ]
+        },
+        {
+         "text": "Added a visual warning that prompts users to reset the vulkan shader cache if the emulator crashes during cache loading.",
+         "tags": [
+          "perf",
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Improves performance on most Android devices, with a 15% performance boost observed on a Mali device.",
+         "tags": [
+          "perf",
+          "android"
+         ]
+        },
+        {
+         "text": "Fixes a stuttering music issue in Shinobi 3D.",
+         "tags": [
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "Implemented improvements for Azahar's texture codec, resulting in greatly improved texture handling performance and general performance improvements in many games.",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Fixed an issue in the video core which could cause performance slowdowns on weaker devices when running non-60fps games.",
+         "tags": [
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "Implemented a significantly faster new interpreter for JIT-less environments, named FastInterp, which replaces the old DynCom interpreter.",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Added a new \"Limit frames ahead of GPU\" setting which further improves latency at the cost of some performance.",
+         "tags": [
+          "perf"
+         ]
+        }
+       ],
+       "more": 112
+      }
+     ],
+     "olderHidden": 0,
+     "newerPre": {
+      "tag": "2127.1-rc1",
+      "date": "2026-11-27T21:19:05Z",
+      "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.1-rc1"
+     },
+     "status": "recommended",
+     "reason": "3 nouvelles versions · spécifique Android, Performances, Correctifs, Compatibilité"
     }
    ]
   },
@@ -539,7 +922,7 @@
      "installed": {
       "version": "0.5.1",
       "installedAt": "2026-11-11T10:39:01+00:00",
-      "seenAt": "2026-11-27T08:00:23+00:00"
+      "seenAt": "2026-11-30T08:00:24+00:00"
      },
      "live": true,
      "perf": {
@@ -679,7 +1062,7 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "devel-build",
-      "date": "2026-11-27T03:47:03Z",
+      "date": "2026-11-30T04:41:58Z",
       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
      },
      "status": "recommended",
@@ -691,7 +1074,7 @@
      "installed": {
       "version": "0.5.0",
       "installedAt": "2026-11-05T16:42:04+00:00",
-      "seenAt": "2026-11-27T08:00:23+00:00"
+      "seenAt": "2026-11-30T08:00:24+00:00"
      },
      "live": true,
      "perf": {
@@ -895,284 +1278,11 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "devel-build",
-      "date": "2026-11-27T03:47:03Z",
+      "date": "2026-11-30T04:41:58Z",
       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
      },
      "status": "recommended",
      "reason": "3 nouvelles versions · spécifique Android, Performances, Correctifs, Graphismes"
-    }
-   ]
-  },
-  {
-   "id": "azahar",
-   "name": "Azahar",
-   "kind": "emu",
-   "sys": "3DS",
-   "repo": "https://github.com/azahar-emu/azahar",
-   "notesUrl": null,
-   "rebuild": false,
-   "targets": [
-    {
-     "device": "mac",
-     "label": null,
-     "installed": {
-      "version": "2126.2",
-      "installedAt": "2026-10-08T21:50:54+00:00",
-      "seenAt": "2026-11-27T08:00:04+00:00"
-     },
-     "live": true,
-     "perf": {
-      "score": 9,
-      "top": [
-       "Fixes OpenGL shader cache not working properly on Android vanilla and MacOS builds.",
-       "Added a visual warning that prompts users to reset the vulkan shader cache if the emulator crashes during cache loading.",
-       "Improves performance on most Android devices, with a 15% performance boost observed on a Mali device."
-      ]
-     },
-     "latest": "2127.0.1",
-     "latestDate": "2026-11-24T22:55:12Z",
-     "basis": "version",
-     "releases": [
-      {
-       "tag": "2127.0.1",
-       "name": "Azahar 2127.0.1",
-       "date": "2026-11-24T22:55:12Z",
-       "pre": false,
-       "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.0.1",
-       "highlights": [
-        {
-         "text": "Fixed an issue which prevented the universal macOS build from launching on ARM64 devices due to missing libraries.",
-         "tags": [
-          "fix",
-          "mac"
-         ]
-        },
-        {
-         "text": "The other is a problem which prevented the universal macOS build of Azahar from loading correctly on ARM64 (aka \"Apple Silicon\") devices.",
-         "tags": [
-          "mac"
-         ]
-        },
-        {
-         "text": "Fixed an issue where, in certain areas of Azahar's user interface, ROMs with certain file extensions would sometimes not be recognized correctly as valid 3DS ROMs.",
-         "tags": [
-          "fix"
-         ]
-        },
-        {
-         "text": "One is an issue which could prevent certain ROM types from being correctly recognized in Azahar's user interface in certain scenarios.",
-         "tags": []
-        }
-       ],
-       "more": 0
-      },
-      {
-       "tag": "2127.0",
-       "name": "Azahar 2127.0",
-       "date": "2026-11-23T18:58:11Z",
-       "pre": false,
-       "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.0",
-       "highlights": [
-        {
-         "text": "Fixes OpenGL shader cache not working properly on Android vanilla and MacOS builds.",
-         "tags": [
-          "perf",
-          "fix",
-          "mac",
-          "android"
-         ]
-        },
-        {
-         "text": "Added a visual warning that prompts users to reset the vulkan shader cache if the emulator crashes during cache loading.",
-         "tags": [
-          "perf",
-          "fix",
-          "graphics"
-         ]
-        },
-        {
-         "text": "Improves performance on most Android devices, with a 15% performance boost observed on a Mali device.",
-         "tags": [
-          "perf",
-          "android"
-         ]
-        },
-        {
-         "text": "Fixes a stuttering music issue in Shinobi 3D.",
-         "tags": [
-          "perf",
-          "fix"
-         ]
-        },
-        {
-         "text": "Implemented improvements for Azahar's texture codec, resulting in greatly improved texture handling performance and general performance improvements in many games.",
-         "tags": [
-          "perf",
-          "graphics"
-         ]
-        },
-        {
-         "text": "Fixed an issue in the video core which could cause performance slowdowns on weaker devices when running non-60fps games.",
-         "tags": [
-          "perf",
-          "fix"
-         ]
-        },
-        {
-         "text": "Implemented a significantly faster new interpreter for JIT-less environments, named FastInterp, which replaces the old DynCom interpreter.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "Added a new \"Limit frames ahead of GPU\" setting which further improves latency at the cost of some performance.",
-         "tags": [
-          "perf"
-         ]
-        }
-       ],
-       "more": 112
-      }
-     ],
-     "olderHidden": 0,
-     "newerPre": {
-      "tag": "2127.0-rc5",
-      "date": "2026-11-21T02:41:39Z",
-      "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.0-rc5"
-     },
-     "status": "recommended",
-     "reason": "2 nouvelles versions · spécifique Mac, Performances, Correctifs, Graphismes"
-    },
-    {
-     "device": "ayn",
-     "label": null,
-     "installed": {
-      "version": "2126.2-vanilla",
-      "installedAt": "2026-11-11T10:38:13+00:00",
-      "seenAt": "2026-11-27T08:00:04+00:00"
-     },
-     "live": true,
-     "perf": {
-      "score": 9,
-      "top": [
-       "Fixes OpenGL shader cache not working properly on Android vanilla and MacOS builds.",
-       "Added a visual warning that prompts users to reset the vulkan shader cache if the emulator crashes during cache loading.",
-       "Improves performance on most Android devices, with a 15% performance boost observed on a Mali device."
-      ]
-     },
-     "latest": "2127.0.1",
-     "latestDate": "2026-11-24T22:55:12Z",
-     "basis": "version",
-     "releases": [
-      {
-       "tag": "2127.0.1",
-       "name": "Azahar 2127.0.1",
-       "date": "2026-11-24T22:55:12Z",
-       "pre": false,
-       "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.0.1",
-       "highlights": [
-        {
-         "text": "Fixed an issue which prevented the universal macOS build from launching on ARM64 devices due to missing libraries.",
-         "tags": [
-          "fix",
-          "mac"
-         ]
-        },
-        {
-         "text": "The other is a problem which prevented the universal macOS build of Azahar from loading correctly on ARM64 (aka \"Apple Silicon\") devices.",
-         "tags": [
-          "mac"
-         ]
-        },
-        {
-         "text": "Fixed an issue where, in certain areas of Azahar's user interface, ROMs with certain file extensions would sometimes not be recognized correctly as valid 3DS ROMs.",
-         "tags": [
-          "fix"
-         ]
-        },
-        {
-         "text": "One is an issue which could prevent certain ROM types from being correctly recognized in Azahar's user interface in certain scenarios.",
-         "tags": []
-        }
-       ],
-       "more": 0
-      },
-      {
-       "tag": "2127.0",
-       "name": "Azahar 2127.0",
-       "date": "2026-11-23T18:58:11Z",
-       "pre": false,
-       "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.0",
-       "highlights": [
-        {
-         "text": "Fixes OpenGL shader cache not working properly on Android vanilla and MacOS builds.",
-         "tags": [
-          "perf",
-          "fix",
-          "mac",
-          "android"
-         ]
-        },
-        {
-         "text": "Added a visual warning that prompts users to reset the vulkan shader cache if the emulator crashes during cache loading.",
-         "tags": [
-          "perf",
-          "fix",
-          "graphics"
-         ]
-        },
-        {
-         "text": "Improves performance on most Android devices, with a 15% performance boost observed on a Mali device.",
-         "tags": [
-          "perf",
-          "android"
-         ]
-        },
-        {
-         "text": "Fixes a stuttering music issue in Shinobi 3D.",
-         "tags": [
-          "perf",
-          "fix"
-         ]
-        },
-        {
-         "text": "Implemented improvements for Azahar's texture codec, resulting in greatly improved texture handling performance and general performance improvements in many games.",
-         "tags": [
-          "perf",
-          "graphics"
-         ]
-        },
-        {
-         "text": "Fixed an issue in the video core which could cause performance slowdowns on weaker devices when running non-60fps games.",
-         "tags": [
-          "perf",
-          "fix"
-         ]
-        },
-        {
-         "text": "Implemented a significantly faster new interpreter for JIT-less environments, named FastInterp, which replaces the old DynCom interpreter.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "Added a new \"Limit frames ahead of GPU\" setting which further improves latency at the cost of some performance.",
-         "tags": [
-          "perf"
-         ]
-        }
-       ],
-       "more": 112
-      }
-     ],
-     "olderHidden": 0,
-     "newerPre": {
-      "tag": "2127.0-rc5",
-      "date": "2026-11-21T02:41:39Z",
-      "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.0-rc5"
-     },
-     "status": "recommended",
-     "reason": "2 nouvelles versions · spécifique Android, Performances, Correctifs, Graphismes"
     }
    ]
   },
@@ -1191,7 +1301,7 @@
      "installed": {
       "version": "2.0.3",
       "installedAt": "2026-11-06T05:36:58+00:00",
-      "seenAt": "2026-11-27T08:00:21+00:00"
+      "seenAt": "2026-11-30T08:00:23+00:00"
      },
      "live": true,
      "perf": {
@@ -1213,7 +1323,7 @@
      "installed": {
       "version": "0.1.0",
       "installedAt": "2026-07-28T07:05:23+00:00",
-      "seenAt": "2026-11-27T08:00:21+00:00"
+      "seenAt": "2026-11-30T08:00:23+00:00"
      },
      "live": true,
      "perf": {
@@ -1502,7 +1612,7 @@
      "installed": {
       "version": "1.4.0",
       "installedAt": "2026-11-11T10:38:35+00:00",
-      "seenAt": "2026-11-27T08:00:21+00:00"
+      "seenAt": "2026-11-30T08:00:22+00:00"
      },
      "live": true,
      "perf": {
@@ -1594,6 +1704,317 @@
    ]
   },
   {
+   "id": "ryujinx",
+   "name": "Ryujinx (Ryubing)",
+   "kind": "emu",
+   "sys": "Switch",
+   "repo": "https://git.ryujinx.app/ryubing/ryujinx",
+   "notesUrl": null,
+   "rebuild": false,
+   "targets": [
+    {
+     "device": "mac",
+     "label": null,
+     "installed": {
+      "version": "1.3.3",
+      "installedAt": "2025-10-11T07:19:21+00:00",
+      "seenAt": "2026-11-22T08:30:18+00:00"
+     },
+     "live": false,
+     "perf": {
+      "score": 3,
+      "top": [
+       "These changes may reduce some 0 FPS situations, but do not resolve every macOS deadlock.",
+       "May improve performance with high-resolution texture mods and reduce the need to increase emulated memory in some cases.",
+       "This may reduce stuttering on faster systems, but can worsen performance on slower CPUs."
+      ]
+     },
+     "latest": "1.4.0",
+     "latestDate": "2026-11-30T01:34:04Z",
+     "basis": "version",
+     "releases": [
+      {
+       "tag": "1.4.0",
+       "name": "1.4.0",
+       "date": "2026-11-30T01:34:04Z",
+       "pre": false,
+       "url": "https://git.ryujinx.app/projects/Ryubing/releases/tag/1.4.0",
+       "highlights": [
+        {
+         "text": "These changes may reduce some 0 FPS situations, but do not resolve every macOS deadlock.",
+         "tags": [
+          "perf",
+          "mac"
+         ]
+        },
+        {
+         "text": "May improve performance with high-resolution texture mods and reduce the need to increase emulated memory in some cases.",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "This may reduce stuttering on faster systems, but can worsen performance on slower CPUs.",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Updated MoltenVK, added a native audio backend and Liquid Glass app icon, and fixed several rendering, Hypervisor, and application packaging issues.",
+         "tags": [
+          "fix",
+          "mac",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Fixed the incorrect Save button text in the user editor. (by @EscoDev, ryujinx!280)",
+         "tags": [
+          "fix",
+          "controller",
+          "save"
+         ]
+        },
+        {
+         "text": "Updated native audio, video, graphics, and other dependencies, including security fixes.",
+         "tags": [
+          "security",
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Fixed invalid texture coordinates producing white backdrops in Animal Crossing: New Horizons on Apple Silicon. (by mtmasantana, integrated",
+         "tags": [
+          "fix",
+          "mac",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Prevents some SDK 20+ games from crashing when requesting an applet, such as the controller applet.",
+         "tags": [
+          "fix",
+          "mac",
+          "controller"
+         ]
+        }
+       ],
+       "more": 382
+      }
+     ],
+     "olderHidden": 0,
+     "newerPre": null,
+     "status": "recommended",
+     "reason": "1 nouvelle version · spécifique Mac, Sécurité, Performances, Correctifs"
+    }
+   ]
+  },
+  {
+   "id": "eden-duo",
+   "name": "Eden Duo",
+   "kind": "emu",
+   "sys": "Switch (double écran)",
+   "repo": "https://github.com/igawa6/eden-duo",
+   "notesUrl": null,
+   "rebuild": false,
+   "targets": [
+    {
+     "device": "ayn",
+     "label": null,
+     "installed": {
+      "version": "1.3.4",
+      "installedAt": "2026-11-05T22:32:10+00:00",
+      "seenAt": "2026-11-30T08:00:14+00:00"
+     },
+     "live": true,
+     "perf": {
+      "score": 2,
+      "top": [
+       "Eden Duo is updated to the latest Eden nightly (v1795656132.1cd2ecd562, 2026-11-26), with upstream's newest emulation fixes, among them faster texture handling, fewer stalls after texture decoding and…",
+       "The \"Loading...\" box now closes once the game starts, also when the disk shader cache is turned off."
+      ]
+     },
+     "latest": "v1.4.1",
+     "latestDate": "2026-11-27T18:38:49Z",
+     "basis": "version",
+     "releases": [
+      {
+       "tag": "v1.4.1",
+       "name": "Eden Duo 1.4.1",
+       "date": "2026-11-27T18:38:49Z",
+       "pre": false,
+       "url": "https://github.com/igawa6/eden-duo/releases/tag/v1.4.1",
+       "highlights": [
+        {
+         "text": "Eden Duo is updated to the latest Eden nightly (v1795656132.1cd2ecd562, 2026-11-26), with upstream's newest emulation fixes, among them faster texture handling, fewer stalls after texture decoding and…",
+         "tags": [
+          "perf",
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "The \"Loading...\" box now closes once the game starts, also when the disk shader cache is turned off.",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Opening a game no longer briefly freezes the app while it looks the game up in a large library.",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "Requires Android 13+ (arm64). A second display is not needed.",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Pokémon Legends: Arceus and Xenoblade Chronicles X: Definitive Edition companion support.",
+         "tags": []
+        },
+        {
+         "text": "The companion list in the app now also knows the community companions released since 1.4.0: Star Ocean The Second Story R, Pokémon Legends: Z-A, FINAL FANTASY RESONANCE, The Legend of Zelda: Tears of …",
+         "tags": []
+        },
+        {
+         "text": "Pokémon Legends: Arceus: requires Eden Duo 1.4.0 or newer (companion 1.0.0)",
+         "tags": []
+        },
+        {
+         "text": "Xenoblade Chronicles X: Definitive Edition: requires Eden Duo 1.4.0 or newer (companion 1.0.0)",
+         "tags": []
+        }
+       ],
+       "more": 1
+      },
+      {
+       "tag": "v1.4.0",
+       "name": "Eden Duo 1.4.0",
+       "date": "2026-11-15T17:17:38Z",
+       "pre": false,
+       "url": "https://github.com/igawa6/eden-duo/releases/tag/v1.4.0",
+       "highlights": [
+        {
+         "text": "Runtime 25: pane size values (@screen.panew, @screen.paneh) and a second canvas (canvasalt, rectalt) so one companion can fit both a second display and a shared screen, stick clicks (L3, R3) as button…",
+         "tags": [
+          "compat",
+          "controller"
+         ]
+        },
+        {
+         "text": "Companions on one screen. A new Simulated mode shows the game and its companion together on a single display, so phones, tablets and foldables can use companions without a second screen. Find it in Se…",
+         "tags": [
+          "graphics"
+         ]
+        },
+        {
+         "text": "Portrait layout with touch controls. On a phone held upright without a controller, the screen splits into game, companion and touch controls.",
+         "tags": [
+          "controller"
+         ]
+        },
+        {
+         "text": "Eden Duo is updated to the latest Eden nightly (v1794693050.6828dc59dc, 2026-11-14), with upstream's newest emulation fixes. All companions keep working.",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "Requires Android 13+ (arm64). A second display is no longer needed.",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Automatic (default): uses the second display when there is one, otherwise Simulated.",
+         "tags": []
+        },
+        {
+         "text": "Physical: the companion goes to the second display, as before.",
+         "tags": []
+        },
+        {
+         "text": "Simulated: game and companion share one screen.",
+         "tags": []
+        }
+       ],
+       "more": 12
+      },
+      {
+       "tag": "v1.3.5.1",
+       "name": "Eden Duo 1.3.5.1",
+       "date": "2026-11-10T23:32:16Z",
+       "pre": false,
+       "url": "https://github.com/igawa6/eden-duo/releases/tag/v1.3.5.1",
+       "highlights": [
+        {
+         "text": "Eden Duo is updated to the latest Eden nightly (v1794272405.6a767ac43a, 2026-11-10), with upstream's newest emulation fixes: NCE and CPU (dynarmic) fixes, Vulkan depth-clamp and async shader fixes, an…",
+         "tags": [
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "SHA-256 (EdenDuo-1.3.5.1.apk): 48d19e2604dac7223123773b0b419e19fc046fc047641c8e2938be86447444d4",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Also new: dual-screen runtime 24. Companions can now read what a game draws only on the GPU, such as a map's fog of war. Companions that don't use it are unchanged.",
+         "tags": []
+        },
+        {
+         "text": "Update: install over your current Eden Duo, or use the in-app update. Games, settings and companions are kept.",
+         "tags": []
+        }
+       ],
+       "more": 0
+      },
+      {
+       "tag": "v1.3.5",
+       "name": "Eden Duo 1.3.5",
+       "date": "2026-11-08T16:04:24Z",
+       "pre": false,
+       "url": "https://github.com/igawa6/eden-duo/releases/tag/v1.3.5",
+       "highlights": [
+        {
+         "text": "Eden Duo is updated to the latest Eden nightly (v1794086134.7f1bc0c9d1, 2026-11-08), with upstream's newest emulation fixes and improvements. All companions keep working.",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "SHA-256 (EdenDuo-1.3.5.apk): 65704ca584b98ce7830a8f26eb6562f91a680a032185b4f33b7fa98e350efab0",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Also new: in-app updates, and the AYN bottom-screen brightness slider works again (18).",
+         "tags": []
+        },
+        {
+         "text": "Update: install over your current Eden Duo. Games, settings and companions are kept.",
+         "tags": []
+        }
+       ],
+       "more": 0
+      }
+     ],
+     "olderHidden": 0,
+     "newerPre": null,
+     "status": "recommended",
+     "reason": "4 nouvelles versions · spécifique Android, Performances, Correctifs, Compatibilité"
+    }
+   ]
+  },
+  {
    "id": "macnativegames",
    "name": "MacNativeGames (BotW Mac)",
    "kind": "recomp",
@@ -1611,15 +2032,15 @@
       "seenAt": "2026-11-22T08:30:28+00:00"
      },
      "live": false,
-     "latest": "2fb8de1",
-     "latestDate": "2026-11-26T20:34:19Z",
+     "latest": "1e7a9b4",
+     "latestDate": "2026-11-30T03:58:28Z",
      "basis": "commit",
      "newerPre": null,
      "releases": [
       {
-       "tag": "25 commits",
+       "tag": "22 commits",
        "name": "Nouveaux commits sur main",
-       "date": "2026-11-26T20:34:19Z",
+       "date": "2026-11-30T03:58:28Z",
        "pre": false,
        "url": "https://github.com/ly05010419/MacNativeGames/compare/5843ee5...main",
        "highlights": [
@@ -1640,10 +2061,17 @@
          ]
         },
         {
-         "text": "fix(botw): metalfx scene upscale reaches breath of the wild's handheld compose",
+         "text": "fix(hdr): Ocarina of Time links again; the BotW twin checks the constants it repeats",
          "tags": [
           "focus",
           "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "feat(botw): HDR / EDR on BotW 1.9.0 on the Mac, from TOTK's HDR engine",
+         "tags": [
+          "focus",
           "mac",
           "graphics"
          ]
@@ -1673,14 +2101,6 @@
          ]
         },
         {
-         "text": "fix(botw): the compose-draw metalfx path stays ios-only for breath of the wild",
-         "tags": [
-          "focus",
-          "fix",
-          "mac"
-         ]
-        },
-        {
          "text": "feat(botw): 720p + MetalFX",
          "tags": [
           "focus",
@@ -1702,7 +2122,7 @@
          ]
         }
        ],
-       "more": 15
+       "more": 12
       }
      ],
      "perf": {
@@ -1713,7 +2133,7 @@
       ]
      },
      "status": "recommended",
-     "reason": "25 commits sur ton jeu depuis ta compilation · spécifique Mac, Performances, Correctifs, Graphismes"
+     "reason": "22 commits sur ton jeu depuis ta compilation · spécifique Mac, Performances, Correctifs, Graphismes"
     }
    ]
   },
@@ -1832,7 +2252,7 @@
      "installed": {
       "version": "0.1-12442-gdd4a0eb77",
       "installedAt": "2026-10-25T01:51:16+00:00",
-      "seenAt": "2026-11-27T08:00:17+00:00"
+      "seenAt": "2026-11-30T08:00:19+00:00"
      },
      "live": true,
      "perf": {
@@ -2042,159 +2462,11 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "preview",
-      "date": "2026-11-26T14:18:48Z",
+      "date": "2026-11-30T07:46:13Z",
       "url": "https://github.com/stenzek/duckstation/releases/tag/preview"
      },
      "status": "recommended",
      "reason": "3 nouvelles versions · spécifique Mac, Performances, Correctifs, Compatibilité"
-    }
-   ]
-  },
-  {
-   "id": "eden-duo",
-   "name": "Eden Duo",
-   "kind": "emu",
-   "sys": "Switch (double écran)",
-   "repo": "https://github.com/igawa6/eden-duo",
-   "notesUrl": null,
-   "rebuild": false,
-   "targets": [
-    {
-     "device": "ayn",
-     "label": null,
-     "installed": {
-      "version": "1.3.4",
-      "installedAt": "2026-11-05T22:32:10+00:00",
-      "seenAt": "2026-11-27T08:00:12+00:00"
-     },
-     "live": true,
-     "perf": {
-      "score": 0,
-      "top": []
-     },
-     "latest": "v1.4.0",
-     "latestDate": "2026-11-15T17:17:38Z",
-     "basis": "version",
-     "releases": [
-      {
-       "tag": "v1.4.0",
-       "name": "Eden Duo 1.4.0",
-       "date": "2026-11-15T17:17:38Z",
-       "pre": false,
-       "url": "https://github.com/igawa6/eden-duo/releases/tag/v1.4.0",
-       "highlights": [
-        {
-         "text": "Runtime 25: pane size values (@screen.panew, @screen.paneh) and a second canvas (canvasalt, rectalt) so one companion can fit both a second display and a shared screen, stick clicks (L3, R3) as button…",
-         "tags": [
-          "compat",
-          "controller"
-         ]
-        },
-        {
-         "text": "Companions on one screen. A new Simulated mode shows the game and its companion together on a single display, so phones, tablets and foldables can use companions without a second screen. Find it in Se…",
-         "tags": [
-          "graphics"
-         ]
-        },
-        {
-         "text": "Portrait layout with touch controls. On a phone held upright without a controller, the screen splits into game, companion and touch controls.",
-         "tags": [
-          "controller"
-         ]
-        },
-        {
-         "text": "Eden Duo is updated to the latest Eden nightly (v1794693050.6828dc59dc, 2026-11-14), with upstream's newest emulation fixes. All companions keep working.",
-         "tags": [
-          "fix"
-         ]
-        },
-        {
-         "text": "Requires Android 13+ (arm64). A second display is no longer needed.",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "Automatic (default): uses the second display when there is one, otherwise Simulated.",
-         "tags": []
-        },
-        {
-         "text": "Physical: the companion goes to the second display, as before.",
-         "tags": []
-        },
-        {
-         "text": "Simulated: game and companion share one screen.",
-         "tags": []
-        }
-       ],
-       "more": 12
-      },
-      {
-       "tag": "v1.3.5.1",
-       "name": "Eden Duo 1.3.5.1",
-       "date": "2026-11-10T23:32:16Z",
-       "pre": false,
-       "url": "https://github.com/igawa6/eden-duo/releases/tag/v1.3.5.1",
-       "highlights": [
-        {
-         "text": "Eden Duo is updated to the latest Eden nightly (v1794272405.6a767ac43a, 2026-11-10), with upstream's newest emulation fixes: NCE and CPU (dynarmic) fixes, Vulkan depth-clamp and async shader fixes, an…",
-         "tags": [
-          "fix",
-          "graphics"
-         ]
-        },
-        {
-         "text": "SHA-256 (EdenDuo-1.3.5.1.apk): 48d19e2604dac7223123773b0b419e19fc046fc047641c8e2938be86447444d4",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "Also new: dual-screen runtime 24. Companions can now read what a game draws only on the GPU, such as a map's fog of war. Companions that don't use it are unchanged.",
-         "tags": []
-        },
-        {
-         "text": "Update: install over your current Eden Duo, or use the in-app update. Games, settings and companions are kept.",
-         "tags": []
-        }
-       ],
-       "more": 0
-      },
-      {
-       "tag": "v1.3.5",
-       "name": "Eden Duo 1.3.5",
-       "date": "2026-11-08T16:04:24Z",
-       "pre": false,
-       "url": "https://github.com/igawa6/eden-duo/releases/tag/v1.3.5",
-       "highlights": [
-        {
-         "text": "Eden Duo is updated to the latest Eden nightly (v1794086134.7f1bc0c9d1, 2026-11-08), with upstream's newest emulation fixes and improvements. All companions keep working.",
-         "tags": [
-          "fix"
-         ]
-        },
-        {
-         "text": "SHA-256 (EdenDuo-1.3.5.apk): 65704ca584b98ce7830a8f26eb6562f91a680a032185b4f33b7fa98e350efab0",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "Also new: in-app updates, and the AYN bottom-screen brightness slider works again (18).",
-         "tags": []
-        },
-        {
-         "text": "Update: install over your current Eden Duo. Games, settings and companions are kept.",
-         "tags": []
-        }
-       ],
-       "more": 0
-      }
-     ],
-     "olderHidden": 0,
-     "newerPre": null,
-     "status": "recommended",
-     "reason": "3 nouvelles versions · spécifique Android, Correctifs, Compatibilité, Graphismes"
     }
    ]
   },
@@ -2273,7 +2545,7 @@
      "installed": {
       "version": "2.41",
       "installedAt": "2026-08-06T05:58:30+00:00",
-      "seenAt": "2026-11-27T08:00:15+00:00"
+      "seenAt": "2026-11-30T08:00:17+00:00"
      },
      "live": true,
      "perf": {
@@ -2325,7 +2597,7 @@
      "installed": {
       "version": "2609a",
       "installedAt": "2026-10-08T01:08:05+00:00",
-      "seenAt": "2026-11-27T08:00:09+00:00"
+      "seenAt": "2026-11-30T08:00:12+00:00"
      },
      "live": true,
      "perf": {
@@ -2357,7 +2629,7 @@
      "installed": {
       "version": "2606",
       "installedAt": "2026-06-25T15:35:59+00:00",
-      "seenAt": "2026-11-27T08:00:09+00:00"
+      "seenAt": "2026-11-30T08:00:12+00:00"
      },
      "live": true,
      "perf": {
@@ -2427,7 +2699,7 @@
      "installed": {
       "version": "2.6.0",
       "installedAt": "2025-02-06T12:03:46+00:00",
-      "seenAt": "2026-11-27T08:00:10+00:00"
+      "seenAt": "2026-11-30T08:00:13+00:00"
      },
      "live": true,
      "perf": {
@@ -2460,7 +2732,7 @@
      "installed": {
       "version": "1f6734c",
       "installedAt": "2026-06-23T09:48:51+00:00",
-      "seenAt": "2026-11-27T08:00:11+00:00"
+      "seenAt": "2026-11-30T08:00:14+00:00"
      },
      "live": true,
      "perf": {
@@ -2493,7 +2765,7 @@
      "installed": {
       "version": "2.4.1",
       "installedAt": "2023-12-30T00:16:26+00:00",
-      "seenAt": "2026-11-27T08:00:20+00:00"
+      "seenAt": "2026-11-30T08:00:22+00:00"
      },
      "live": true,
      "perf": {
@@ -2526,7 +2798,7 @@
      "installed": {
       "version": "v2.8.2",
       "installedAt": "2026-09-04T16:20:46+00:00",
-      "seenAt": "2026-11-27T08:00:13+00:00"
+      "seenAt": "2026-11-30T08:00:16+00:00"
      },
      "live": true,
      "perf": {
@@ -2539,9 +2811,9 @@
      "releases": [],
      "olderHidden": 0,
      "newerPre": {
-      "tag": "v2.9.198",
-      "date": "2026-11-26T19:56:40Z",
-      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.198"
+      "tag": "v2.9.206",
+      "date": "2026-11-30T04:11:36Z",
+      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.206"
      },
      "status": "uptodate",
      "reason": "Tu as la dernière version."
@@ -2563,7 +2835,7 @@
      "installed": {
       "version": "1.20.4",
       "installedAt": "2026-05-16T12:44:42+00:00",
-      "seenAt": "2026-11-27T08:00:17+00:00"
+      "seenAt": "2026-11-30T08:00:20+00:00"
      },
      "live": true,
      "perf": {
@@ -2585,7 +2857,7 @@
      "installed": {
       "version": "v1.20.4",
       "installedAt": "2026-06-23T09:50:03+00:00",
-      "seenAt": "2026-11-27T08:00:17+00:00"
+      "seenAt": "2026-11-30T08:00:20+00:00"
      },
      "live": true,
      "perf": {
@@ -2618,7 +2890,7 @@
      "installed": {
       "version": "1.22.2",
       "installedAt": "2025-11-20T02:38:16+00:00",
-      "seenAt": "2026-11-27T08:00:18+00:00"
+      "seenAt": "2026-11-30T08:00:21+00:00"
      },
      "live": true,
      "perf": {
@@ -2640,7 +2912,7 @@
      "installed": {
       "version": "1.22.2_GIT",
       "installedAt": "2026-06-23T09:50:39+00:00",
-      "seenAt": "2026-11-27T08:00:18+00:00"
+      "seenAt": "2026-11-30T08:00:21+00:00"
      },
      "live": true,
      "perf": {
@@ -2673,7 +2945,7 @@
      "installed": {
       "version": "0.0.43",
       "installedAt": "2026-10-30T13:26:30+00:00",
-      "seenAt": "2026-11-27T08:00:14+00:00"
+      "seenAt": "2026-11-30T08:00:16+00:00"
      },
      "live": true,
      "perf": {
@@ -2706,7 +2978,7 @@
      "installed": {
       "version": "20250425",
       "installedAt": "2026-06-23T09:50:15+00:00",
-      "seenAt": "2026-11-27T08:00:15+00:00"
+      "seenAt": "2026-11-30T08:00:18+00:00"
      },
      "live": true,
      "perf": {
@@ -2715,39 +2987,6 @@
      },
      "latest": "v20250425",
      "latestDate": "2025-04-25T16:02:13Z",
-     "basis": "version",
-     "releases": [],
-     "olderHidden": 0,
-     "newerPre": null,
-     "status": "uptodate",
-     "reason": "Tu as la dernière version."
-    }
-   ]
-  },
-  {
-   "id": "ryujinx",
-   "name": "Ryujinx (Ryubing)",
-   "kind": "emu",
-   "sys": "Switch",
-   "repo": "https://git.ryujinx.app/ryubing/ryujinx",
-   "notesUrl": null,
-   "rebuild": false,
-   "targets": [
-    {
-     "device": "mac",
-     "label": null,
-     "installed": {
-      "version": "1.3.3",
-      "installedAt": "2025-10-11T07:19:21+00:00",
-      "seenAt": "2026-11-22T08:30:18+00:00"
-     },
-     "live": false,
-     "perf": {
-      "score": 0,
-      "top": []
-     },
-     "latest": "1.3.3",
-     "latestDate": "2025-10-11T07:11:39Z",
      "basis": "version",
      "releases": [],
      "olderHidden": 0,
@@ -2772,7 +3011,7 @@
      "installed": {
       "version": "2.0.2",
       "installedAt": "2026-11-05T22:41:43+00:00",
-      "seenAt": "2026-11-27T08:00:31+00:00"
+      "seenAt": "2026-11-30T08:00:32+00:00"
      },
      "live": true,
      "perf": {
@@ -2805,7 +3044,7 @@
      "installed": {
       "version": "2.1.0",
       "installedAt": "2026-11-05T22:18:36+00:00",
-      "seenAt": "2026-11-27T08:00:31+00:00"
+      "seenAt": "2026-11-30T08:00:32+00:00"
      },
      "live": true,
      "perf": {
@@ -2838,7 +3077,7 @@
      "installed": {
       "version": "0b11201",
       "installedAt": "2026-08-27T07:15:30+00:00",
-      "seenAt": "2026-11-27T08:00:16+00:00"
+      "seenAt": "2026-11-30T08:00:18+00:00"
      },
      "live": true,
      "perf": {
