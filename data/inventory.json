@@ -1,5 +1,5 @@
 {
-  "generatedAt": "28/11/2026 03:01:09",
+  "generatedAt": "30/11/2026 03:02:14",
   "host": {
     "name": "Mac-mini-de-Thomas.local",
     "lanIp": "192.168.1.111",
@@ -7,32 +7,27 @@
     "gamingSsdMounted": true
   },
   "device": {
-    "connected": true,
+    "connected": false,
     "vendor": "AYN",
-    "productName": "QCS_KALAMAP-HDK_CID:0437_SN:6320BBAD",
+    "productName": "",
     "serial": "",
-    "idVendor": 6353,
-    "idProduct": 19985,
-    "usbMode": "usb_0x4e11",
-    "usbModeLabel": "Branchée USB (0x4e11)",
+    "idVendor": 0,
+    "idProduct": 0,
+    "usbMode": "disconnected",
+    "usbModeLabel": "Non branchée",
     "adbReady": true,
     "adbDevices": [
       {
-        "id": "ef1ee24",
-        "state": "device",
-        "raw": "ef1ee24                device usb:17825792X product:kalama model:AYN_Thor device:kalama transport_id:24"
-      },
-      {
         "id": "192.168.1.192:5555",
         "state": "device",
-        "raw": "192.168.1.192:5555     device product:kalama model:AYN_Thor device:kalama transport_id:21"
+        "raw": "192.168.1.192:5555     device product:kalama model:AYN_Thor device:kalama transport_id:2"
       }
     ]
   },
   "summary": {
     "saveFoldersCount": 27,
     "saveFilesCount": 52594,
-    "saveTotalMB": 10200.3,
+    "saveTotalMB": 10203.5,
     "romSystemsCount": 20,
     "romGamesCount": 156,
     "romTotalGB": 161.84,
@@ -415,8 +410,8 @@
       "localPath": "/Volumes/GamingSSD/Games/Sauvegardes_AYN_Thor/Standalone_Saves",
       "androidPath": "/sdcard/Android/data/org.wwhdrecomp.wwhd/files/save",
       "fileCount": 37022,
-      "sizeBytes": 822258326,
-      "sizeMB": 784.17,
+      "sizeBytes": 825620544,
+      "sizeMB": 787.37,
       "sampleFiles": [
         "WindWakerHD_Recomp/save/user/cking.sav",
         "WindWakerHD_Recomp/save/user/cking_pic0_0.sav",
@@ -425,7 +420,7 @@
         "WindWakerHD_Recomp/save/user/cking_pic0_11.sav",
         "WindWakerHD_Recomp/save/user/cking_pic0_2.sav"
       ],
-      "updatedAt": "22/11/2026 18:38"
+      "updatedAt": "29/11/2026 19:02"
     },
     {
       "id": "Switch2_Lichii_Mac",
