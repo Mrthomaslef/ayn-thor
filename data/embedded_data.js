@@ -1,5 +1,5 @@
 window.AYN_THOR_DATA = {
-  "generatedAt": "01/12/2026 07:19:51",
+  "generatedAt": "02/12/2026 03:00:39",
   "host": {
     "name": "Mac-mini-de-Thomas.local",
     "lanIp": "192.168.1.111",
