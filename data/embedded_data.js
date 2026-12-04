@@ -1,5 +1,5 @@
 window.AYN_THOR_DATA = {
-  "generatedAt": "04/12/2026 03:00:37",
+  "generatedAt": "05/12/2026 00:46:43",
   "host": {
     "name": "Mac-mini-de-Thomas.local",
     "lanIp": "192.168.1.111",
@@ -1459,13 +1459,13 @@ window.AYN_THOR_DATA = {
       "sizeMB": 28.6
     },
     {
-      "filename": "PokeDaisy-1.4.0.apk",
-      "label": "PokeDaisy-1.4.0.apk",
+      "filename": "PokeDaisy-1.7.0.apk",
+      "label": "PokeDaisy-1.7.0.apk",
       "type": "Fichier Bonus",
-      "localPath": "/Volumes/GamingSSD/Games/Outils_Bonus/PokeDaisy-1.4.0.apk",
-      "androidPath": "/sdcard/Download/PokeDaisy-1.4.0.apk",
+      "localPath": "/Volumes/GamingSSD/Games/Outils_Bonus/PokeDaisy-1.7.0.apk",
+      "androidPath": "/sdcard/Download/PokeDaisy-1.7.0.apk",
       "usage": "Outil ou ressource AYN Thor.",
-      "sizeMB": 29.42
+      "sizeMB": 47.07
     },
     {
       "filename": "Skyrim-0.30.15.apk",
