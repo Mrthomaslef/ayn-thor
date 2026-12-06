@@ -119,6 +119,8 @@ Ces règles sont extraites chaque nuit des inputs et corrections de Thomas. **Ap
 
 
 
+
+
 ## ⚡ Recomp Check — trouver les Recomp / portages natifs compatibles (AYN Thor & Mac mini M4)
 
 Quand Thomas demande **« quels recomp… », « est-ce qu'il y a un recomp/portage natif pour <jeu> », « ça tourne sur mon AYN / mon Mac ? »** → utiliser ce flux, ne pas chercher sur le web en premier.
