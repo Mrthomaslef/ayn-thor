@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T08:00:39+00:00",
+ "generatedAt": "2026-12-06T08:00:34+00:00",
  "aynConnected": true,
  "stats": {
   "recommended": 15,
@@ -34,7 +34,7 @@
      "installed": {
       "version": "0.3.1-beta",
       "installedAt": "2026-11-05T22:32:00+00:00",
-      "seenAt": "2026-12-03T08:00:30+00:00"
+      "seenAt": "2026-12-06T08:00:25+00:00"
      },
      "live": true,
      "perf": {
@@ -45,10 +45,177 @@
        "No POCO F7 Ultra, a 1.9.0 no modo Nativo jogou 165 s a 30 fps e 160 s a 60 fps sem crash. Na velocidade, 51,4 fps contra 50,2 sem as proteções novas: nenhum custo que dê para medir."
       ]
      },
-     "latest": "v0.6.1-beta",
-     "latestDate": "2026-12-02T22:58:42Z",
+     "latest": "v0.6.4-beta",
+     "latestDate": "2026-12-04T21:14:02Z",
      "basis": "version",
      "releases": [
+      {
+       "tag": "v0.6.4-beta",
+       "name": "BOTWRecompAndroid 0.6.4 (beta 55) — co-op com Savage Wind 0.3.5, jogadores no mapa, saves de volta e busca de controle",
+       "date": "2026-12-04T21:14:02Z",
+       "pre": true,
+       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.6.4-beta",
+       "highlights": [
+        {
+         "text": "GPUs Huawei Maleoon (240, 301). O jogo fechava dentro do driver da Huawei ao entrar no mundo, sempre no começo de um passo com renderização dinâmica. No Automático, essas GPUs passam a usar render pas…",
+         "tags": [
+          "fix",
+          "compat",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Huawei Maleoon GPUs (240, 301). The game closed inside Huawei's driver when entering the world, always at the start of a pass with dynamic rendering. On Automatic, these GPUs now use classic render pa…",
+         "tags": [
+          "fix",
+          "compat",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Search for controller (642). Under Settings Controls, Search looks for controllers again and says what it found: Android doesn't see a controller (with a shortcut to Bluetooth), Android sees it but th…",
+         "tags": [
+          "android",
+          "controller"
+         ]
+        },
+        {
+         "text": "Saves de antes de importar (600). Ao importar saves (de um .zip ou da pasta de um emulador), o app guarda uma cópia dos saves que estavam lá, e só as três últimas cópias ficam. Em Configurações Arquiv…",
+         "tags": [
+          "save"
+         ]
+        },
+        {
+         "text": "Buscar controle (642). Em Configurações Controles, o botão Buscar procura controles de novo e diz o que aconteceu: o Android não vê nenhum controle (com um atalho para o Bluetooth), o Android vê mas o…",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Saves from before an import (600). When you import saves (from a .zip or an emulator's folder), the app keeps a copy of the saves that were there, and only the last three copies stay. Under Settings F…",
+         "tags": [
+          "save"
+         ]
+        },
+        {
+         "text": "Co-op com PC: Savage Wind Co-op 0.3.5. Jogar com um PC agora usa a versão 0.3.5 do SavageWind-Coop (protocolo 111). Com um PC na 0.3.5, os dois lados não se viam (o PC mostrava 0 jogadores). Um PC na …",
+         "tags": []
+        },
+        {
+         "text": "Jogadores no mapa. Os outros jogadores aparecem como setas no minimapa e no mapa, com a cor do marcador de cada um. Um parceiro longe fica preso na borda do minimapa com a distância, e um parceiro per…",
+         "tags": []
+        }
+       ],
+       "more": 8
+      },
+      {
+       "tag": "v0.6.3-beta",
+       "name": "BOTWRecompAndroid 0.6.3 (beta 54) — mods que travam, jogo na memória e texturas na Mali",
+       "date": "2026-12-04T12:36:18Z",
+       "pre": true,
+       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.6.3-beta",
+       "highlights": [
+        {
+         "text": "O jogo fica na memória em segundo plano. Enquanto o jogo roda, um serviço em primeiro plano (com uma notificação discreta) impede que o Android feche o jogo assim que outro app ocupa a memória. Assim …",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "A mod that hangs the game at start (656). If a mod's own code (its exefs modules) hangs the game while it starts, that code is turned off the next time you open the app. The start screen says which mo…",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "The game stays in memory in the background. While the game runs, a foreground service (with a quiet notification) keeps Android from closing it as soon as another app needs memory, so you don't lose u…",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "BC3 and BC5 textures as ASTC on GPUs without BC, such as Mali, from PR 579 by Propinbo. Before, only BC1 was converted this way.",
+         "tags": [
+          "graphics"
+         ]
+        },
+        {
+         "text": "Reading after a clear in the same pass. When the game clears a target and reads it in the same pass, the read now sees the cleared target. Before, it could see the old contents. Fix by VictorGNW (from…",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "Mod que trava ao iniciar (656). Se o código próprio de um mod (os módulos do exefs) trava o jogo ao iniciar, esse código é desligado na próxima abertura do app. A tela inicial diz qual mod foi e como …",
+         "tags": []
+        },
+        {
+         "text": "Texturas BC3 e BC5 como ASTC nas GPUs sem BC, como as Mali, do PR 579 de Propinbo. Antes, só o BC1 era convertido assim.",
+         "tags": []
+        },
+        {
+         "text": "Leitura depois de um clear no mesmo passo. Quando o jogo limpa um alvo e lê esse alvo no mesmo passo, a leitura agora vê o alvo já limpo. Antes ela podia ver o conteúdo antigo. A correção é de VictorG…",
+         "tags": []
+        }
+       ],
+       "more": 2
+      },
+      {
+       "tag": "v0.6.2-beta",
+       "name": "BOTWRecompAndroid 0.6.2 (beta 53) — co-op Android/PC e chat por voz",
+       "date": "2026-12-03T20:08:16Z",
+       "pre": true,
+       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.6.2-beta",
+       "highlights": [
+        {
+         "text": "Galaxy S23 display fix for Turnip. The game image stays clean with the talk button and the Android volume panel on the tested Adreno 740 with One UI 9.",
+         "tags": [
+          "fix",
+          "android",
+          "controller"
+         ]
+        },
+        {
+         "text": "Co-op entre Android e PC para até quatro jogadores. Testamos uma sessão em Wi-Fi com um PC, um POCO e um Galaxy S23. Os dois avatares dos celulares apareceram no PC. Com um PC na sala, cada jogador pe…",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Chat por voz cifrado entre celulares, inclusive em salas mistas hospedadas por um Android. A voz conecta automaticamente em salas com código. O microfone começa desligado. Em Áudio → Modo do microfone…",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Correção de imagem no Galaxy S23 com Turnip. A imagem continua limpa com o botão de voz e o painel de volume do Android abertos no Adreno 740 com One UI 9.",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Mixed Android and PC co-op for up to four players. We tested a Wi-Fi session with a PC, a POCO and a Galaxy S23, and saw both Android characters on the PC. Everyone stays in their own world while a PC…",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Encrypted Android voice chat, including mixed rooms hosted by an Android phone. Voice connects automatically in rooms with a code. The microphone starts off. Choose Hold to talk or Open microphone und…",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Controles ao lado do ping. Ative o microfone e silencie outros jogadores só para você. O anfitrião também pode silenciar alguém para a sala, desativar a voz ou remover um jogador.",
+         "tags": []
+        },
+        {
+         "text": "Volumes separados para música e efeitos sonoros em Áudio, aplicados ao reiniciar o jogo. A voz tem ajuste próprio.",
+         "tags": []
+        }
+       ],
+       "more": 2
+      },
       {
        "tag": "v0.6.1-beta",
        "name": "BOTWRecompAndroid 0.6.1 (beta 52): co-op com o PC",
@@ -208,171 +375,12 @@
         }
        ],
        "more": 11
-      },
-      {
-       "tag": "v0.5.3-beta",
-       "name": "BOTWRecompAndroid 0.5.3 (beta 49): profundidade de 16 bits, para os Huawei Maleoon",
-       "date": "2026-11-27T18:13:43Z",
-       "pre": true,
-       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.5.3-beta",
-       "highlights": [
-        {
-         "text": "Opção nova: tela inicial Compatibilidade do driver Profundidade de 16 bits (sombras): Automático, D16, D32 ou D24.",
-         "tags": [
-          "compat"
-         ]
-        },
-        {
-         "text": "New option: start screen Driver compatibility 16-bit depth (shadows): Automatic, D16, D32 or D24.",
-         "tags": [
-          "compat"
-         ]
-        },
-        {
-         "text": "RADV on Xclipse 530: it runs, but with freezes of a few seconds (383). PanVK isn't supported yet.",
-         "tags": [
-          "fix"
-         ]
-        },
-        {
-         "text": "Automático nos Maleoon agora é D24, e D32 só se o driver não aceitar o D24. No POCO, o D24 sai praticamente igual ao D16. Nas outras GPUs nada muda: continua D16.",
-         "tags": []
-        },
-        {
-         "text": "Se um formato não puder ser usado para tudo nesse driver, o app troca por outro que possa, e o log diz qual.",
-         "tags": []
-        },
-        {
-         "text": "No Maleoon 920C (240), o driver recusa o D16 e o D32, então o D24 é a opção a testar.",
-         "tags": []
-        },
-        {
-         "text": "O log mostra o formato em uso na linha [vk] depth16:.",
-         "tags": []
-        },
-        {
-         "text": "Mali-G720 / G615: o app pode fechar depois de ~30 min (496, 560). Desde a 0.4.13, alguns jogadores com G720 relatam que os mapeamentos de memória ficam bem abaixo do limite (595); seguimos acompanhand…",
-         "tags": []
-        }
-       ],
-       "more": 10
-      },
-      {
-       "tag": "v0.5.2-beta",
-       "name": "BOTWRecompAndroid 0.5.2 (beta 48): mods de código",
-       "date": "2026-11-27T16:51:47Z",
-       "pre": true,
-       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.5.2-beta",
-       "highlights": [
-        {
-         "text": "Huawei Maleoon: cenas escuras desde a 0.4.0 (516), e um crash no 920C (240): os dois estão ligados ao formato de profundidade; uma opção para testar vem na próxima versão.",
-         "tags": [
-          "fix"
-         ]
-        },
-        {
-         "text": "Huawei Maleoon: dark scenes since 0.4.0 (516), and a crash on the 920C (240): both are tied to the depth format; an option to test comes in the next version.",
-         "tags": [
-          "fix"
-         ]
-        },
-        {
-         "text": "RADV on Xclipse 530: it runs, but with freezes of a few seconds (383). PanVK isn't supported yet.",
-         "tags": [
-          "fix"
-         ]
-        },
-        {
-         "text": "Patches IPS do código do jogo (exefs/.ips, IPS ou IPS32): entram no código do jogo quando ele é compilado.",
-         "tags": []
-        },
-        {
-         "text": "Módulos extras (exefs/subsdk1 a subsdk9, como os feitos com exlaunch): também são compilados e ficam logo depois do código do jogo, onde o Switch os coloca.",
-         "tags": []
-        },
-        {
-         "text": "Em Configurações Mods Importar pasta de mod, escolha a pasta do mod, a que tem romfs e/ou exefs dentro. A tela de Mods ainda fala só em romfs, mas as duas são importadas.",
-         "tags": []
-        },
-        {
-         "text": "No modo Recompilado, ligar, desligar ou trocar um mod de código pede para compilar o código do jogo de novo. A tela inicial avisa, e leva uns 15 minutos no POCO F7 Ultra. No modo Nativo não precisa: v…",
-         "tags": []
-        },
-        {
-         "text": "Os patches valem só para a versão do jogo para a qual foram feitos: o nome do .ips é o build id dessa versão. Um patch de outra versão é ignorado, e o log diz isso.",
-         "tags": []
-        }
-       ],
-       "more": 16
-      },
-      {
-       "tag": "v0.5.1-beta",
-       "name": "BOTWRecompAndroid 0.5.1 (beta 47): crash dos alvos da Pedra Sheikah, movimento dos controles",
-       "date": "2026-11-27T12:52:07Z",
-       "pre": true,
-       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.5.1-beta",
-       "highlights": [
-        {
-         "text": "These pads' sensor clock ran almost 2x faster than real time, and the aim sprang back after a movement. That's fixed.",
-         "tags": [
-          "perf",
-          "fix"
-         ]
-        },
-        {
-         "text": "Pro Controller, Joy-Con e controles no modo Switch, ligados pelo driver do Android, agora têm os eixos do giroscópio na ordem certa.",
-         "tags": [
-          "android",
-          "controller"
-         ]
-        },
-        {
-         "text": "A thread de espera da GPU ligada por padrão (PR 466, maxi000q): na Mali, ler o progresso da GPU parava a thread de render até a GPU terminar. Agora ela usa a mesma thread de espera que o Turnip já usa…",
-         "tags": [
-          "android",
-          "graphics"
-         ]
-        },
-        {
-         "text": "Pro Controller, Joy-Con and pads in Switch mode, connected through Android's driver, now get their gyroscope axes in the right order.",
-         "tags": [
-          "android",
-          "controller"
-         ]
-        },
-        {
-         "text": "The GPU-progress waiter thread on by default (PR 466, maxi000q): on Mali, reading the GPU's progress stopped the render thread until the GPU finished. Now it uses the same waiter thread Turnip already…",
-         "tags": [
-          "android",
-          "graphics"
-         ]
-        },
-        {
-         "text": "A correção é do SavageWindRecomp (MIT), o recomp de PC do BOTW, que achou o mesmo crash.",
-         "tags": [
-          "fix"
-         ]
-        },
-        {
-         "text": "O crash da f100a1fb80 (558, 568), com a Estase, é outro ponto e continua aberto.",
-         "tags": [
-          "fix"
-         ]
-        },
-        {
-         "text": "Crash com a Estase em f100a1fb80 (558, 568, 546).",
-         "tags": [
-          "fix"
-         ]
-        }
-       ],
-       "more": 28
       }
      ],
-     "olderHidden": 18,
+     "olderHidden": 21,
      "newerPre": null,
      "status": "recommended",
-     "reason": "24 nouvelles versions · spécifique Android, Performances, Correctifs, Compatibilité"
+     "reason": "27 nouvelles versions · spécifique Android, Performances, Correctifs, Compatibilité"
     }
    ]
   },
@@ -394,93 +402,97 @@
       "seenAt": "2026-11-22T08:30:31+00:00"
      },
      "live": false,
-     "latest": "7c4e297",
-     "latestDate": "2026-12-03T07:53:18Z",
+     "latest": "100a5f2",
+     "latestDate": "2026-12-06T07:41:11Z",
      "basis": "commit",
      "newerPre": null,
      "releases": [
       {
-       "tag": "2022 commits",
+       "tag": "2236 commits",
        "name": "Nouveaux commits sur main",
-       "date": "2026-12-03T07:53:18Z",
+       "date": "2026-12-06T07:41:11Z",
        "pre": false,
        "url": "https://github.com/seedds/nxnative/compare/a00f03b...main",
        "highlights": [
         {
-         "text": "game: Animal Crossing: New Horizons gets an opt-in 60 fps Mac launcher",
+         "text": "game: default Crash Team Racing Nitro-Fueled to 60 fps",
+         "tags": [
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "game: target 60 fps in GRID Autosport's Graphics preset",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "tools: prepare FINAL FANTASY VII at 60 fps on Mac",
          "tags": [
           "perf",
           "mac"
          ]
         },
         {
-         "text": "game: ROMANCE OF THE THREE KINGDOMS 8 REMAKE at 60 fps",
+         "text": "game/advance-wars: render the battle map at 60 fps",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "chain/build: shader cache keys ignore the build Mac's macOS",
+         "tags": [
+          "perf",
+          "mac"
+         ]
+        },
+        {
+         "text": "game: default Little Nightmares III to 60 fps",
          "tags": [
           "perf"
          ]
         },
         {
-         "text": "game: Pokémon Legends: Z-A enables native 60 fps",
+         "text": "game: default Little Nightmares II to 60 fps",
          "tags": [
           "perf"
          ]
         },
         {
-         "text": "games/violet: select Trinity’s native 60 fps mode",
+         "text": "game: run JoJo's Bizarre Adventure at 60 fps",
          "tags": [
           "perf"
          ]
         },
         {
-         "text": "games/orbitals: target 60 fps through Unreal",
+         "text": "game: default Darkest Dungeon II to 60 fps",
          "tags": [
           "perf"
          ]
         },
         {
-         "text": "packing/romfs: supply Persona 5 Royal's native 60 fps setting",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "rewriter: run Paper Mario: The Origami King at 60 fps",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "game/crystal-chronicles: default to 60 fps",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "game: FINAL FANTASY XII THE ZODIAC AGE defaults to 60 fps",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "game/yokai-watch-4: default to 60 fps through the engine startup interval",
+         "text": "game: run BLUE REFLECTION Quartet Second Light at 60 fps",
          "tags": [
           "perf"
          ]
         }
        ],
-       "more": 220
+       "more": 218
       }
      ],
      "perf": {
-      "score": 48,
+      "score": 42,
       "top": [
-       "game: Animal Crossing: New Horizons gets an opt-in 60 fps Mac launcher",
-       "game: ROMANCE OF THE THREE KINGDOMS 8 REMAKE at 60 fps",
-       "game: Pokémon Legends: Z-A enables native 60 fps"
+       "game: default Crash Team Racing Nitro-Fueled to 60 fps",
+       "game: target 60 fps in GRID Autosport's Graphics preset",
+       "tools: prepare FINAL FANTASY VII at 60 fps on Mac"
       ]
      },
      "status": "recommended",
-     "reason": "2022 commits depuis ta compilation · spécifique Mac, Performances"
+     "reason": "2236 commits depuis ta compilation · spécifique Mac, Performances, Correctifs, Graphismes"
     }
    ]
   },
@@ -499,7 +511,7 @@
      "installed": {
       "version": "2126.2",
       "installedAt": "2026-10-08T21:50:54+00:00",
-      "seenAt": "2026-12-03T08:00:09+00:00"
+      "seenAt": "2026-12-06T08:00:05+00:00"
      },
      "live": true,
      "perf": {
@@ -698,7 +710,7 @@
      "installed": {
       "version": "2126.2-vanilla",
       "installedAt": "2026-11-11T10:38:13+00:00",
-      "seenAt": "2026-12-03T08:00:09+00:00"
+      "seenAt": "2026-12-06T08:00:05+00:00"
      },
      "live": true,
      "perf": {
@@ -908,7 +920,7 @@
      "installed": {
       "version": "0.5.1",
       "installedAt": "2026-11-11T10:39:01+00:00",
-      "seenAt": "2026-12-03T08:00:29+00:00"
+      "seenAt": "2026-12-06T08:00:24+00:00"
      },
      "live": true,
      "perf": {
@@ -1048,7 +1060,7 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "devel-build",
-      "date": "2026-12-03T03:13:46Z",
+      "date": "2026-12-06T07:09:07Z",
       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
      },
      "status": "recommended",
@@ -1060,7 +1072,7 @@
      "installed": {
       "version": "0.5.0",
       "installedAt": "2026-11-05T16:42:04+00:00",
-      "seenAt": "2026-12-03T08:00:29+00:00"
+      "seenAt": "2026-12-06T08:00:24+00:00"
      },
      "live": true,
      "perf": {
@@ -1264,7 +1276,7 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "devel-build",
-      "date": "2026-12-03T03:13:46Z",
+      "date": "2026-12-06T07:09:07Z",
       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
      },
      "status": "recommended",
@@ -1287,7 +1299,7 @@
      "installed": {
       "version": "2.0.3",
       "installedAt": "2026-11-06T05:36:58+00:00",
-      "seenAt": "2026-12-03T08:00:28+00:00"
+      "seenAt": "2026-12-06T08:00:23+00:00"
      },
      "live": true,
      "perf": {
@@ -1309,7 +1321,7 @@
      "installed": {
       "version": "0.1.0",
       "installedAt": "2026-07-28T07:05:23+00:00",
-      "seenAt": "2026-12-03T08:00:28+00:00"
+      "seenAt": "2026-12-06T08:00:23+00:00"
      },
      "live": true,
      "perf": {
@@ -1584,6 +1596,130 @@
    ]
   },
   {
+   "id": "macnativegames",
+   "name": "MacNativeGames (BotW Mac)",
+   "kind": "recomp",
+   "sys": "Zelda Breath of the Wild",
+   "repo": "https://github.com/ly05010419/MacNativeGames",
+   "notesUrl": null,
+   "rebuild": true,
+   "targets": [
+    {
+     "device": "mac",
+     "label": null,
+     "installed": {
+      "version": "5843ee5",
+      "installedAt": "2026-11-04T22:50:36+01:00",
+      "seenAt": "2026-11-22T08:30:28+00:00"
+     },
+     "live": false,
+     "latest": "aa86ba8",
+     "latestDate": "2026-12-05T09:13:04Z",
+     "basis": "commit",
+     "newerPre": null,
+     "releases": [
+      {
+       "tag": "25 commits",
+       "name": "Nouveaux commits sur main",
+       "date": "2026-12-05T09:13:04Z",
+       "pre": false,
+       "url": "https://github.com/ly05010419/MacNativeGames/compare/5843ee5...main",
+       "highlights": [
+        {
+         "text": "fix(botw): no black frames when the quick select opens at high fps (#2138)",
+         "tags": [
+          "focus",
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "fix(botw): 1.9.0's sound clock keeps real time above 60 fps",
+         "tags": [
+          "focus",
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "fix(botw): 1.9.0 arrows turn down at the 30 fps rate above 30 fps",
+         "tags": [
+          "focus",
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "feat: a 45 fps frame lock in Tears of the Kingdom, Breath of the Wild, Ocarina of Time, Bananza and Pokopia",
+         "tags": [
+          "focus",
+          "perf"
+         ]
+        },
+        {
+         "text": "fix: edge smoothing's transparents: no message to a freed scene view, BotW 1.9.0 Mac only",
+         "tags": [
+          "focus",
+          "fix",
+          "mac"
+         ]
+        },
+        {
+         "text": "fix(hdr): Ocarina of Time links again; the BotW twin checks the constants it repeats",
+         "tags": [
+          "focus",
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "feat(botw): HDR / EDR on BotW 1.9.0 on the Mac, from TOTK's HDR engine",
+         "tags": [
+          "focus",
+          "mac",
+          "graphics"
+         ]
+        },
+        {
+         "text": "fix(botw): bind a cube-array view where a shader samples a plain cube map as texturecube_array",
+         "tags": [
+          "focus",
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "perf(botw): BotW 1.9.0's encode stage waits 5 us on an empty queue on the Mac, as Ocarina of Time does",
+         "tags": [
+          "focus",
+          "mac"
+         ]
+        },
+        {
+         "text": "feat(mac): start in full screen with --fullscreen, MNG_FULLSCREEN or fullscreen.txt (TotK, BotW, Bananza, Pokopia, OoT; #2357)",
+         "tags": [
+          "focus",
+          "mac"
+         ]
+        }
+       ],
+       "more": 15
+      }
+     ],
+     "perf": {
+      "score": 4,
+      "top": [
+       "fix(botw): no black frames when the quick select opens at high fps (#2138)",
+       "fix(botw): 1.9.0's sound clock keeps real time above 60 fps",
+       "fix(botw): 1.9.0 arrows turn down at the 30 fps rate above 30 fps"
+      ]
+     },
+     "status": "recommended",
+     "reason": "25 commits sur ton jeu depuis ta compilation · spécifique Mac, Performances, Correctifs, Graphismes"
+    }
+   ]
+  },
+  {
    "id": "gamenative",
    "name": "GameNative",
    "kind": "emu",
@@ -1598,7 +1734,7 @@
      "installed": {
       "version": "1.4.0",
       "installedAt": "2026-11-11T10:38:35+00:00",
-      "seenAt": "2026-12-03T08:00:27+00:00"
+      "seenAt": "2026-12-06T08:00:21+00:00"
      },
      "live": true,
      "perf": {
@@ -1680,137 +1816,12 @@
      ],
      "olderHidden": 0,
      "newerPre": {
-      "tag": "v1.4.1-prerelease",
-      "date": "2026-11-19T06:15:00Z",
-      "url": "https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.1-prerelease"
+      "tag": "v1.4.2-prerelease",
+      "date": "2026-12-03T13:29:10Z",
+      "url": "https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.2-prerelease"
      },
      "status": "recommended",
      "reason": "1 nouvelle version · spécifique Android, Performances, Correctifs, Compatibilité"
-    }
-   ]
-  },
-  {
-   "id": "macnativegames",
-   "name": "MacNativeGames (BotW Mac)",
-   "kind": "recomp",
-   "sys": "Zelda Breath of the Wild",
-   "repo": "https://github.com/ly05010419/MacNativeGames",
-   "notesUrl": null,
-   "rebuild": true,
-   "targets": [
-    {
-     "device": "mac",
-     "label": null,
-     "installed": {
-      "version": "5843ee5",
-      "installedAt": "2026-11-04T22:50:36+01:00",
-      "seenAt": "2026-11-22T08:30:28+00:00"
-     },
-     "live": false,
-     "latest": "ed067d8",
-     "latestDate": "2026-12-03T02:20:24Z",
-     "basis": "commit",
-     "newerPre": null,
-     "releases": [
-      {
-       "tag": "27 commits",
-       "name": "Nouveaux commits sur main",
-       "date": "2026-12-03T02:20:24Z",
-       "pre": false,
-       "url": "https://github.com/ly05010419/MacNativeGames/compare/5843ee5...main",
-       "highlights": [
-        {
-         "text": "fix(botw): 1.9.0's sound clock keeps real time above 60 fps",
-         "tags": [
-          "focus",
-          "perf",
-          "fix"
-         ]
-        },
-        {
-         "text": "fix(botw): 1.9.0 arrows turn down at the 30 fps rate above 30 fps",
-         "tags": [
-          "focus",
-          "perf",
-          "fix"
-         ]
-        },
-        {
-         "text": "feat: a 45 fps frame lock in Tears of the Kingdom, Breath of the Wild, Ocarina of Time, Bananza and Pokopia",
-         "tags": [
-          "focus",
-          "perf"
-         ]
-        },
-        {
-         "text": "fix: edge smoothing's transparents: no message to a freed scene view, BotW 1.9.0 Mac only",
-         "tags": [
-          "focus",
-          "fix",
-          "mac"
-         ]
-        },
-        {
-         "text": "fix(hdr): Ocarina of Time links again; the BotW twin checks the constants it repeats",
-         "tags": [
-          "focus",
-          "fix",
-          "graphics"
-         ]
-        },
-        {
-         "text": "feat(botw): HDR / EDR on BotW 1.9.0 on the Mac, from TOTK's HDR engine",
-         "tags": [
-          "focus",
-          "mac",
-          "graphics"
-         ]
-        },
-        {
-         "text": "fix(botw): bind a cube-array view where a shader samples a plain cube map as texturecube_array",
-         "tags": [
-          "focus",
-          "fix",
-          "graphics"
-         ]
-        },
-        {
-         "text": "fix: Breath of the Wild keeps the mods verification record only for the player's mods folder, so the button icons, which load like a mod, no longer overwrite it and the shipped app reuses the record a…",
-         "tags": [
-          "focus",
-          "fix",
-          "controller"
-         ]
-        },
-        {
-         "text": "perf: Breath of the Wild on the Mac keeps a verification record for the player's mods, so a start with the HD texture pack no longer hashes 24.5 GB of files (61 s cold, 25 s warm on the M2 Air; 0.23 s…",
-         "tags": [
-          "focus",
-          "mac",
-          "graphics"
-         ]
-        },
-        {
-         "text": "perf(botw): BotW 1.9.0's encode stage waits 5 us on an empty queue on the Mac, as Ocarina of Time does",
-         "tags": [
-          "focus",
-          "mac"
-         ]
-        }
-       ],
-       "more": 17
-      }
-     ],
-     "perf": {
-      "score": 3,
-      "top": [
-       "fix(botw): 1.9.0's sound clock keeps real time above 60 fps",
-       "fix(botw): 1.9.0 arrows turn down at the 30 fps rate above 30 fps",
-       "feat: a 45 fps frame lock in Tears of the Kingdom, Breath of the Wild, Ocarina of Time, Bananza and Pokopia"
-      ]
-     },
-     "status": "recommended",
-     "reason": "27 commits sur ton jeu depuis ta compilation · spécifique Mac, Performances, Correctifs, Graphismes"
     }
    ]
   },
@@ -1937,7 +1948,7 @@
      "installed": {
       "version": "1.3.4",
       "installedAt": "2026-11-05T22:32:10+00:00",
-      "seenAt": "2026-12-03T08:00:17+00:00"
+      "seenAt": "2026-12-06T08:00:13+00:00"
      },
      "live": true,
      "perf": {
@@ -2240,7 +2251,7 @@
      "installed": {
       "version": "0.1-12442-gdd4a0eb77",
       "installedAt": "2026-10-25T01:51:16+00:00",
-      "seenAt": "2026-12-03T08:00:23+00:00"
+      "seenAt": "2026-12-06T08:00:18+00:00"
      },
      "live": true,
      "perf": {
@@ -2250,15 +2261,81 @@
       ]
      },
      "latest": "latest",
-     "latestDate": "2026-11-26T01:40:51Z",
+     "latestDate": "2026-12-06T06:44:50Z",
      "basis": "version",
      "releases": [
       {
        "tag": "latest",
        "name": "Stable Release",
-       "date": "2026-11-26T01:40:51Z",
+       "date": "2026-12-06T06:44:50Z",
        "pre": false,
        "url": "https://github.com/stenzek/duckstation/releases/tag/latest",
+       "highlights": [
+        {
+         "text": "Pad: Merge multitap into pad.cpp and fix all-controllers accesses",
+         "tags": [
+          "fix",
+          "controller"
+         ]
+        },
+        {
+         "text": "AnalogController: Fix small/large motor vibration bias being swapped",
+         "tags": [
+          "fix",
+          "controller"
+         ]
+        },
+        {
+         "text": "NeGconRumble: Port the AnalogController config mode fixes",
+         "tags": [
+          "fix",
+          "controller"
+         ]
+        },
+        {
+         "text": "GunCon: Fix inverted button state bits and signed offset formats",
+         "tags": [
+          "fix",
+          "controller"
+         ]
+        },
+        {
+         "text": "Justifier: Fix off-screen shot frame settings and save the countdown",
+         "tags": [
+          "fix",
+          "save"
+         ]
+        },
+        {
+         "text": "PlayStationMouse: Fix inverted button state bits and send bits 8-9 as 0",
+         "tags": [
+          "fix",
+          "controller"
+         ]
+        },
+        {
+         "text": "DDGoController: Fix transition frame count and default",
+         "tags": [
+          "fix",
+          "controller"
+         ]
+        },
+        {
+         "text": "AnalogJoystick: Port the AnalogController deadzone, L3/R3 and unknown command fixes",
+         "tags": [
+          "fix",
+          "controller"
+         ]
+        }
+       ],
+       "more": 235
+      },
+      {
+       "tag": "v0.1-12870",
+       "name": "v0.1-12870",
+       "date": "2026-11-26T01:40:51Z",
+       "pre": false,
+       "url": "https://github.com/stenzek/duckstation/releases/tag/v0.1-12870",
        "highlights": [
         {
          "text": "CDROM: Don't apply read speedup while playing CD-DA",
@@ -2450,11 +2527,11 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "preview",
-      "date": "2026-12-02T14:51:08Z",
+      "date": "2026-12-06T06:39:06Z",
       "url": "https://github.com/stenzek/duckstation/releases/tag/preview"
      },
      "status": "recommended",
-     "reason": "3 nouvelles versions · spécifique Mac, Performances, Correctifs, Compatibilité"
+     "reason": "4 nouvelles versions · spécifique Mac, Performances, Correctifs, Compatibilité"
     }
    ]
   },
@@ -2473,7 +2550,7 @@
      "installed": {
       "version": "2.0.2",
       "installedAt": "2026-11-05T22:41:43+00:00",
-      "seenAt": "2026-12-03T08:00:37+00:00"
+      "seenAt": "2026-12-06T08:00:32+00:00"
      },
      "live": true,
      "perf": {
@@ -2635,7 +2712,7 @@
      "installed": {
       "version": "2.41",
       "installedAt": "2026-08-06T05:58:30+00:00",
-      "seenAt": "2026-12-03T08:00:21+00:00"
+      "seenAt": "2026-12-06T08:00:16+00:00"
      },
      "live": true,
      "perf": {
@@ -2687,7 +2764,7 @@
      "installed": {
       "version": "2609a",
       "installedAt": "2026-10-08T01:08:05+00:00",
-      "seenAt": "2026-12-03T08:00:15+00:00"
+      "seenAt": "2026-12-06T08:00:10+00:00"
      },
      "live": true,
      "perf": {
@@ -2719,7 +2796,7 @@
      "installed": {
       "version": "2606",
       "installedAt": "2026-06-25T15:35:59+00:00",
-      "seenAt": "2026-12-03T08:00:15+00:00"
+      "seenAt": "2026-12-06T08:00:10+00:00"
      },
      "live": true,
      "perf": {
@@ -2789,7 +2866,7 @@
      "installed": {
       "version": "0.0.43",
       "installedAt": "2026-10-30T13:26:30+00:00",
-      "seenAt": "2026-12-03T08:00:20+00:00"
+      "seenAt": "2026-12-06T08:00:15+00:00"
      },
      "live": true,
      "perf": {
@@ -2845,7 +2922,7 @@
      "installed": {
       "version": "2.6.0",
       "installedAt": "2025-02-06T12:03:46+00:00",
-      "seenAt": "2026-12-03T08:00:15+00:00"
+      "seenAt": "2026-12-06T08:00:11+00:00"
      },
      "live": true,
      "perf": {
@@ -2878,7 +2955,7 @@
      "installed": {
       "version": "1f6734c",
       "installedAt": "2026-06-23T09:48:51+00:00",
-      "seenAt": "2026-12-03T08:00:17+00:00"
+      "seenAt": "2026-12-06T08:00:12+00:00"
      },
      "live": true,
      "perf": {
@@ -2911,7 +2988,7 @@
      "installed": {
       "version": "2.4.1",
       "installedAt": "2023-12-30T00:16:26+00:00",
-      "seenAt": "2026-12-03T08:00:26+00:00"
+      "seenAt": "2026-12-06T08:00:21+00:00"
      },
      "live": true,
      "perf": {
@@ -2944,7 +3021,7 @@
      "installed": {
       "version": "v2.8.2",
       "installedAt": "2026-09-04T16:20:46+00:00",
-      "seenAt": "2026-12-03T08:00:19+00:00"
+      "seenAt": "2026-12-06T08:00:14+00:00"
      },
      "live": true,
      "perf": {
@@ -2957,9 +3034,9 @@
      "releases": [],
      "olderHidden": 0,
      "newerPre": {
-      "tag": "v2.9.208",
-      "date": "2026-12-02T22:40:19Z",
-      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.208"
+      "tag": "v2.9.217",
+      "date": "2026-12-05T12:27:47Z",
+      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.217"
      },
      "status": "uptodate",
      "reason": "Tu as la dernière version."
@@ -2981,7 +3058,7 @@
      "installed": {
       "version": "1.20.4",
       "installedAt": "2026-05-16T12:44:42+00:00",
-      "seenAt": "2026-12-03T08:00:24+00:00"
+      "seenAt": "2026-12-06T08:00:19+00:00"
      },
      "live": true,
      "perf": {
@@ -3003,7 +3080,7 @@
      "installed": {
       "version": "v1.20.4",
       "installedAt": "2026-06-23T09:50:03+00:00",
-      "seenAt": "2026-12-03T08:00:24+00:00"
+      "seenAt": "2026-12-06T08:00:19+00:00"
      },
      "live": true,
      "perf": {
@@ -3036,7 +3113,7 @@
      "installed": {
       "version": "1.22.2",
       "installedAt": "2025-11-20T02:38:16+00:00",
-      "seenAt": "2026-12-03T08:00:25+00:00"
+      "seenAt": "2026-12-06T08:00:20+00:00"
      },
      "live": true,
      "perf": {
@@ -3058,7 +3135,7 @@
      "installed": {
       "version": "1.22.2_GIT",
       "installedAt": "2026-06-23T09:50:39+00:00",
-      "seenAt": "2026-12-03T08:00:25+00:00"
+      "seenAt": "2026-12-06T08:00:20+00:00"
      },
      "live": true,
      "perf": {
@@ -3091,7 +3168,7 @@
      "installed": {
       "version": "20250425",
       "installedAt": "2026-06-23T09:50:15+00:00",
-      "seenAt": "2026-12-03T08:00:21+00:00"
+      "seenAt": "2026-12-06T08:00:16+00:00"
      },
      "live": true,
      "perf": {
@@ -3124,7 +3201,7 @@
      "installed": {
       "version": "2.1.0",
       "installedAt": "2026-11-05T22:18:36+00:00",
-      "seenAt": "2026-12-03T08:00:37+00:00"
+      "seenAt": "2026-12-06T08:00:33+00:00"
      },
      "live": true,
      "perf": {
@@ -3157,7 +3234,7 @@
      "installed": {
       "version": "0b11201",
       "installedAt": "2026-08-27T07:15:30+00:00",
-      "seenAt": "2026-12-03T08:00:22+00:00"
+      "seenAt": "2026-12-06T08:00:17+00:00"
      },
      "live": true,
      "perf": {
