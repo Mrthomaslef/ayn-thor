@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T08:30:36+00:00",
+ "generatedAt": "2026-12-09T08:00:41+00:00",
  "aynConnected": true,
  "stats": {
   "recommended": 15,
@@ -34,7 +34,7 @@
      "installed": {
       "version": "0.3.1-beta",
       "installedAt": "2026-11-05T22:32:00+00:00",
-      "seenAt": "2026-12-06T08:30:28+00:00"
+      "seenAt": "2026-12-09T08:00:30+00:00"
      },
      "live": true,
      "perf": {
@@ -401,19 +401,61 @@
       "installedAt": "2026-11-08T14:21:34+08:00",
       "seenAt": "2026-12-06T08:30:30+00:00"
      },
-     "live": true,
-     "latest": "100a5f2",
-     "latestDate": "2026-12-06T07:41:11Z",
+     "live": false,
+     "latest": "4a81ca7",
+     "latestDate": "2026-12-09T07:14:04Z",
      "basis": "commit",
      "newerPre": null,
      "releases": [
       {
-       "tag": "2236 commits",
+       "tag": "2410 commits",
        "name": "Nouveaux commits sur main",
-       "date": "2026-12-06T07:41:11Z",
+       "date": "2026-12-09T07:14:04Z",
        "pre": false,
        "url": "https://github.com/seedds/nxnative/compare/a00f03b...main",
        "highlights": [
+        {
+         "text": "host/fps: support 60 fps in EA SPORTS FC 25",
+         "tags": [
+          "perf",
+          "compat"
+         ]
+        },
+        {
+         "text": "host/fps: fix Unity 6 NVN single-vblank pacing and fallback vsync timer",
+         "tags": [
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "mac/pack_app: bundle nso.py and xlate sources in runtime shader compiler",
+         "tags": [
+          "perf",
+          "mac"
+         ]
+        },
+        {
+         "text": "rewriter/fps: support runtime 30/60 toggle for fps_60 MATCH_CUTS",
+         "tags": [
+          "perf",
+          "compat"
+         ]
+        },
+        {
+         "text": "tools/unity_fps: support Unity 2022.3 offset icall tables and enable 60 fps on Dungeons 4",
+         "tags": [
+          "perf",
+          "compat"
+         ]
+        },
+        {
+         "text": "host/fpslock: support FromSoftware CSFlipper frame-time table and enable 60 fps on Elden Ring",
+         "tags": [
+          "perf",
+          "compat"
+         ]
+        },
         {
          "text": "game: default Crash Team Racing Nitro-Fueled to 60 fps",
          "tags": [
@@ -429,52 +471,13 @@
          ]
         },
         {
-         "text": "tools: prepare FINAL FANTASY VII at 60 fps on Mac",
-         "tags": [
-          "perf",
-          "mac"
-         ]
-        },
-        {
-         "text": "game/advance-wars: render the battle map at 60 fps",
-         "tags": [
-          "perf",
-          "graphics"
-         ]
-        },
-        {
-         "text": "chain/build: shader cache keys ignore the build Mac's macOS",
-         "tags": [
-          "perf",
-          "mac"
-         ]
-        },
-        {
-         "text": "game: default Little Nightmares III to 60 fps",
+         "text": "game/gloomhaven: default to 60 fps through Unity",
          "tags": [
           "perf"
          ]
         },
         {
-         "text": "game: default Little Nightmares II to 60 fps",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "game: run JoJo's Bizarre Adventure at 60 fps",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "game: default Darkest Dungeon II to 60 fps",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "game: run BLUE REFLECTION Quartet Second Light at 60 fps",
+         "text": "game/ninjago: target 60 fps with display pacing",
          "tags": [
           "perf"
          ]
@@ -484,15 +487,636 @@
       }
      ],
      "perf": {
-      "score": 42,
+      "score": 32,
       "top": [
-       "game: default Crash Team Racing Nitro-Fueled to 60 fps",
-       "game: target 60 fps in GRID Autosport's Graphics preset",
-       "tools: prepare FINAL FANTASY VII at 60 fps on Mac"
+       "host/fps: support 60 fps in EA SPORTS FC 25",
+       "host/fps: fix Unity 6 NVN single-vblank pacing and fallback vsync timer",
+       "mac/pack_app: bundle nso.py and xlate sources in runtime shader compiler"
       ]
      },
      "status": "recommended",
-     "reason": "2236 commits depuis ta compilation · spécifique Mac, Performances, Correctifs, Graphismes"
+     "reason": "2410 commits depuis ta compilation · spécifique Mac, Performances, Correctifs, Compatibilité"
+    }
+   ]
+  },
+  {
+   "id": "wwhd",
+   "name": "Wind Waker HD Recomp",
+   "kind": "recomp",
+   "sys": "Zelda Wind Waker HD",
+   "repo": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp",
+   "notesUrl": null,
+   "rebuild": false,
+   "targets": [
+    {
+     "device": "mac",
+     "label": null,
+     "installed": {
+      "version": "0.5.1",
+      "installedAt": "2026-11-11T10:39:01+00:00",
+      "seenAt": "2026-12-09T08:00:29+00:00"
+     },
+     "live": true,
+     "perf": {
+      "score": 13,
+      "top": [
+       "90 fps (frame interpolation). A new choice between 60 and 120 fps (Settings › Graphics › Frame rate, the",
+       "Performance report: what the decomp version's render time is spent on (178, thanks @krittinen). The detailed",
+       "Decomp version: \"Faster rendering\" without B1, so shadows no longer step during camera pans (745, thanks"
+      ]
+     },
+     "latest": "v0.6.1",
+     "latestDate": "2026-12-08T20:26:19Z",
+     "basis": "version",
+     "releases": [
+      {
+       "tag": "v0.6.1",
+       "name": "v0.6.1",
+       "date": "2026-12-08T20:26:19Z",
+       "pre": false,
+       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.6.1",
+       "highlights": [
+        {
+         "text": "Android (arm64, Android 13+, Vulkan 1.3): install the android-arm64.apk (android-x8664 is for",
+         "tags": [
+          "android",
+          "graphics"
+         ]
+        },
+        {
+         "text": "macOS (Apple Silicon, macOS 14+): Wind Waker HD.app. The release is not signed by Apple",
+         "tags": [
+          "mac"
+         ]
+        },
+        {
+         "text": "Linux (glibc 2.35+, Vulkan): wind-waker-hd; linux-x8664 for x86-64, linux-aarch64 for arm64",
+         "tags": [
+          "graphics"
+         ]
+        },
+        {
+         "text": "WindWakerHD-v0.6.1-macos-arm64.zip: 0 of 65 engines flag it, report",
+         "tags": [
+          "mac"
+         ]
+        },
+        {
+         "text": "WindWakerHD-v0.6.1-android-arm64.apk: 0 of 53 engines flag it, report",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "WindWakerHD-v0.6.1-android-x8664.apk: 0 of 49 engines flag it, report",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Windows: Wind Waker HD.exe (SmartScreen: \"More info\" \"Run anyway\"); windows-x8664 for x86-64,",
+         "tags": []
+        },
+        {
+         "text": "Mods: an enemy's own health and speed (968). A native ReDead, Bokoblin, Moblin, Darknut, ChuChu or Keese (SDK v3 and",
+         "tags": []
+        }
+       ],
+       "more": 9
+      },
+      {
+       "tag": "v0.6.0",
+       "name": "v0.6.0",
+       "date": "2026-12-08T17:36:44Z",
+       "pre": false,
+       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.6.0",
+       "highlights": [
+        {
+         "text": "90 fps (frame interpolation). A new choice between 60 and 120 fps (Settings › Graphics › Frame rate, the",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Performance report: what the decomp version's render time is spent on (178, thanks @krittinen). The detailed",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Decomp version: \"Faster rendering\" without B1, so shadows no longer step during camera pans (745, thanks",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Faster rendering no longer waits for the GPU once a step (decomp version; 721, thanks @radialmonster). With",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Decomp version: \"Keep game speed\" works with true 60 fps logic (178, thanks @krittinen). With Graphics ›",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Faster rendering: shadows no longer step during camera pans (decomp version; 745, thanks @radialmonster).",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "True 60 fps game logic (decomp version) (633). The decomp version can now run the game's logic at a true 60 or 120 steps a second instead of drawing in-between pictures of 30 Hz",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Toon clouds and cloud shadows: about 2× cheaper on the GPU, same picture (PC, Android and Mac; Vulkan and",
+         "tags": [
+          "mac",
+          "android",
+          "graphics"
+         ]
+        }
+       ],
+       "more": 214
+      },
+      {
+       "tag": "v0.5.3",
+       "name": "v0.5.3",
+       "date": "2026-11-27T05:17:41Z",
+       "pre": false,
+       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.5.3",
+       "highlights": [
+        {
+         "text": "Android (arm64, Android 13+, Vulkan 1.3): install the android-arm64.apk (android-x8664 is for",
+         "tags": [
+          "android",
+          "graphics"
+         ]
+        },
+        {
+         "text": "macOS (Apple Silicon, macOS 14+): Wind Waker HD.app. The release is not signed by Apple",
+         "tags": [
+          "mac"
+         ]
+        },
+        {
+         "text": "Linux (glibc 2.35+, Vulkan): wind-waker-hd; linux-x8664 for x86-64, linux-aarch64 for arm64",
+         "tags": [
+          "graphics"
+         ]
+        },
+        {
+         "text": "WindWakerHD-v0.5.3-macos-arm64.zip: 0 of 65 engines flag it, report",
+         "tags": [
+          "mac"
+         ]
+        },
+        {
+         "text": "WindWakerHD-v0.5.3-android-arm64.apk: 0 of 54 engines flag it, report",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "WindWakerHD-v0.5.3-android-x8664.apk: 0 of 55 engines flag it, report",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Windows: Wind Waker HD.exe (SmartScreen: \"More info\" \"Run anyway\"); windows-x8664 for x86-64,",
+         "tags": []
+        },
+        {
+         "text": "Windows: setup no longer stops with \"The game folder ...data\\bin is in use\" after linking (674, 672, thanks",
+         "tags": []
+        }
+       ],
+       "more": 8
+      },
+      {
+       "tag": "v0.5.2",
+       "name": "v0.5.2",
+       "date": "2026-11-26T13:58:54Z",
+       "pre": false,
+       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.5.2",
+       "highlights": [
+        {
+         "text": "Vulkan: less render-thread CPU per draw (400, thanks @DaniXK-96). Faster shader lookups, buffers that keep",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Minimal performance overlay (634). Settings → Graphics → Performance overlay is now Off / Minimal / Full.",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Faster rendering (559, 473, 614). The Vulkan renderer uses render passes by default (Xiaomi 14 at the Outset",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "New in fast mode: \"Faster rendering (replays unchanged draws)\" in Settings Graphics Frame rate, on by",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Frame interpolation now matches 30 fps in more places (595, 615, 617, 601, 446). At 60 and 120 fps: sky",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "The Ballad of Gales arrival whirlwind is heard again at 60 fps (533, thanks @DamnFine815). With frame smoothing",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Loading a full save state in a new session could crash the Vulkan renderer (456, thanks @itsarahtonin for the",
+         "tags": [
+          "fix",
+          "save",
+          "graphics"
+         ]
+        },
+        {
+         "text": "macOS: Metal-only builds link again (508, thanks @fayep). The Vulkan crash hook is only compiled into builds",
+         "tags": [
+          "fix",
+          "mac",
+          "graphics"
+         ]
+        }
+       ],
+       "more": 99
+      }
+     ],
+     "olderHidden": 0,
+     "newerPre": {
+      "tag": "devel-build",
+      "date": "2026-12-08T16:09:08Z",
+      "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
+     },
+     "status": "recommended",
+     "reason": "4 nouvelles versions · spécifique Mac, Performances, Correctifs, Graphismes"
+    },
+    {
+     "device": "ayn",
+     "label": null,
+     "installed": {
+      "version": "0.5.0",
+      "installedAt": "2026-11-05T16:42:04+00:00",
+      "seenAt": "2026-12-09T08:00:29+00:00"
+     },
+     "live": true,
+     "perf": {
+      "score": 17,
+      "top": [
+       "90 fps (frame interpolation). A new choice between 60 and 120 fps (Settings › Graphics › Frame rate, the",
+       "Performance report: what the decomp version's render time is spent on (178, thanks @krittinen). The detailed",
+       "Decomp version: \"Faster rendering\" without B1, so shadows no longer step during camera pans (745, thanks"
+      ]
+     },
+     "latest": "v0.6.1",
+     "latestDate": "2026-12-08T20:26:19Z",
+     "basis": "version",
+     "releases": [
+      {
+       "tag": "v0.6.1",
+       "name": "v0.6.1",
+       "date": "2026-12-08T20:26:19Z",
+       "pre": false,
+       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.6.1",
+       "highlights": [
+        {
+         "text": "Android (arm64, Android 13+, Vulkan 1.3): install the android-arm64.apk (android-x8664 is for",
+         "tags": [
+          "android",
+          "graphics"
+         ]
+        },
+        {
+         "text": "macOS (Apple Silicon, macOS 14+): Wind Waker HD.app. The release is not signed by Apple",
+         "tags": [
+          "mac"
+         ]
+        },
+        {
+         "text": "Linux (glibc 2.35+, Vulkan): wind-waker-hd; linux-x8664 for x86-64, linux-aarch64 for arm64",
+         "tags": [
+          "graphics"
+         ]
+        },
+        {
+         "text": "WindWakerHD-v0.6.1-macos-arm64.zip: 0 of 65 engines flag it, report",
+         "tags": [
+          "mac"
+         ]
+        },
+        {
+         "text": "WindWakerHD-v0.6.1-android-arm64.apk: 0 of 53 engines flag it, report",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "WindWakerHD-v0.6.1-android-x8664.apk: 0 of 49 engines flag it, report",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Windows: Wind Waker HD.exe (SmartScreen: \"More info\" \"Run anyway\"); windows-x8664 for x86-64,",
+         "tags": []
+        },
+        {
+         "text": "Mods: an enemy's own health and speed (968). A native ReDead, Bokoblin, Moblin, Darknut, ChuChu or Keese (SDK v3 and",
+         "tags": []
+        }
+       ],
+       "more": 9
+      },
+      {
+       "tag": "v0.6.0",
+       "name": "v0.6.0",
+       "date": "2026-12-08T17:36:44Z",
+       "pre": false,
+       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.6.0",
+       "highlights": [
+        {
+         "text": "90 fps (frame interpolation). A new choice between 60 and 120 fps (Settings › Graphics › Frame rate, the",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Performance report: what the decomp version's render time is spent on (178, thanks @krittinen). The detailed",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Decomp version: \"Faster rendering\" without B1, so shadows no longer step during camera pans (745, thanks",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Faster rendering no longer waits for the GPU once a step (decomp version; 721, thanks @radialmonster). With",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Decomp version: \"Keep game speed\" works with true 60 fps logic (178, thanks @krittinen). With Graphics ›",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Faster rendering: shadows no longer step during camera pans (decomp version; 745, thanks @radialmonster).",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "True 60 fps game logic (decomp version) (633). The decomp version can now run the game's logic at a true 60 or 120 steps a second instead of drawing in-between pictures of 30 Hz",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Toon clouds and cloud shadows: about 2× cheaper on the GPU, same picture (PC, Android and Mac; Vulkan and",
+         "tags": [
+          "mac",
+          "android",
+          "graphics"
+         ]
+        }
+       ],
+       "more": 214
+      },
+      {
+       "tag": "v0.5.3",
+       "name": "v0.5.3",
+       "date": "2026-11-27T05:17:41Z",
+       "pre": false,
+       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.5.3",
+       "highlights": [
+        {
+         "text": "Android (arm64, Android 13+, Vulkan 1.3): install the android-arm64.apk (android-x8664 is for",
+         "tags": [
+          "android",
+          "graphics"
+         ]
+        },
+        {
+         "text": "macOS (Apple Silicon, macOS 14+): Wind Waker HD.app. The release is not signed by Apple",
+         "tags": [
+          "mac"
+         ]
+        },
+        {
+         "text": "Linux (glibc 2.35+, Vulkan): wind-waker-hd; linux-x8664 for x86-64, linux-aarch64 for arm64",
+         "tags": [
+          "graphics"
+         ]
+        },
+        {
+         "text": "WindWakerHD-v0.5.3-macos-arm64.zip: 0 of 65 engines flag it, report",
+         "tags": [
+          "mac"
+         ]
+        },
+        {
+         "text": "WindWakerHD-v0.5.3-android-arm64.apk: 0 of 54 engines flag it, report",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "WindWakerHD-v0.5.3-android-x8664.apk: 0 of 55 engines flag it, report",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Windows: Wind Waker HD.exe (SmartScreen: \"More info\" \"Run anyway\"); windows-x8664 for x86-64,",
+         "tags": []
+        },
+        {
+         "text": "Windows: setup no longer stops with \"The game folder ...data\\bin is in use\" after linking (674, 672, thanks",
+         "tags": []
+        }
+       ],
+       "more": 8
+      },
+      {
+       "tag": "v0.5.2",
+       "name": "v0.5.2",
+       "date": "2026-11-26T13:58:54Z",
+       "pre": false,
+       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.5.2",
+       "highlights": [
+        {
+         "text": "Fast mode: smoother frame pacing on Android and the Steam Deck (573). Graphics are recorded on a second thread",
+         "tags": [
+          "perf",
+          "android",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Vulkan: less render-thread CPU per draw (400, thanks @DaniXK-96). Faster shader lookups, buffers that keep",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Minimal performance overlay (634). Settings → Graphics → Performance overlay is now Off / Minimal / Full.",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Faster rendering (559, 473, 614). The Vulkan renderer uses render passes by default (Xiaomi 14 at the Outset",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "New in fast mode: \"Faster rendering (replays unchanged draws)\" in Settings Graphics Frame rate, on by",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Frame interpolation now matches 30 fps in more places (595, 615, 617, 601, 446). At 60 and 120 fps: sky",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "The Ballad of Gales arrival whirlwind is heard again at 60 fps (533, thanks @DamnFine815). With frame smoothing",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Loading a full save state in a new session could crash the Vulkan renderer (456, thanks @itsarahtonin for the",
+         "tags": [
+          "fix",
+          "save",
+          "graphics"
+         ]
+        }
+       ],
+       "more": 99
+      },
+      {
+       "tag": "v0.5.1",
+       "name": "v0.5.1",
+       "date": "2026-11-06T14:33:31Z",
+       "pre": false,
+       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.5.1",
+       "highlights": [
+        {
+         "text": "60 fps (generated), experimental (425, from the GreenNaugahyde and Nycolazs Android forks, thanks",
+         "tags": [
+          "perf",
+          "android"
+         ]
+        },
+        {
+         "text": "60 fps frame interpolation plays exactly like 30 fps (436). Before, some characters behaved differently at",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "True 60 is retired (407). The experimental \"True 60\" frame rate (Link and the camera at 60 game steps a",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Android (arm64, Android 13+, Vulkan 1.3): install the android-arm64.apk (android-x8664 is for",
+         "tags": [
+          "android",
+          "graphics"
+         ]
+        },
+        {
+         "text": "@GenissonEmilio: Android touch on the title screen, file select and name entry (340), safer save import (339),",
+         "tags": [
+          "android",
+          "save"
+         ]
+        },
+        {
+         "text": "@davidsgullick: controller rumble (347) and Steam Controllers (348) on macOS",
+         "tags": [
+          "mac",
+          "controller"
+         ]
+        },
+        {
+         "text": "@mkopec: HDR metadata (337) and the Mali (panvk) sky fix (317)",
+         "tags": [
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "@DaniXK-96: a Vulkan colour-target fix (399)",
+         "tags": [
+          "fix",
+          "graphics"
+         ]
+        }
+       ],
+       "more": 85
+      }
+     ],
+     "olderHidden": 0,
+     "newerPre": {
+      "tag": "devel-build",
+      "date": "2026-12-08T16:09:08Z",
+      "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
+     },
+     "status": "recommended",
+     "reason": "5 nouvelles versions · spécifique Android, Performances, Correctifs, Graphismes"
     }
    ]
   },
@@ -511,7 +1135,7 @@
      "installed": {
       "version": "2126.2",
       "installedAt": "2026-10-08T21:50:54+00:00",
-      "seenAt": "2026-12-06T08:30:08+00:00"
+      "seenAt": "2026-12-09T08:00:06+00:00"
      },
      "live": true,
      "perf": {
@@ -710,7 +1334,7 @@
      "installed": {
       "version": "2126.2-vanilla",
       "installedAt": "2026-11-11T10:38:13+00:00",
-      "seenAt": "2026-12-06T08:30:08+00:00"
+      "seenAt": "2026-12-09T08:00:06+00:00"
      },
      "live": true,
      "perf": {
@@ -906,385 +1530,6 @@
    ]
   },
   {
-   "id": "wwhd",
-   "name": "Wind Waker HD Recomp",
-   "kind": "recomp",
-   "sys": "Zelda Wind Waker HD",
-   "repo": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp",
-   "notesUrl": null,
-   "rebuild": false,
-   "targets": [
-    {
-     "device": "mac",
-     "label": null,
-     "installed": {
-      "version": "0.5.1",
-      "installedAt": "2026-11-11T10:39:01+00:00",
-      "seenAt": "2026-12-06T08:30:27+00:00"
-     },
-     "live": true,
-     "perf": {
-      "score": 6,
-      "top": [
-       "Vulkan: less render-thread CPU per draw (400, thanks @DaniXK-96). Faster shader lookups, buffers that keep",
-       "Minimal performance overlay (634). Settings → Graphics → Performance overlay is now Off / Minimal / Full.",
-       "Faster rendering (559, 473, 614). The Vulkan renderer uses render passes by default (Xiaomi 14 at the Outset"
-      ]
-     },
-     "latest": "v0.5.3",
-     "latestDate": "2026-11-27T05:17:41Z",
-     "basis": "version",
-     "releases": [
-      {
-       "tag": "v0.5.3",
-       "name": "v0.5.3",
-       "date": "2026-11-27T05:17:41Z",
-       "pre": false,
-       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.5.3",
-       "highlights": [
-        {
-         "text": "Android (arm64, Android 13+, Vulkan 1.3): install the android-arm64.apk (android-x8664 is for",
-         "tags": [
-          "android",
-          "graphics"
-         ]
-        },
-        {
-         "text": "macOS (Apple Silicon, macOS 14+): Wind Waker HD.app. The release is not signed by Apple",
-         "tags": [
-          "mac"
-         ]
-        },
-        {
-         "text": "Linux (glibc 2.35+, Vulkan): wind-waker-hd; linux-x8664 for x86-64, linux-aarch64 for arm64",
-         "tags": [
-          "graphics"
-         ]
-        },
-        {
-         "text": "WindWakerHD-v0.5.3-macos-arm64.zip: 0 of 65 engines flag it, report",
-         "tags": [
-          "mac"
-         ]
-        },
-        {
-         "text": "WindWakerHD-v0.5.3-android-arm64.apk: 0 of 54 engines flag it, report",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "WindWakerHD-v0.5.3-android-x8664.apk: 0 of 55 engines flag it, report",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "Windows: Wind Waker HD.exe (SmartScreen: \"More info\" \"Run anyway\"); windows-x8664 for x86-64,",
-         "tags": []
-        },
-        {
-         "text": "Windows: setup no longer stops with \"The game folder ...data\\bin is in use\" after linking (674, 672, thanks",
-         "tags": []
-        }
-       ],
-       "more": 8
-      },
-      {
-       "tag": "v0.5.2",
-       "name": "v0.5.2",
-       "date": "2026-11-26T13:58:54Z",
-       "pre": false,
-       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.5.2",
-       "highlights": [
-        {
-         "text": "Vulkan: less render-thread CPU per draw (400, thanks @DaniXK-96). Faster shader lookups, buffers that keep",
-         "tags": [
-          "perf",
-          "graphics"
-         ]
-        },
-        {
-         "text": "Minimal performance overlay (634). Settings → Graphics → Performance overlay is now Off / Minimal / Full.",
-         "tags": [
-          "perf",
-          "graphics"
-         ]
-        },
-        {
-         "text": "Faster rendering (559, 473, 614). The Vulkan renderer uses render passes by default (Xiaomi 14 at the Outset",
-         "tags": [
-          "perf",
-          "graphics"
-         ]
-        },
-        {
-         "text": "New in fast mode: \"Faster rendering (replays unchanged draws)\" in Settings Graphics Frame rate, on by",
-         "tags": [
-          "perf",
-          "graphics"
-         ]
-        },
-        {
-         "text": "Frame interpolation now matches 30 fps in more places (595, 615, 617, 601, 446). At 60 and 120 fps: sky",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "The Ballad of Gales arrival whirlwind is heard again at 60 fps (533, thanks @DamnFine815). With frame smoothing",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "Loading a full save state in a new session could crash the Vulkan renderer (456, thanks @itsarahtonin for the",
-         "tags": [
-          "fix",
-          "save",
-          "graphics"
-         ]
-        },
-        {
-         "text": "macOS: Metal-only builds link again (508, thanks @fayep). The Vulkan crash hook is only compiled into builds",
-         "tags": [
-          "fix",
-          "mac",
-          "graphics"
-         ]
-        }
-       ],
-       "more": 99
-      }
-     ],
-     "olderHidden": 0,
-     "newerPre": {
-      "tag": "devel-build",
-      "date": "2026-12-06T07:09:07Z",
-      "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
-     },
-     "status": "recommended",
-     "reason": "2 nouvelles versions · spécifique Mac, Performances, Correctifs, Graphismes"
-    },
-    {
-     "device": "ayn",
-     "label": null,
-     "installed": {
-      "version": "0.5.0",
-      "installedAt": "2026-11-05T16:42:04+00:00",
-      "seenAt": "2026-12-06T08:30:27+00:00"
-     },
-     "live": true,
-     "perf": {
-      "score": 10,
-      "top": [
-       "Fast mode: smoother frame pacing on Android and the Steam Deck (573). Graphics are recorded on a second thread",
-       "Vulkan: less render-thread CPU per draw (400, thanks @DaniXK-96). Faster shader lookups, buffers that keep",
-       "Minimal performance overlay (634). Settings → Graphics → Performance overlay is now Off / Minimal / Full."
-      ]
-     },
-     "latest": "v0.5.3",
-     "latestDate": "2026-11-27T05:17:41Z",
-     "basis": "version",
-     "releases": [
-      {
-       "tag": "v0.5.3",
-       "name": "v0.5.3",
-       "date": "2026-11-27T05:17:41Z",
-       "pre": false,
-       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.5.3",
-       "highlights": [
-        {
-         "text": "Android (arm64, Android 13+, Vulkan 1.3): install the android-arm64.apk (android-x8664 is for",
-         "tags": [
-          "android",
-          "graphics"
-         ]
-        },
-        {
-         "text": "macOS (Apple Silicon, macOS 14+): Wind Waker HD.app. The release is not signed by Apple",
-         "tags": [
-          "mac"
-         ]
-        },
-        {
-         "text": "Linux (glibc 2.35+, Vulkan): wind-waker-hd; linux-x8664 for x86-64, linux-aarch64 for arm64",
-         "tags": [
-          "graphics"
-         ]
-        },
-        {
-         "text": "WindWakerHD-v0.5.3-macos-arm64.zip: 0 of 65 engines flag it, report",
-         "tags": [
-          "mac"
-         ]
-        },
-        {
-         "text": "WindWakerHD-v0.5.3-android-arm64.apk: 0 of 54 engines flag it, report",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "WindWakerHD-v0.5.3-android-x8664.apk: 0 of 55 engines flag it, report",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "Windows: Wind Waker HD.exe (SmartScreen: \"More info\" \"Run anyway\"); windows-x8664 for x86-64,",
-         "tags": []
-        },
-        {
-         "text": "Windows: setup no longer stops with \"The game folder ...data\\bin is in use\" after linking (674, 672, thanks",
-         "tags": []
-        }
-       ],
-       "more": 8
-      },
-      {
-       "tag": "v0.5.2",
-       "name": "v0.5.2",
-       "date": "2026-11-26T13:58:54Z",
-       "pre": false,
-       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.5.2",
-       "highlights": [
-        {
-         "text": "Fast mode: smoother frame pacing on Android and the Steam Deck (573). Graphics are recorded on a second thread",
-         "tags": [
-          "perf",
-          "android",
-          "graphics"
-         ]
-        },
-        {
-         "text": "Vulkan: less render-thread CPU per draw (400, thanks @DaniXK-96). Faster shader lookups, buffers that keep",
-         "tags": [
-          "perf",
-          "graphics"
-         ]
-        },
-        {
-         "text": "Minimal performance overlay (634). Settings → Graphics → Performance overlay is now Off / Minimal / Full.",
-         "tags": [
-          "perf",
-          "graphics"
-         ]
-        },
-        {
-         "text": "Faster rendering (559, 473, 614). The Vulkan renderer uses render passes by default (Xiaomi 14 at the Outset",
-         "tags": [
-          "perf",
-          "graphics"
-         ]
-        },
-        {
-         "text": "New in fast mode: \"Faster rendering (replays unchanged draws)\" in Settings Graphics Frame rate, on by",
-         "tags": [
-          "perf",
-          "graphics"
-         ]
-        },
-        {
-         "text": "Frame interpolation now matches 30 fps in more places (595, 615, 617, 601, 446). At 60 and 120 fps: sky",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "The Ballad of Gales arrival whirlwind is heard again at 60 fps (533, thanks @DamnFine815). With frame smoothing",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "Loading a full save state in a new session could crash the Vulkan renderer (456, thanks @itsarahtonin for the",
-         "tags": [
-          "fix",
-          "save",
-          "graphics"
-         ]
-        }
-       ],
-       "more": 99
-      },
-      {
-       "tag": "v0.5.1",
-       "name": "v0.5.1",
-       "date": "2026-11-06T14:33:31Z",
-       "pre": false,
-       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.5.1",
-       "highlights": [
-        {
-         "text": "60 fps (generated), experimental (425, from the GreenNaugahyde and Nycolazs Android forks, thanks",
-         "tags": [
-          "perf",
-          "android"
-         ]
-        },
-        {
-         "text": "60 fps frame interpolation plays exactly like 30 fps (436). Before, some characters behaved differently at",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "True 60 is retired (407). The experimental \"True 60\" frame rate (Link and the camera at 60 game steps a",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "Android (arm64, Android 13+, Vulkan 1.3): install the android-arm64.apk (android-x8664 is for",
-         "tags": [
-          "android",
-          "graphics"
-         ]
-        },
-        {
-         "text": "@GenissonEmilio: Android touch on the title screen, file select and name entry (340), safer save import (339),",
-         "tags": [
-          "android",
-          "save"
-         ]
-        },
-        {
-         "text": "@davidsgullick: controller rumble (347) and Steam Controllers (348) on macOS",
-         "tags": [
-          "mac",
-          "controller"
-         ]
-        },
-        {
-         "text": "@mkopec: HDR metadata (337) and the Mali (panvk) sky fix (317)",
-         "tags": [
-          "fix",
-          "graphics"
-         ]
-        },
-        {
-         "text": "@DaniXK-96: a Vulkan colour-target fix (399)",
-         "tags": [
-          "fix",
-          "graphics"
-         ]
-        }
-       ],
-       "more": 85
-      }
-     ],
-     "olderHidden": 0,
-     "newerPre": {
-      "tag": "devel-build",
-      "date": "2026-12-06T07:09:07Z",
-      "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
-     },
-     "status": "recommended",
-     "reason": "3 nouvelles versions · spécifique Android, Performances, Correctifs, Graphismes"
-    }
-   ]
-  },
-  {
    "id": "dusklight",
    "name": "Dusklight",
    "kind": "recomp",
@@ -1299,7 +1544,7 @@
      "installed": {
       "version": "2.0.3",
       "installedAt": "2026-11-06T05:36:58+00:00",
-      "seenAt": "2026-12-06T08:30:25+00:00"
+      "seenAt": "2026-12-09T08:00:26+00:00"
      },
      "live": true,
      "perf": {
@@ -1321,7 +1566,7 @@
      "installed": {
       "version": "0.1.0",
       "installedAt": "2026-07-28T07:05:23+00:00",
-      "seenAt": "2026-12-06T08:30:25+00:00"
+      "seenAt": "2026-12-09T08:00:26+00:00"
      },
      "live": true,
      "perf": {
@@ -1596,130 +1841,6 @@
    ]
   },
   {
-   "id": "macnativegames",
-   "name": "MacNativeGames (BotW Mac)",
-   "kind": "recomp",
-   "sys": "Zelda Breath of the Wild",
-   "repo": "https://github.com/ly05010419/MacNativeGames",
-   "notesUrl": null,
-   "rebuild": true,
-   "targets": [
-    {
-     "device": "mac",
-     "label": null,
-     "installed": {
-      "version": "5843ee5",
-      "installedAt": "2026-11-04T22:50:36+01:00",
-      "seenAt": "2026-12-06T08:30:28+00:00"
-     },
-     "live": true,
-     "latest": "aa86ba8",
-     "latestDate": "2026-12-05T09:13:04Z",
-     "basis": "commit",
-     "newerPre": null,
-     "releases": [
-      {
-       "tag": "25 commits",
-       "name": "Nouveaux commits sur main",
-       "date": "2026-12-05T09:13:04Z",
-       "pre": false,
-       "url": "https://github.com/ly05010419/MacNativeGames/compare/5843ee5...main",
-       "highlights": [
-        {
-         "text": "fix(botw): no black frames when the quick select opens at high fps (#2138)",
-         "tags": [
-          "focus",
-          "perf",
-          "fix"
-         ]
-        },
-        {
-         "text": "fix(botw): 1.9.0's sound clock keeps real time above 60 fps",
-         "tags": [
-          "focus",
-          "perf",
-          "fix"
-         ]
-        },
-        {
-         "text": "fix(botw): 1.9.0 arrows turn down at the 30 fps rate above 30 fps",
-         "tags": [
-          "focus",
-          "perf",
-          "fix"
-         ]
-        },
-        {
-         "text": "feat: a 45 fps frame lock in Tears of the Kingdom, Breath of the Wild, Ocarina of Time, Bananza and Pokopia",
-         "tags": [
-          "focus",
-          "perf"
-         ]
-        },
-        {
-         "text": "fix: edge smoothing's transparents: no message to a freed scene view, BotW 1.9.0 Mac only",
-         "tags": [
-          "focus",
-          "fix",
-          "mac"
-         ]
-        },
-        {
-         "text": "fix(hdr): Ocarina of Time links again; the BotW twin checks the constants it repeats",
-         "tags": [
-          "focus",
-          "fix",
-          "graphics"
-         ]
-        },
-        {
-         "text": "feat(botw): HDR / EDR on BotW 1.9.0 on the Mac, from TOTK's HDR engine",
-         "tags": [
-          "focus",
-          "mac",
-          "graphics"
-         ]
-        },
-        {
-         "text": "fix(botw): bind a cube-array view where a shader samples a plain cube map as texturecube_array",
-         "tags": [
-          "focus",
-          "fix",
-          "graphics"
-         ]
-        },
-        {
-         "text": "perf(botw): BotW 1.9.0's encode stage waits 5 us on an empty queue on the Mac, as Ocarina of Time does",
-         "tags": [
-          "focus",
-          "mac"
-         ]
-        },
-        {
-         "text": "feat(mac): start in full screen with --fullscreen, MNG_FULLSCREEN or fullscreen.txt (TotK, BotW, Bananza, Pokopia, OoT; #2357)",
-         "tags": [
-          "focus",
-          "mac"
-         ]
-        }
-       ],
-       "more": 15
-      }
-     ],
-     "perf": {
-      "score": 4,
-      "top": [
-       "fix(botw): no black frames when the quick select opens at high fps (#2138)",
-       "fix(botw): 1.9.0's sound clock keeps real time above 60 fps",
-       "fix(botw): 1.9.0 arrows turn down at the 30 fps rate above 30 fps"
-      ]
-     },
-     "status": "recommended",
-     "reason": "25 commits sur ton jeu depuis ta compilation · spécifique Mac, Performances, Correctifs, Graphismes"
-    }
-   ]
-  },
-  {
    "id": "gamenative",
    "name": "GameNative",
    "kind": "emu",
@@ -1734,21 +1855,82 @@
      "installed": {
       "version": "1.4.0",
       "installedAt": "2026-11-11T10:38:35+00:00",
-      "seenAt": "2026-12-06T08:30:24+00:00"
+      "seenAt": "2026-12-09T08:00:25+00:00"
      },
      "live": true,
      "perf": {
-      "score": 3,
+      "score": 4,
       "top": [
+       "Removed libredirect for better performance",
        "fix: gamescope issues in 1.4.1 (fps limit, lsfg, cursor, and GL titles on the shim)",
-       "Added Optimize - make games run at smoother, higher FPS with less heat",
-       "Added shared shader and FEX caching (less stutters, faster boot)"
+       "Added Optimize - make games run at smoother, higher FPS with less heat"
       ]
      },
-     "latest": "v1.4.1",
-     "latestDate": "2026-11-25T13:26:32Z",
+     "latest": "v1.4.2",
+     "latestDate": "2026-12-07T12:46:59Z",
      "basis": "version",
      "releases": [
+      {
+       "tag": "v1.4.2",
+       "name": "v1.4.2",
+       "date": "2026-12-07T12:46:59Z",
+       "pre": false,
+       "url": "https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.2",
+       "highlights": [
+        {
+         "text": "Removed libredirect for better performance",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "In-Game Upscaling Support (FSR 4.1 Lite, SGSR 2, XeSS 3.0, FSR 3.1) using NPU",
+         "tags": [
+          "compat",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Fixed Android 17 crashes",
+         "tags": [
+          "fix",
+          "android"
+         ]
+        },
+        {
+         "text": "Cloud saves: fix . pattern (Loop Hero)",
+         "tags": [
+          "fix",
+          "save"
+         ]
+        },
+        {
+         "text": "gamenative-v1.4.2.apk — Standard build. Recommended for most users.",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "gamenative-v1.4.2-legacy-xr.apk — XR build for Quest headsets.",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "EA and Ubisoft as standalone stores; Rockstar support for Epic",
+         "tags": [
+          "compat"
+         ]
+        },
+        {
+         "text": "Fixed playtime and in-game status in gamescope sessions",
+         "tags": [
+          "fix"
+         ]
+        }
+       ],
+       "more": 22
+      },
       {
        "tag": "v1.4.1",
        "name": "v1.4.1",
@@ -1821,7 +2003,289 @@
       "url": "https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.2-prerelease"
      },
      "status": "recommended",
-     "reason": "1 nouvelle version · spécifique Android, Performances, Correctifs, Compatibilité"
+     "reason": "2 nouvelles versions · spécifique Android, Performances, Correctifs, Compatibilité"
+    }
+   ]
+  },
+  {
+   "id": "macnativegames",
+   "name": "MacNativeGames (BotW Mac)",
+   "kind": "recomp",
+   "sys": "Zelda Breath of the Wild",
+   "repo": "https://github.com/ly05010419/MacNativeGames",
+   "notesUrl": null,
+   "rebuild": true,
+   "targets": [
+    {
+     "device": "mac",
+     "label": null,
+     "installed": {
+      "version": "5843ee5",
+      "installedAt": "2026-11-04T22:50:36+01:00",
+      "seenAt": "2026-12-06T08:30:28+00:00"
+     },
+     "live": false,
+     "latest": "c239902",
+     "latestDate": "2026-12-09T00:11:37Z",
+     "basis": "commit",
+     "newerPre": null,
+     "releases": [
+      {
+       "tag": "16 commits",
+       "name": "Nouveaux commits sur main",
+       "date": "2026-12-09T00:11:37Z",
+       "pre": false,
+       "url": "https://github.com/ly05010419/MacNativeGames/compare/5843ee5...main",
+       "highlights": [
+        {
+         "text": "fix(botw): pace Havok deactivation and sleep speed to 30 fps at high fps",
+         "tags": [
+          "focus",
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "fix(botw): no black frames when the quick select opens at high fps (#2138)",
+         "tags": [
+          "focus",
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "feat: a 45 fps frame lock in Tears of the Kingdom, Breath of the Wild, Ocarina of Time, Bananza and Pokopia",
+         "tags": [
+          "focus",
+          "perf"
+         ]
+        },
+        {
+         "text": "fix: edge smoothing's transparents: no message to a freed scene view, BotW 1.9.0 Mac only",
+         "tags": [
+          "focus",
+          "fix",
+          "mac"
+         ]
+        },
+        {
+         "text": "fix(hdr): Ocarina of Time links again; the BotW twin checks the constants it repeats",
+         "tags": [
+          "focus",
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "feat(botw): HDR / EDR on BotW 1.9.0 on the Mac, from TOTK's HDR engine",
+         "tags": [
+          "focus",
+          "mac",
+          "graphics"
+         ]
+        },
+        {
+         "text": "feat(botw): BCML packages' other logs merged too: text in every language, actor info, game data, save data, events, main static data, map units and shops",
+         "tags": [
+          "focus",
+          "save"
+         ]
+        },
+        {
+         "text": "feat(botw): 金手指 and 角色替换 pages, restart into the save, BCML packages merged with the player's own files",
+         "tags": [
+          "focus",
+          "save"
+         ]
+        },
+        {
+         "text": "perf(botw): BotW 1.9.0's encode stage waits 5 us on an empty queue on the Mac, as Ocarina of Time does",
+         "tags": [
+          "focus",
+          "mac"
+         ]
+        },
+        {
+         "text": "feat(mac): start in full screen with --fullscreen, MNG_FULLSCREEN or fullscreen.txt (TotK, BotW, Bananza, Pokopia, OoT; #2357)",
+         "tags": [
+          "focus",
+          "mac"
+         ]
+        }
+       ],
+       "more": 6
+      }
+     ],
+     "perf": {
+      "score": 3,
+      "top": [
+       "fix(botw): pace Havok deactivation and sleep speed to 30 fps at high fps",
+       "fix(botw): no black frames when the quick select opens at high fps (#2138)",
+       "feat: a 45 fps frame lock in Tears of the Kingdom, Breath of the Wild, Ocarina of Time, Bananza and Pokopia"
+      ]
+     },
+     "status": "recommended",
+     "reason": "16 commits sur ton jeu depuis ta compilation · spécifique Mac, Performances, Correctifs, Graphismes"
+    }
+   ]
+  },
+  {
+   "id": "nx2android",
+   "name": "nx2android",
+   "kind": "recomp",
+   "sys": "Portages Switch → AYN",
+   "repo": "https://github.com/shirai91/nx2android",
+   "notesUrl": null,
+   "rebuild": false,
+   "targets": [
+    {
+     "device": "mac",
+     "label": "Outil sur le Mac",
+     "installed": {
+      "version": "v0.3.0",
+      "installedAt": "2026-11-05T07:18:57+00:00",
+      "seenAt": "2026-12-06T08:30:33+00:00"
+     },
+     "live": false,
+     "perf": {
+      "score": 3,
+      "top": [
+       "Performance: the GPU boost and prime-core pinning only while a game needs them (DMGPUTURBO=need, DMPINREPLAY=need, 514); pipeline records kept once, with starter lists (733); faster pipeline lookups (…",
+       "Performance: DMGPUTURBO=auto raises the GPU clock while frames miss the display (235); Android's Performance Game Mode is honoured (300); a profile can hold the frame rate at 30 (370); chip and batter…",
+       "Pokémon Legends: Arceus runs at its own 30 fps: the 60 fps cut made the game run twice as fast (219)."
+      ]
+     },
+     "latest": "v0.5.0",
+     "latestDate": "2026-12-07T22:04:03Z",
+     "basis": "version",
+     "releases": [
+      {
+       "tag": "v0.5.0",
+       "name": "nx2android v0.5.0",
+       "date": "2026-12-07T22:04:03Z",
+       "pre": false,
+       "url": "https://github.com/shirai91/nx2android/releases/tag/v0.5.0",
+       "highlights": [
+        {
+         "text": "Performance: the GPU boost and prime-core pinning only while a game needs them (DMGPUTURBO=need, DMPINREPLAY=need, 514); pipeline records kept once, with starter lists (733); faster pipeline lookups (…",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "On the device: super resolution and sharpness with Snapdragon GSR (390); an output resolution for an external display (460); full screen without system bars (255); less input lag; the FPS counter show…",
+         "tags": [
+          "android",
+          "controller",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Fixes: Pokémon Sword and Shield's black water (530); Super Mario Odyssey's \"Saving...\" hang (262); Xenoblade Chronicles DE's black road to Colony 9 (459); Echoes of Wisdom's rifts (696); OCTOPATH TRAV…",
+         "tags": [
+          "fix",
+          "android",
+          "graphics"
+         ]
+        },
+        {
+         "text": "1. Download the file for your computer below (Windows x64, macOS arm64, Linux x64 or arm64 as a zip or an AppImage), unzip it and start nx2android.",
+         "tags": [
+          "mac",
+          "android"
+         ]
+        },
+        {
+         "text": "Porter: ExeFS and RomFS mods at port time, and a Fit / Fill / Stretch display setting; merged dumps (base game, update and DLC in one file) port as their version (452); game data on the SD card (insta…",
+         "tags": [
+          "compat"
+         ]
+        },
+        {
+         "text": "Controls and menus: auto-hide for the menu button (548); touch sticks start where the thumb lands (414) and follow a round gate (420); the gamepad can sit under the picture on near-square screens (450…",
+         "tags": [
+          "controller"
+         ]
+        },
+        {
+         "text": "2. Setup tab: Download missing tools, then set your prod.keys.",
+         "tags": []
+        },
+        {
+         "text": "3. Port tab: choose the folder with the game's NSP, XCI, NSZ or XCZ files and click Port.",
+         "tags": []
+        }
+       ],
+       "more": 1
+      },
+      {
+       "tag": "v0.4.0",
+       "name": "nx2android v0.4.0",
+       "date": "2026-11-18T14:07:47Z",
+       "pre": false,
+       "url": "https://github.com/shirai91/nx2android/releases/tag/v0.4.0",
+       "highlights": [
+        {
+         "text": "Performance: DMGPUTURBO=auto raises the GPU clock while frames miss the display (235); Android's Performance Game Mode is honoured (300); a profile can hold the frame rate at 30 (370); chip and batter…",
+         "tags": [
+          "perf",
+          "android",
+          "save"
+         ]
+        },
+        {
+         "text": "Pokémon Legends: Arceus runs at its own 30 fps: the 60 fps cut made the game run twice as fast (219).",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "1. Download the file for your computer below: nx2android-v0.4.0-windows-x64.zip (Windows), nx2android-v0.4.0-macos-arm64.zip (Mac with Apple silicon, M1 or later), nx2android-v0.4.0-linux-x64.zip or .…",
+         "tags": [
+          "mac",
+          "android"
+         ]
+        },
+        {
+         "text": "Several games name a Turnip Vulkan driver: put it in the Port tab's Vulkan driver field. porter driver changes the driver of a finished port without the game files (187).",
+         "tags": [
+          "android",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Rendering fixes, many from contributors: Xenoblade Chronicles 3 particles and effects (107), Paper Mario TTYD colours (113), Final Fantasy Resonance's fires and fog boxes (243), subgroup operations on…",
+         "tags": [
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "2. Setup tab: click Download missing tools. It fetches the Android NDK, the .NET SDK and platform-tools (about 1 GB) from Google and Microsoft. Then set your prod.keys.",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "3. Port tab: choose the folder with the game's NSP, XCI, NSZ or XCZ files (base game, update, DLC) and click Port.",
+         "tags": [
+          "compat"
+         ]
+        },
+        {
+         "text": "GPU: Adreno (Snapdragon) or Xclipse (Exynos 2200 and later). Mali and PowerVR cannot run most of these games.",
+         "tags": [
+          "android"
+         ]
+        }
+       ],
+       "more": 17
+      }
+     ],
+     "olderHidden": 0,
+     "newerPre": null,
+     "status": "recommended",
+     "reason": "2 nouvelles versions · spécifique Mac, Performances, Correctifs, Compatibilité"
     }
    ]
   },
@@ -1842,7 +2306,7 @@
       "installedAt": "2025-10-11T07:19:21+00:00",
       "seenAt": "2026-12-06T08:30:14+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 3,
       "top": [
@@ -1948,7 +2412,7 @@
      "installed": {
       "version": "1.3.4",
       "installedAt": "2026-11-05T22:32:10+00:00",
-      "seenAt": "2026-12-06T08:30:15+00:00"
+      "seenAt": "2026-12-09T08:00:15+00:00"
      },
      "live": true,
      "perf": {
@@ -2137,102 +2601,165 @@
    ]
   },
   {
-   "id": "nx2android",
-   "name": "nx2android",
+   "id": "skate3-mac",
+   "name": "Skate 3 Recomp",
    "kind": "recomp",
-   "sys": "Portages Switch → AYN",
-   "repo": "https://github.com/shirai91/nx2android",
+   "sys": "Skate 3",
+   "repo": "https://github.com/mchughalex/skate3recomp",
    "notesUrl": null,
    "rebuild": false,
    "targets": [
     {
      "device": "mac",
-     "label": "Outil sur le Mac",
+     "label": null,
      "installed": {
-      "version": "v0.3.0",
-      "installedAt": "2026-11-05T07:18:57+00:00",
-      "seenAt": "2026-12-06T08:30:33+00:00"
+      "version": "2.0.2",
+      "installedAt": "2026-11-05T22:41:43+00:00",
+      "seenAt": "2026-12-09T08:00:39+00:00"
      },
      "live": true,
      "perf": {
       "score": 2,
       "top": [
-       "Performance: DMGPUTURBO=auto raises the GPU clock while frames miss the display (235); Android's Performance Game Mode is honoured (300); a profile can hold the frame rate at 30 (370); chip and batter…",
-       "Pokémon Legends: Arceus runs at its own 30 fps: the 60 fps cut made the game run twice as fast (219)."
+       "Cached screenfx.hlsl shaders, classified ScreenFx and Hall of Meat shaders via a per-frame OnSetShader cache, eliminated per-draw character-fade map churn, and restored the bounded first-decode textur…",
+       "Fixed 60 Hz display frame pacing so fixed 60 Hz panels no longer cap to 56 FPS (@cameronmorgzz-web)"
       ]
      },
-     "latest": "v0.4.0",
-     "latestDate": "2026-11-18T14:07:47Z",
+     "latest": "v2.1.1",
+     "latestDate": "2026-12-08T22:03:06Z",
      "basis": "version",
      "releases": [
       {
-       "tag": "v0.4.0",
-       "name": "nx2android v0.4.0",
-       "date": "2026-11-18T14:07:47Z",
+       "tag": "v2.1.1",
+       "name": "v2.1.1",
+       "date": "2026-12-08T22:03:06Z",
        "pre": false,
-       "url": "https://github.com/shirai91/nx2android/releases/tag/v0.4.0",
+       "url": "https://github.com/mchughalex/skate3recomp/releases/tag/v2.1.1",
        "highlights": [
         {
-         "text": "Performance: DMGPUTURBO=auto raises the GPU clock while frames miss the display (235); Android's Performance Game Mode is honoured (300); a profile can hold the frame rate at 30 (370); chip and batter…",
+         "text": "Cached screenfx.hlsl shaders, classified ScreenFx and Hall of Meat shaders via a per-frame OnSetShader cache, eliminated per-draw character-fade map churn, and restored the bounded first-decode textur…",
          "tags": [
           "perf",
-          "android",
-          "save"
-         ]
-        },
-        {
-         "text": "Pokémon Legends: Arceus runs at its own 30 fps: the 60 fps cut made the game run twice as fast (219).",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "1. Download the file for your computer below: nx2android-v0.4.0-windows-x64.zip (Windows), nx2android-v0.4.0-macos-arm64.zip (Mac with Apple silicon, M1 or later), nx2android-v0.4.0-linux-x64.zip or .…",
-         "tags": [
-          "mac",
-          "android"
-         ]
-        },
-        {
-         "text": "Several games name a Turnip Vulkan driver: put it in the Port tab's Vulkan driver field. porter driver changes the driver of a finished port without the game files (187).",
-         "tags": [
-          "android",
           "graphics"
          ]
         },
         {
-         "text": "Rendering fixes, many from contributors: Xenoblade Chronicles 3 particles and effects (107), Paper Mario TTYD colours (113), Final Fantasy Resonance's fires and fog boxes (243), subgroup operations on…",
+         "text": "Fixed an intermittent black-screen hang at boot on Linux (and macOS) by adding FIFO direct handoff to POSIX auto-reset events (PosixCondition), matching Xbox 360 / NT KeSetEvent semantics so a thread …",
+         "tags": [
+          "fix",
+          "mac"
+         ]
+        },
+        {
+         "text": "macOS: Skate3Recomp-macOS.zip",
+         "tags": [
+          "mac"
+         ]
+        },
+        {
+         "text": "Fixed settings and profiles resetting back to defaults after Apply & Restart on Windows accounts or install folders containing accented or non-ASCII characters (217, 73)",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "Switched the native renderer depth buffer to reversed-Z (1.0 near, 0.0 far) with double-precision MVP matrices to eliminate mid- and far-distance signage z-fighting under 4x MSAA",
+         "tags": [
+          "graphics"
+         ]
+        },
+        {
+         "text": "Occasional texture and asset pop-in or brief flicker while streaming quickly around the map (also present in the emulated renderer)",
+         "tags": [
+          "graphics"
+         ]
+        },
+        {
+         "text": "Some skater customization details in Edit Skater (such as skin tattoos and clothing dirt/scrapes) still differ from the emulated renderer",
+         "tags": [
+          "graphics"
+         ]
+        },
+        {
+         "text": "Skate parks and park editing currently have some general visual parity / rendering issues",
+         "tags": [
+          "graphics"
+         ]
+        }
+       ],
+       "more": 8
+      },
+      {
+       "tag": "v2.1.0",
+       "name": "v2.1.0",
+       "date": "2026-12-02T02:39:40Z",
+       "pre": false,
+       "url": "https://github.com/mchughalex/skate3recomp/releases/tag/v2.1.0",
+       "highlights": [
+        {
+         "text": "Fixed 60 Hz display frame pacing so fixed 60 Hz panels no longer cap to 56 FPS (@cameronmorgzz-web)",
+         "tags": [
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "Fixed the \"Your gamer profile is not signed in\" loop when a controller connects to slot 2-4 (second gamepad, Steam Input, DS4Windows, reconnect) by mapping the first active controller or keyboard to p…",
+         "tags": [
+          "fix",
+          "controller"
+         ]
+        },
+        {
+         "text": "Fixed intermittent first-frame boot stalls (@drewsipher) and POSIX/macOS thread-resume load hangs (@spekulazarus, @cameronmorgzz-web)",
+         "tags": [
+          "fix",
+          "mac"
+         ]
+        },
+        {
+         "text": "Fixed macOS Gatekeeper app-translocation and read-only folder launch crashes by falling back to the user data directory for logs (@mrmos)",
+         "tags": [
+          "fix",
+          "mac"
+         ]
+        },
+        {
+         "text": "Built the Linux release with dynamic SDL libudev and libusb support and startup gamepad adoption so controllers work out of the box on Linux and Steam Deck, while keeping the glibc 2.35 / GLIBCXX 3.4.…",
+         "tags": [
+          "compat",
+          "controller"
+         ]
+        },
+        {
+         "text": "Fixed GTK off-thread paint crashes, dropped-paint freezes, frame-clock throttling, and controller input starvation (@drewsipher, @PolygonError, @ecke101)",
+         "tags": [
+          "fix",
+          "controller"
+         ]
+        },
+        {
+         "text": "Unlinked guest /dev/shm mappings immediately so crashes do not leak shared memory, eliminated busy-spinning in POSIX multi-object waits, answered Linux memory-protection queries from an in-memory shad…",
          "tags": [
           "fix",
           "graphics"
          ]
         },
         {
-         "text": "2. Setup tab: click Download missing tools. It fetches the Android NDK, the .NET SDK and platform-tools (about 1 GB) from Google and Microsoft. Then set your prod.keys.",
+         "text": "Added Linux and macOS window input capture for drone freecam (148; @elespink) and hardened POSIX thread priority handling",
          "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "3. Port tab: choose the folder with the game's NSP, XCI, NSZ or XCZ files (base game, update, DLC) and click Port.",
-         "tags": [
-          "compat"
-         ]
-        },
-        {
-         "text": "GPU: Adreno (Snapdragon) or Xclipse (Exynos 2200 and later). Mali and PowerVR cannot run most of these games.",
-         "tags": [
-          "android"
+          "mac",
+          "controller"
          ]
         }
        ],
-       "more": 17
+       "more": 32
       }
      ],
      "olderHidden": 0,
      "newerPre": null,
      "status": "recommended",
-     "reason": "1 nouvelle version · spécifique Mac, Performances, Correctifs, Compatibilité"
+     "reason": "2 nouvelles versions · spécifique Mac, Performances, Correctifs, Compatibilité"
     }
    ]
   },
@@ -2251,7 +2778,7 @@
      "installed": {
       "version": "0.1-12442-gdd4a0eb77",
       "installedAt": "2026-10-25T01:51:16+00:00",
-      "seenAt": "2026-12-06T08:30:21+00:00"
+      "seenAt": "2026-12-09T08:00:22+00:00"
      },
      "live": true,
      "perf": {
@@ -2527,113 +3054,11 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "preview",
-      "date": "2026-12-06T06:39:06Z",
+      "date": "2026-12-09T06:44:08Z",
       "url": "https://github.com/stenzek/duckstation/releases/tag/preview"
      },
      "status": "recommended",
      "reason": "4 nouvelles versions · spécifique Mac, Performances, Correctifs, Compatibilité"
-    }
-   ]
-  },
-  {
-   "id": "skate3-mac",
-   "name": "Skate 3 Recomp",
-   "kind": "recomp",
-   "sys": "Skate 3",
-   "repo": "https://github.com/mchughalex/skate3recomp",
-   "notesUrl": null,
-   "rebuild": false,
-   "targets": [
-    {
-     "device": "mac",
-     "label": null,
-     "installed": {
-      "version": "2.0.2",
-      "installedAt": "2026-11-05T22:41:43+00:00",
-      "seenAt": "2026-12-06T08:30:34+00:00"
-     },
-     "live": true,
-     "perf": {
-      "score": 1,
-      "top": [
-       "Fixed 60 Hz display frame pacing so fixed 60 Hz panels no longer cap to 56 FPS (@cameronmorgzz-web)"
-      ]
-     },
-     "latest": "v2.1.0",
-     "latestDate": "2026-12-02T02:39:40Z",
-     "basis": "version",
-     "releases": [
-      {
-       "tag": "v2.1.0",
-       "name": "v2.1.0",
-       "date": "2026-12-02T02:39:40Z",
-       "pre": false,
-       "url": "https://github.com/mchughalex/skate3recomp/releases/tag/v2.1.0",
-       "highlights": [
-        {
-         "text": "Fixed 60 Hz display frame pacing so fixed 60 Hz panels no longer cap to 56 FPS (@cameronmorgzz-web)",
-         "tags": [
-          "perf",
-          "fix"
-         ]
-        },
-        {
-         "text": "Fixed the \"Your gamer profile is not signed in\" loop when a controller connects to slot 2-4 (second gamepad, Steam Input, DS4Windows, reconnect) by mapping the first active controller or keyboard to p…",
-         "tags": [
-          "fix",
-          "controller"
-         ]
-        },
-        {
-         "text": "Fixed intermittent first-frame boot stalls (@drewsipher) and POSIX/macOS thread-resume load hangs (@spekulazarus, @cameronmorgzz-web)",
-         "tags": [
-          "fix",
-          "mac"
-         ]
-        },
-        {
-         "text": "Fixed macOS Gatekeeper app-translocation and read-only folder launch crashes by falling back to the user data directory for logs (@mrmos)",
-         "tags": [
-          "fix",
-          "mac"
-         ]
-        },
-        {
-         "text": "Built the Linux release with dynamic SDL libudev and libusb support and startup gamepad adoption so controllers work out of the box on Linux and Steam Deck, while keeping the glibc 2.35 / GLIBCXX 3.4.…",
-         "tags": [
-          "compat",
-          "controller"
-         ]
-        },
-        {
-         "text": "Fixed GTK off-thread paint crashes, dropped-paint freezes, frame-clock throttling, and controller input starvation (@drewsipher, @PolygonError, @ecke101)",
-         "tags": [
-          "fix",
-          "controller"
-         ]
-        },
-        {
-         "text": "Unlinked guest /dev/shm mappings immediately so crashes do not leak shared memory, eliminated busy-spinning in POSIX multi-object waits, answered Linux memory-protection queries from an in-memory shad…",
-         "tags": [
-          "fix",
-          "graphics"
-         ]
-        },
-        {
-         "text": "Added Linux and macOS window input capture for drone freecam (148; @elespink) and hardened POSIX thread priority handling",
-         "tags": [
-          "mac",
-          "controller"
-         ]
-        }
-       ],
-       "more": 32
-      }
-     ],
-     "olderHidden": 0,
-     "newerPre": null,
-     "status": "recommended",
-     "reason": "1 nouvelle version · spécifique Mac, Performances, Correctifs, Compatibilité"
     }
    ]
   },
@@ -2654,7 +3079,7 @@
       "installedAt": "2026-11-09T21:40:19+00:00",
       "seenAt": "2026-12-06T08:30:36+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 0,
       "top": []
@@ -2712,17 +3137,26 @@
      "installed": {
       "version": "2.41",
       "installedAt": "2026-08-06T05:58:30+00:00",
-      "seenAt": "2026-12-06T08:30:19+00:00"
+      "seenAt": "2026-12-09T08:00:18+00:00"
      },
      "live": true,
      "perf": {
       "score": 0,
       "top": []
      },
-     "latest": "2.43",
-     "latestDate": "2026-10-05T09:08:05Z",
+     "latest": "2.44",
+     "latestDate": "2026-12-08T19:21:50Z",
      "basis": "version",
      "releases": [
+      {
+       "tag": "2.44",
+       "name": "2.44",
+       "date": "2026-12-08T19:21:50Z",
+       "pre": false,
+       "url": "https://github.com/aenu1/aps3e/releases/tag/2.44",
+       "highlights": [],
+       "more": 0
+      },
       {
        "tag": "2.43",
        "name": "2.43",
@@ -2745,7 +3179,7 @@
      "olderHidden": 0,
      "newerPre": null,
      "status": "optional",
-     "reason": "2 nouvelles versions"
+     "reason": "3 nouvelles versions"
     }
    ]
   },
@@ -2764,7 +3198,7 @@
      "installed": {
       "version": "2609a",
       "installedAt": "2026-10-08T01:08:05+00:00",
-      "seenAt": "2026-12-06T08:30:12+00:00"
+      "seenAt": "2026-12-09T08:00:11+00:00"
      },
      "live": true,
      "perf": {
@@ -2796,7 +3230,7 @@
      "installed": {
       "version": "2606",
       "installedAt": "2026-06-25T15:35:59+00:00",
-      "seenAt": "2026-12-06T08:30:13+00:00"
+      "seenAt": "2026-12-09T08:00:11+00:00"
      },
      "live": true,
      "perf": {
@@ -2866,7 +3300,7 @@
      "installed": {
       "version": "0.0.43",
       "installedAt": "2026-10-30T13:26:30+00:00",
-      "seenAt": "2026-12-06T08:30:18+00:00"
+      "seenAt": "2026-12-09T08:00:17+00:00"
      },
      "live": true,
      "perf": {
@@ -2922,7 +3356,7 @@
      "installed": {
       "version": "2.6.0",
       "installedAt": "2025-02-06T12:03:46+00:00",
-      "seenAt": "2026-12-06T08:30:13+00:00"
+      "seenAt": "2026-12-09T08:00:12+00:00"
      },
      "live": true,
      "perf": {
@@ -2955,7 +3389,7 @@
      "installed": {
       "version": "1f6734c",
       "installedAt": "2026-06-23T09:48:51+00:00",
-      "seenAt": "2026-12-06T08:30:15+00:00"
+      "seenAt": "2026-12-09T08:00:14+00:00"
      },
      "live": true,
      "perf": {
@@ -2988,7 +3422,7 @@
      "installed": {
       "version": "2.4.1",
       "installedAt": "2023-12-30T00:16:26+00:00",
-      "seenAt": "2026-12-06T08:30:24+00:00"
+      "seenAt": "2026-12-09T08:00:24+00:00"
      },
      "live": true,
      "perf": {
@@ -3021,7 +3455,7 @@
      "installed": {
       "version": "v2.8.2",
       "installedAt": "2026-09-04T16:20:46+00:00",
-      "seenAt": "2026-12-06T08:30:17+00:00"
+      "seenAt": "2026-12-09T08:00:17+00:00"
      },
      "live": true,
      "perf": {
@@ -3034,9 +3468,9 @@
      "releases": [],
      "olderHidden": 0,
      "newerPre": {
-      "tag": "v2.9.217",
-      "date": "2026-12-05T12:27:47Z",
-      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.217"
+      "tag": "v2.9.221",
+      "date": "2026-12-08T22:25:33Z",
+      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.221"
      },
      "status": "uptodate",
      "reason": "Tu as la dernière version."
@@ -3058,7 +3492,7 @@
      "installed": {
       "version": "1.20.4",
       "installedAt": "2026-05-16T12:44:42+00:00",
-      "seenAt": "2026-12-06T08:30:22+00:00"
+      "seenAt": "2026-12-09T08:00:23+00:00"
      },
      "live": true,
      "perf": {
@@ -3080,7 +3514,7 @@
      "installed": {
       "version": "v1.20.4",
       "installedAt": "2026-06-23T09:50:03+00:00",
-      "seenAt": "2026-12-06T08:30:22+00:00"
+      "seenAt": "2026-12-09T08:00:23+00:00"
      },
      "live": true,
      "perf": {
@@ -3113,7 +3547,7 @@
      "installed": {
       "version": "1.22.2",
       "installedAt": "2025-11-20T02:38:16+00:00",
-      "seenAt": "2026-12-06T08:30:23+00:00"
+      "seenAt": "2026-12-09T08:00:23+00:00"
      },
      "live": true,
      "perf": {
@@ -3135,7 +3569,7 @@
      "installed": {
       "version": "1.22.2_GIT",
       "installedAt": "2026-06-23T09:50:39+00:00",
-      "seenAt": "2026-12-06T08:30:23+00:00"
+      "seenAt": "2026-12-09T08:00:24+00:00"
      },
      "live": true,
      "perf": {
@@ -3168,7 +3602,7 @@
      "installed": {
       "version": "20250425",
       "installedAt": "2026-06-23T09:50:15+00:00",
-      "seenAt": "2026-12-06T08:30:20+00:00"
+      "seenAt": "2026-12-09T08:00:19+00:00"
      },
      "live": true,
      "perf": {
@@ -3201,7 +3635,7 @@
      "installed": {
       "version": "2.1.0",
       "installedAt": "2026-11-05T22:18:36+00:00",
-      "seenAt": "2026-12-06T08:30:35+00:00"
+      "seenAt": "2026-12-09T08:00:40+00:00"
      },
      "live": true,
      "perf": {
@@ -3234,7 +3668,7 @@
      "installed": {
       "version": "0b11201",
       "installedAt": "2026-08-27T07:15:30+00:00",
-      "seenAt": "2026-12-06T08:30:20+00:00"
+      "seenAt": "2026-12-09T08:00:20+00:00"
      },
      "live": true,
      "perf": {
