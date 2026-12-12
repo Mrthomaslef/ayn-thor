@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-09T08:00:41+00:00",
+ "generatedAt": "2026-12-12T08:00:32+00:00",
  "aynConnected": true,
  "stats": {
-  "recommended": 15,
-  "optional": 4,
-  "uptodate": 12
+  "recommended": 16,
+  "optional": 5,
+  "uptodate": 10
  },
  "tagLabels": {
   "focus": "Ton jeu",
@@ -34,21 +34,85 @@
      "installed": {
       "version": "0.3.1-beta",
       "installedAt": "2026-11-05T22:32:00+00:00",
-      "seenAt": "2026-12-09T08:00:30+00:00"
+      "seenAt": "2026-12-12T08:00:25+00:00"
      },
      "live": true,
      "perf": {
-      "score": 56,
+      "score": 61,
       "top": [
-       "Chamadas mais baratas para o runtime no modo Nativo (633): na torre do POCO F7 Ultra, de 50,6 para 55,1 fps (+6 a +9%). Cópias das listas de comandos vêm de um pool (inspirado no PR 100 do TOTKDroid, …",
-       "Cheaper calls into the runtime in Native mode (633): at the tower on a POCO F7 Ultra, 50.6 to 55.1 fps (+6 to +9%). Command-list copies come from a pool (after TOTKDroid's PR 100 by never-stock, MIT).",
-       "No POCO F7 Ultra, a 1.9.0 no modo Nativo jogou 165 s a 30 fps e 160 s a 60 fps sem crash. Na velocidade, 51,4 fps contra 50,2 sem as proteções novas: nenhum custo que dê para medir."
+       "APK com nome do AnTuTu (696, 684). Junto com o APK normal vai o -antutu, o mesmo app com o nome de pacote do AnTuTu. Alguns sistemas mantêm o clock da GPU mais alto para benchmarks (um POCO X8 Pro foi…",
+       "Driver badge in the overlay (710). The performance overlay names the driver you chose in drivers/ in an orange badge (TURNIP, PANVK, RADV…). With the system driver, no orange badge.",
+       "AnTuTu-named APK (696, 684). Next to the normal APK comes -antutu, the same app under AnTuTu's package name. Some systems keep GPU clocks higher for benchmarks (a POCO X8 Pro went from 45 to 60 fps). …"
       ]
      },
-     "latest": "v0.6.4-beta",
-     "latestDate": "2026-12-04T21:14:02Z",
+     "latest": "v0.6.5-beta",
+     "latestDate": "2026-12-10T16:33:09Z",
      "basis": "version",
      "releases": [
+      {
+       "tag": "v0.6.5-beta",
+       "name": "BOTWRecompAndroid 0.6.5 (beta 56) — mods do BCML, cheats, cor e 1.6.0 em tela livre",
+       "date": "2026-12-10T16:33:09Z",
+       "pre": true,
+       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.6.5-beta",
+       "highlights": [
+        {
+         "text": "APK com nome do AnTuTu (696, 684). Junto com o APK normal vai o -antutu, o mesmo app com o nome de pacote do AnTuTu. Alguns sistemas mantêm o clock da GPU mais alto para benchmarks (um POCO X8 Pro foi…",
+         "tags": [
+          "perf",
+          "android"
+         ]
+        },
+        {
+         "text": "Driver badge in the overlay (710). The performance overlay names the driver you chose in drivers/ in an orange badge (TURNIP, PANVK, RADV…). With the system driver, no orange badge.",
+         "tags": [
+          "perf",
+          "android"
+         ]
+        },
+        {
+         "text": "AnTuTu-named APK (696, 684). Next to the normal APK comes -antutu, the same app under AnTuTu's package name. Some systems keep GPU clocks higher for benchmarks (a POCO X8 Pro went from 45 to 60 fps). …",
+         "tags": [
+          "perf",
+          "android"
+         ]
+        },
+        {
+         "text": "Geração de quadros (679). Um quadro lento isolado não desliga mais a geração de quadros por um segundo (o pisca-pisca a 15–20 fps). Relato no Discord.",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Frame generation (679). A single slow frame no longer turns frame generation off for a second (the flicker at 15–20 fps). Reported on Discord.",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "BCML mods (.bnp, Switch) (695, 708). On the Mods page, Import a .bnp file (BCML) imports a BCML mod. At each game start, the .bnp mods that are on are merged with your game files: packs (nested ones t…",
+         "tags": [
+          "fix",
+          "save"
+         ]
+        },
+        {
+         "text": "Saves that survive a crash (697). If the phone freezes or powers off in the middle of a save, the save goes back to the last complete one instead of coming back empty or half written. Idea from Peanut…",
+         "tags": [
+          "fix",
+          "save"
+         ]
+        },
+        {
+         "text": "Controls (698, 370). New Anti dead zone option for the sticks (Controls, under Stick dead zone). Controllers SDL doesn't recognise are now read from Android's own events (right stick, triggers and d-p…",
+         "tags": [
+          "android",
+          "controller"
+         ]
+        }
+       ],
+       "more": 20
+      },
       {
        "tag": "v0.6.4-beta",
        "name": "BOTWRecompAndroid 0.6.4 (beta 55) — co-op com Savage Wind 0.3.5, jogadores no mapa, saves de volta e busca de controle",
@@ -321,66 +385,12 @@
         }
        ],
        "more": 28
-      },
-      {
-       "tag": "v0.5.4-beta",
-       "name": "BOTWRecompAndroid 0.5.4 (beta 50): mods de código só quando ligados, crash do ator que já sumiu, Maleoon",
-       "date": "2026-11-29T12:03:48Z",
-       "pre": true,
-       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.5.4-beta",
-       "highlights": [
-        {
-         "text": "No POCO F7 Ultra, a 1.9.0 no modo Nativo jogou 165 s a 30 fps e 160 s a 60 fps sem crash. Na velocidade, 51,4 fps contra 50,2 sem as proteções novas: nenhum custo que dê para medir.",
-         "tags": [
-          "perf",
-          "fix"
-         ]
-        },
-        {
-         "text": "On the POCO F7 Ultra, 1.9.0 in Native mode played 165 s at 30 fps and 160 s at 60 fps with no crash. Speed: 51.4 fps against 50.2 without the new guards, so no measurable cost.",
-         "tags": [
-          "perf",
-          "fix"
-         ]
-        },
-        {
-         "text": "Modo Nativo: não tinha nenhuma dessas proteções. A correção que havia rodava uma instrução depois da que caía, que é exatamente o crash da 611.",
-         "tags": [
-          "fix"
-         ]
-        },
-        {
-         "text": "Native mode: had none of these guards. The fix it had ran one instruction after the one that crashed, which is exactly 611's crash.",
-         "tags": [
-          "fix"
-         ]
-        },
-        {
-         "text": "RADV on Xclipse 530: it runs, but with freezes of a few seconds (383). PanVK isn't supported yet.",
-         "tags": [
-          "fix"
-         ]
-        },
-        {
-         "text": "Página de Mods: um mod com subsdk1 a subsdk9 na pasta exefs ganha uma segunda linha, \": código próprio (módulos exefs)\". Ela vem desligada.",
-         "tags": []
-        },
-        {
-         "text": "Enquanto estiver desligada, o exefs inteiro do mod fica de fora: os módulos e os patches IPS que pulam para eles. Mods só com patches IPS carregam como antes.",
-         "tags": []
-        },
-        {
-         "text": "Quem usa a tradução árabe (que traz o subsdk6): ligue a linha do código próprio dela na página de Mods.",
-         "tags": []
-        }
-       ],
-       "more": 11
       }
      ],
-     "olderHidden": 21,
+     "olderHidden": 22,
      "newerPre": null,
      "status": "recommended",
-     "reason": "27 nouvelles versions · spécifique Android, Performances, Correctifs, Compatibilité"
+     "reason": "28 nouvelles versions · spécifique Android, Performances, Correctifs, Compatibilité"
     }
    ]
   },
@@ -402,18 +412,25 @@
       "seenAt": "2026-12-06T08:30:30+00:00"
      },
      "live": false,
-     "latest": "4a81ca7",
-     "latestDate": "2026-12-09T07:14:04Z",
+     "latest": "924c55a",
+     "latestDate": "2026-12-12T03:30:52Z",
      "basis": "commit",
      "newerPre": null,
      "releases": [
       {
-       "tag": "2410 commits",
+       "tag": "2543 commits",
        "name": "Nouveaux commits sur main",
-       "date": "2026-12-09T07:14:04Z",
+       "date": "2026-12-12T03:30:52Z",
        "pre": false,
        "url": "https://github.com/seedds/nxnative/compare/a00f03b...main",
        "highlights": [
+        {
+         "text": "gfx/nvn: bypass CAMetalDisplayLink for plain 60/30 fps in ProMotion fullscreen",
+         "tags": [
+          "perf",
+          "mac"
+         ]
+        },
         {
          "text": "host/fps: support 60 fps in EA SPORTS FC 25",
          "tags": [
@@ -450,52 +467,43 @@
          ]
         },
         {
-         "text": "host/fpslock: support FromSoftware CSFlipper frame-time table and enable 60 fps on Elden Ring",
-         "tags": [
-          "perf",
-          "compat"
-         ]
-        },
-        {
-         "text": "game: default Crash Team Racing Nitro-Fueled to 60 fps",
-         "tags": [
-          "perf",
-          "fix"
-         ]
-        },
-        {
-         "text": "game: target 60 fps in GRID Autosport's Graphics preset",
-         "tags": [
-          "perf",
-          "graphics"
-         ]
-        },
-        {
-         "text": "game/gloomhaven: default to 60 fps through Unity",
+         "text": "tools/check_ci: narrow local checks by changed files and speed up jobs",
          "tags": [
           "perf"
          ]
         },
         {
-         "text": "game/ninjago: target 60 fps with display pacing",
+         "text": "game: default Another Code: Recollection to 60 fps",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "gfx/shaders: handle Ampere GPR BMOV 0x355/0x356 and enable Oblivion Remastered 60 fps",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "game: enable 60 fps for Alba by default",
          "tags": [
           "perf"
          ]
         }
        ],
-       "more": 218
+       "more": 226
       }
      ],
      "perf": {
-      "score": 32,
+      "score": 29,
       "top": [
+       "gfx/nvn: bypass CAMetalDisplayLink for plain 60/30 fps in ProMotion fullscreen",
        "host/fps: support 60 fps in EA SPORTS FC 25",
-       "host/fps: fix Unity 6 NVN single-vblank pacing and fallback vsync timer",
-       "mac/pack_app: bundle nso.py and xlate sources in runtime shader compiler"
+       "host/fps: fix Unity 6 NVN single-vblank pacing and fallback vsync timer"
       ]
      },
      "status": "recommended",
-     "reason": "2410 commits depuis ta compilation · spécifique Mac, Performances, Correctifs, Compatibilité"
+     "reason": "2543 commits depuis ta compilation · spécifique Mac, Performances, Correctifs, Compatibilité"
     }
    ]
   },
@@ -514,21 +522,82 @@
      "installed": {
       "version": "0.5.1",
       "installedAt": "2026-11-11T10:39:01+00:00",
-      "seenAt": "2026-12-09T08:00:29+00:00"
+      "seenAt": "2026-12-12T08:00:24+00:00"
      },
      "live": true,
      "perf": {
-      "score": 13,
+      "score": 15,
       "top": [
-       "90 fps (frame interpolation). A new choice between 60 and 120 fps (Settings › Graphics › Frame rate, the",
-       "Performance report: what the decomp version's render time is spent on (178, thanks @krittinen). The detailed",
-       "Decomp version: \"Faster rendering\" without B1, so shadows no longer step during camera pans (745, thanks"
+       "90 fps true logic (decomp version). Graphics › Frame rate › 90 fps (true logic): the game logic runs 90",
+       "True logic at 60, 90 or 120 fps (decomp version): the Telescope's \"B Back\" no longer flickers (1019). With a",
+       "90 fps (frame interpolation). A new choice between 60 and 120 fps (Settings › Graphics › Frame rate, the"
       ]
      },
-     "latest": "v0.6.1",
-     "latestDate": "2026-12-08T20:26:19Z",
+     "latest": "v0.6.2",
+     "latestDate": "2026-12-10T04:29:14Z",
      "basis": "version",
      "releases": [
+      {
+       "tag": "v0.6.2",
+       "name": "v0.6.2",
+       "date": "2026-12-10T04:29:14Z",
+       "pre": false,
+       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.6.2",
+       "highlights": [
+        {
+         "text": "90 fps true logic (decomp version). Graphics › Frame rate › 90 fps (true logic): the game logic runs 90",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "True logic at 60, 90 or 120 fps (decomp version): the Telescope's \"B Back\" no longer flickers (1019). With a",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Android (arm64, Android 13+, Vulkan 1.3): install the android-arm64.apk (android-x8664 is for",
+         "tags": [
+          "android",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Mod editor: marks. In test mode, F9 (or holding a finger in the GamePad picture's top-right corner) saves a mark",
+         "tags": [
+          "controller",
+          "save"
+         ]
+        },
+        {
+         "text": "macOS (Apple Silicon, macOS 14+): Wind Waker HD.app. The release is not signed by Apple",
+         "tags": [
+          "mac"
+         ]
+        },
+        {
+         "text": "Linux (glibc 2.35+, Vulkan): wind-waker-hd; linux-x8664 for x86-64, linux-aarch64 for arm64",
+         "tags": [
+          "graphics"
+         ]
+        },
+        {
+         "text": "Mod editor: live rooms. In test mode a mod stage's room changes while you play it: save a room's model (or a",
+         "tags": [
+          "save"
+         ]
+        },
+        {
+         "text": "Android: building the decomp version no longer stops with \"not available on Android\" (1021). Its first step",
+         "tags": [
+          "android"
+         ]
+        }
+       ],
+       "more": 27
+      },
       {
        "tag": "v0.6.1",
        "name": "v0.6.1",
@@ -775,11 +844,11 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "devel-build",
-      "date": "2026-12-08T16:09:08Z",
+      "date": "2026-12-11T16:44:40Z",
       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
      },
      "status": "recommended",
-     "reason": "4 nouvelles versions · spécifique Mac, Performances, Correctifs, Graphismes"
+     "reason": "5 nouvelles versions · spécifique Mac, Performances, Correctifs, Graphismes"
     },
     {
      "device": "ayn",
@@ -787,21 +856,82 @@
      "installed": {
       "version": "0.5.0",
       "installedAt": "2026-11-05T16:42:04+00:00",
-      "seenAt": "2026-12-09T08:00:29+00:00"
+      "seenAt": "2026-12-12T08:00:24+00:00"
      },
      "live": true,
      "perf": {
-      "score": 17,
+      "score": 19,
       "top": [
-       "90 fps (frame interpolation). A new choice between 60 and 120 fps (Settings › Graphics › Frame rate, the",
-       "Performance report: what the decomp version's render time is spent on (178, thanks @krittinen). The detailed",
-       "Decomp version: \"Faster rendering\" without B1, so shadows no longer step during camera pans (745, thanks"
+       "90 fps true logic (decomp version). Graphics › Frame rate › 90 fps (true logic): the game logic runs 90",
+       "True logic at 60, 90 or 120 fps (decomp version): the Telescope's \"B Back\" no longer flickers (1019). With a",
+       "90 fps (frame interpolation). A new choice between 60 and 120 fps (Settings › Graphics › Frame rate, the"
       ]
      },
-     "latest": "v0.6.1",
-     "latestDate": "2026-12-08T20:26:19Z",
+     "latest": "v0.6.2",
+     "latestDate": "2026-12-10T04:29:14Z",
      "basis": "version",
      "releases": [
+      {
+       "tag": "v0.6.2",
+       "name": "v0.6.2",
+       "date": "2026-12-10T04:29:14Z",
+       "pre": false,
+       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.6.2",
+       "highlights": [
+        {
+         "text": "90 fps true logic (decomp version). Graphics › Frame rate › 90 fps (true logic): the game logic runs 90",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "True logic at 60, 90 or 120 fps (decomp version): the Telescope's \"B Back\" no longer flickers (1019). With a",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Android (arm64, Android 13+, Vulkan 1.3): install the android-arm64.apk (android-x8664 is for",
+         "tags": [
+          "android",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Mod editor: marks. In test mode, F9 (or holding a finger in the GamePad picture's top-right corner) saves a mark",
+         "tags": [
+          "controller",
+          "save"
+         ]
+        },
+        {
+         "text": "macOS (Apple Silicon, macOS 14+): Wind Waker HD.app. The release is not signed by Apple",
+         "tags": [
+          "mac"
+         ]
+        },
+        {
+         "text": "Linux (glibc 2.35+, Vulkan): wind-waker-hd; linux-x8664 for x86-64, linux-aarch64 for arm64",
+         "tags": [
+          "graphics"
+         ]
+        },
+        {
+         "text": "Mod editor: live rooms. In test mode a mod stage's room changes while you play it: save a room's model (or a",
+         "tags": [
+          "save"
+         ]
+        },
+        {
+         "text": "Android: building the decomp version no longer stops with \"not available on Android\" (1021). Its first step",
+         "tags": [
+          "android"
+         ]
+        }
+       ],
+       "more": 27
+      },
       {
        "tag": "v0.6.1",
        "name": "v0.6.1",
@@ -1112,11 +1242,11 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "devel-build",
-      "date": "2026-12-08T16:09:08Z",
+      "date": "2026-12-11T16:44:40Z",
       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
      },
      "status": "recommended",
-     "reason": "5 nouvelles versions · spécifique Android, Performances, Correctifs, Graphismes"
+     "reason": "6 nouvelles versions · spécifique Android, Performances, Correctifs, Graphismes"
     }
    ]
   },
@@ -1135,7 +1265,7 @@
      "installed": {
       "version": "2126.2",
       "installedAt": "2026-10-08T21:50:54+00:00",
-      "seenAt": "2026-12-09T08:00:06+00:00"
+      "seenAt": "2026-12-12T08:00:07+00:00"
      },
      "live": true,
      "perf": {
@@ -1334,7 +1464,7 @@
      "installed": {
       "version": "2126.2-vanilla",
       "installedAt": "2026-11-11T10:38:13+00:00",
-      "seenAt": "2026-12-09T08:00:06+00:00"
+      "seenAt": "2026-12-12T08:00:07+00:00"
      },
      "live": true,
      "perf": {
@@ -1544,7 +1674,7 @@
      "installed": {
       "version": "2.0.3",
       "installedAt": "2026-11-06T05:36:58+00:00",
-      "seenAt": "2026-12-09T08:00:26+00:00"
+      "seenAt": "2026-12-12T08:00:23+00:00"
      },
      "live": true,
      "perf": {
@@ -1566,7 +1696,7 @@
      "installed": {
       "version": "0.1.0",
       "installedAt": "2026-07-28T07:05:23+00:00",
-      "seenAt": "2026-12-09T08:00:26+00:00"
+      "seenAt": "2026-12-12T08:00:23+00:00"
      },
      "live": true,
      "perf": {
@@ -1855,7 +1985,7 @@
      "installed": {
       "version": "1.4.0",
       "installedAt": "2026-11-11T10:38:35+00:00",
-      "seenAt": "2026-12-09T08:00:25+00:00"
+      "seenAt": "2026-12-12T08:00:22+00:00"
      },
      "live": true,
      "perf": {
@@ -2025,18 +2155,26 @@
       "seenAt": "2026-12-06T08:30:28+00:00"
      },
      "live": false,
-     "latest": "c239902",
-     "latestDate": "2026-12-09T00:11:37Z",
+     "latest": "7e0d2d7",
+     "latestDate": "2026-12-12T01:11:15Z",
      "basis": "commit",
      "newerPre": null,
      "releases": [
       {
-       "tag": "16 commits",
+       "tag": "18 commits",
        "name": "Nouveaux commits sur main",
-       "date": "2026-12-09T00:11:37Z",
+       "date": "2026-12-12T01:11:15Z",
        "pre": false,
        "url": "https://github.com/ly05010419/MacNativeGames/compare/5843ee5...main",
        "highlights": [
+        {
+         "text": "fix(botw): mist and other sparse particles keep the console's density at every frame rate (#2506)",
+         "tags": [
+          "focus",
+          "perf",
+          "fix"
+         ]
+        },
         {
          "text": "fix(botw): pace Havok deactivation and sleep speed to 30 fps at high fps",
          "tags": [
@@ -2069,19 +2207,31 @@
          ]
         },
         {
-         "text": "fix(hdr): Ocarina of Time links again; the BotW twin checks the constants it repeats",
+         "text": "fix(botw): full-width bands against the top or bottom stay there at 16:10",
          "tags": [
           "focus",
-          "fix",
-          "graphics"
+          "fix"
          ]
         },
         {
-         "text": "feat(botw): HDR / EDR on BotW 1.9.0 on the Mac, from TOTK's HDR engine",
+         "text": "fix(botw): a UI quad over the whole layout keeps the canvas at 16:10 and wide ratios",
          "tags": [
           "focus",
-          "mac",
-          "graphics"
+          "fix"
+         ]
+        },
+        {
+         "text": "fix(botw): the inventory's next-page column no longer turns opaque for a frame (#2484)",
+         "tags": [
+          "focus",
+          "fix"
+         ]
+        },
+        {
+         "text": "fix(botw): frame interpolation keeps working with SMAA, FXAA Quality and FXAA off (#2485)",
+         "tags": [
+          "focus",
+          "fix"
          ]
         },
         {
@@ -2090,42 +2240,21 @@
           "focus",
           "save"
          ]
-        },
-        {
-         "text": "feat(botw): 金手指 and 角色替换 pages, restart into the save, BCML packages merged with the player's own files",
-         "tags": [
-          "focus",
-          "save"
-         ]
-        },
-        {
-         "text": "perf(botw): BotW 1.9.0's encode stage waits 5 us on an empty queue on the Mac, as Ocarina of Time does",
-         "tags": [
-          "focus",
-          "mac"
-         ]
-        },
-        {
-         "text": "feat(mac): start in full screen with --fullscreen, MNG_FULLSCREEN or fullscreen.txt (TotK, BotW, Bananza, Pokopia, OoT; #2357)",
-         "tags": [
-          "focus",
-          "mac"
-         ]
         }
        ],
-       "more": 6
+       "more": 8
       }
      ],
      "perf": {
-      "score": 3,
+      "score": 4,
       "top": [
+       "fix(botw): mist and other sparse particles keep the console's density at every frame rate (#2506)",
        "fix(botw): pace Havok deactivation and sleep speed to 30 fps at high fps",
-       "fix(botw): no black frames when the quick select opens at high fps (#2138)",
-       "feat: a 45 fps frame lock in Tears of the Kingdom, Breath of the Wild, Ocarina of Time, Bananza and Pokopia"
+       "fix(botw): no black frames when the quick select opens at high fps (#2138)"
       ]
      },
      "status": "recommended",
-     "reason": "16 commits sur ton jeu depuis ta compilation · spécifique Mac, Performances, Correctifs, Graphismes"
+     "reason": "18 commits sur ton jeu depuis ta compilation · spécifique Mac, Performances, Correctifs, Sauvegardes"
     }
    ]
   },
@@ -2412,7 +2541,7 @@
      "installed": {
       "version": "1.3.4",
       "installedAt": "2026-11-05T22:32:10+00:00",
-      "seenAt": "2026-12-09T08:00:15+00:00"
+      "seenAt": "2026-12-12T08:00:14+00:00"
      },
      "live": true,
      "perf": {
@@ -2615,7 +2744,7 @@
      "installed": {
       "version": "2.0.2",
       "installedAt": "2026-11-05T22:41:43+00:00",
-      "seenAt": "2026-12-09T08:00:39+00:00"
+      "seenAt": "2026-12-12T08:00:31+00:00"
      },
      "live": true,
      "perf": {
@@ -2778,7 +2907,7 @@
      "installed": {
       "version": "0.1-12442-gdd4a0eb77",
       "installedAt": "2026-10-25T01:51:16+00:00",
-      "seenAt": "2026-12-09T08:00:22+00:00"
+      "seenAt": "2026-12-12T08:00:19+00:00"
      },
      "live": true,
      "perf": {
@@ -2788,15 +2917,74 @@
       ]
      },
      "latest": "latest",
-     "latestDate": "2026-12-06T06:44:50Z",
+     "latestDate": "2026-12-12T02:39:25Z",
      "basis": "version",
      "releases": [
       {
        "tag": "latest",
        "name": "Stable Release",
-       "date": "2026-12-06T06:44:50Z",
+       "date": "2026-12-12T02:39:25Z",
        "pre": false,
        "url": "https://github.com/stenzek/duckstation/releases/tag/latest",
+       "highlights": [
+        {
+         "text": "Revert \"OpenGLDevice: Use non-coherent texture buffer mapping on Adreno\"",
+         "tags": [
+          "android",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Qt: Fix post-processing config pane inflating window minimum size",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "Qt: Draw graphics settings tab group boxes as sections of one card",
+         "tags": [
+          "graphics"
+         ]
+        },
+        {
+         "text": "Qt: Add card to graphics page in setup wizard",
+         "tags": [
+          "graphics"
+         ]
+        },
+        {
+         "text": "CubebAudioStream: Fix 5.1 layout missing LFE channel",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "FullscreenUI: Fix help text for Clear Binding",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "Qt: Backport tri-state ToggleButton",
+         "tags": [
+          "controller"
+         ]
+        },
+        {
+         "text": "Qt: Add CollapsibleCardButton widget",
+         "tags": [
+          "controller"
+         ]
+        }
+       ],
+       "more": 43
+      },
+      {
+       "tag": "v0.1-13119",
+       "name": "v0.1-13119",
+       "date": "2026-12-06T06:44:50Z",
+       "pre": false,
+       "url": "https://github.com/stenzek/duckstation/releases/tag/v0.1-13119",
        "highlights": [
         {
          "text": "Pad: Merge multitap into pad.cpp and fix all-controllers accesses",
@@ -3054,11 +3242,11 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "preview",
-      "date": "2026-12-09T06:44:08Z",
+      "date": "2026-12-12T06:12:43Z",
       "url": "https://github.com/stenzek/duckstation/releases/tag/preview"
      },
      "status": "recommended",
-     "reason": "4 nouvelles versions · spécifique Mac, Performances, Correctifs, Compatibilité"
+     "reason": "5 nouvelles versions · spécifique Mac, Performances, Correctifs, Compatibilité"
     }
    ]
   },
@@ -3123,6 +3311,111 @@
    ]
   },
   {
+   "id": "ppsspp",
+   "name": "PPSSPP",
+   "kind": "emu",
+   "sys": "PSP",
+   "repo": "https://github.com/hrydgard/ppsspp",
+   "notesUrl": null,
+   "rebuild": false,
+   "targets": [
+    {
+     "device": "mac",
+     "label": null,
+     "installed": {
+      "version": "1.20.4",
+      "installedAt": "2026-05-16T12:44:42+00:00",
+      "seenAt": "2026-12-12T08:00:19+00:00"
+     },
+     "live": true,
+     "perf": {
+      "score": 0,
+      "top": []
+     },
+     "latest": "v2.0",
+     "latestDate": "2026-12-09T13:58:58Z",
+     "basis": "version",
+     "releases": [
+      {
+       "tag": "v2.0",
+       "name": "v2.0",
+       "date": "2026-12-09T13:58:58Z",
+       "pre": false,
+       "url": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0",
+       "highlights": [
+        {
+         "text": "NOTE: If you still want to run the Mac DMG from here",
+         "tags": [
+          "mac"
+         ]
+        },
+        {
+         "text": "PPSSPP is a cross-platform PSP emulator. See the release announcement for what's new, and the downloads page for all platforms.",
+         "tags": []
+        },
+        {
+         "text": "NOTE: It's recommended to use the official downloads on instead of these.",
+         "tags": []
+        }
+       ],
+       "more": 0
+      }
+     ],
+     "olderHidden": 0,
+     "newerPre": null,
+     "status": "recommended",
+     "reason": "1 nouvelle version · spécifique Mac"
+    },
+    {
+     "device": "ayn",
+     "label": null,
+     "installed": {
+      "version": "v1.20.4",
+      "installedAt": "2026-06-23T09:50:03+00:00",
+      "seenAt": "2026-12-12T08:00:20+00:00"
+     },
+     "live": true,
+     "perf": {
+      "score": 0,
+      "top": []
+     },
+     "latest": "v2.0",
+     "latestDate": "2026-12-09T13:58:58Z",
+     "basis": "version",
+     "releases": [
+      {
+       "tag": "v2.0",
+       "name": "v2.0",
+       "date": "2026-12-09T13:58:58Z",
+       "pre": false,
+       "url": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0",
+       "highlights": [
+        {
+         "text": "NOTE: If you still want to run the Mac DMG from here",
+         "tags": [
+          "mac"
+         ]
+        },
+        {
+         "text": "PPSSPP is a cross-platform PSP emulator. See the release announcement for what's new, and the downloads page for all platforms.",
+         "tags": []
+        },
+        {
+         "text": "NOTE: It's recommended to use the official downloads on instead of these.",
+         "tags": []
+        }
+       ],
+       "more": 0
+      }
+     ],
+     "olderHidden": 0,
+     "newerPre": null,
+     "status": "optional",
+     "reason": "1 nouvelle version"
+    }
+   ]
+  },
+  {
    "id": "aps3e",
    "name": "aPS3e",
    "kind": "emu",
@@ -3137,7 +3430,7 @@
      "installed": {
       "version": "2.41",
       "installedAt": "2026-08-06T05:58:30+00:00",
-      "seenAt": "2026-12-09T08:00:18+00:00"
+      "seenAt": "2026-12-12T08:00:17+00:00"
      },
      "live": true,
      "perf": {
@@ -3198,7 +3491,7 @@
      "installed": {
       "version": "2609a",
       "installedAt": "2026-10-08T01:08:05+00:00",
-      "seenAt": "2026-12-09T08:00:11+00:00"
+      "seenAt": "2026-12-12T08:00:11+00:00"
      },
      "live": true,
      "perf": {
@@ -3230,7 +3523,7 @@
      "installed": {
       "version": "2606",
       "installedAt": "2026-06-25T15:35:59+00:00",
-      "seenAt": "2026-12-09T08:00:11+00:00"
+      "seenAt": "2026-12-12T08:00:11+00:00"
      },
      "live": true,
      "perf": {
@@ -3300,7 +3593,7 @@
      "installed": {
       "version": "0.0.43",
       "installedAt": "2026-10-30T13:26:30+00:00",
-      "seenAt": "2026-12-09T08:00:17+00:00"
+      "seenAt": "2026-12-12T08:00:16+00:00"
      },
      "live": true,
      "perf": {
@@ -3356,7 +3649,7 @@
      "installed": {
       "version": "2.6.0",
       "installedAt": "2025-02-06T12:03:46+00:00",
-      "seenAt": "2026-12-09T08:00:12+00:00"
+      "seenAt": "2026-12-12T08:00:12+00:00"
      },
      "live": true,
      "perf": {
@@ -3389,7 +3682,7 @@
      "installed": {
       "version": "1f6734c",
       "installedAt": "2026-06-23T09:48:51+00:00",
-      "seenAt": "2026-12-09T08:00:14+00:00"
+      "seenAt": "2026-12-12T08:00:13+00:00"
      },
      "live": true,
      "perf": {
@@ -3422,7 +3715,7 @@
      "installed": {
       "version": "2.4.1",
       "installedAt": "2023-12-30T00:16:26+00:00",
-      "seenAt": "2026-12-09T08:00:24+00:00"
+      "seenAt": "2026-12-12T08:00:21+00:00"
      },
      "live": true,
      "perf": {
@@ -3455,7 +3748,7 @@
      "installed": {
       "version": "v2.8.2",
       "installedAt": "2026-09-04T16:20:46+00:00",
-      "seenAt": "2026-12-09T08:00:17+00:00"
+      "seenAt": "2026-12-12T08:00:15+00:00"
      },
      "live": true,
      "perf": {
@@ -3468,65 +3761,10 @@
      "releases": [],
      "olderHidden": 0,
      "newerPre": {
-      "tag": "v2.9.221",
-      "date": "2026-12-08T22:25:33Z",
-      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.221"
+      "tag": "v2.9.226",
+      "date": "2026-12-11T04:39:43Z",
+      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.226"
      },
-     "status": "uptodate",
-     "reason": "Tu as la dernière version."
-    }
-   ]
-  },
-  {
-   "id": "ppsspp",
-   "name": "PPSSPP",
-   "kind": "emu",
-   "sys": "PSP",
-   "repo": "https://github.com/hrydgard/ppsspp",
-   "notesUrl": null,
-   "rebuild": false,
-   "targets": [
-    {
-     "device": "mac",
-     "label": null,
-     "installed": {
-      "version": "1.20.4",
-      "installedAt": "2026-05-16T12:44:42+00:00",
-      "seenAt": "2026-12-09T08:00:23+00:00"
-     },
-     "live": true,
-     "perf": {
-      "score": 0,
-      "top": []
-     },
-     "latest": "v1.20.4",
-     "latestDate": "2026-05-16T12:35:08Z",
-     "basis": "version",
-     "releases": [],
-     "olderHidden": 0,
-     "newerPre": null,
-     "status": "uptodate",
-     "reason": "Tu as la dernière version."
-    },
-    {
-     "device": "ayn",
-     "label": null,
-     "installed": {
-      "version": "v1.20.4",
-      "installedAt": "2026-06-23T09:50:03+00:00",
-      "seenAt": "2026-12-09T08:00:23+00:00"
-     },
-     "live": true,
-     "perf": {
-      "score": 0,
-      "top": []
-     },
-     "latest": "v1.20.4",
-     "latestDate": "2026-05-16T12:35:08Z",
-     "basis": "version",
-     "releases": [],
-     "olderHidden": 0,
-     "newerPre": null,
      "status": "uptodate",
      "reason": "Tu as la dernière version."
     }
@@ -3547,7 +3785,7 @@
      "installed": {
       "version": "1.22.2",
       "installedAt": "2025-11-20T02:38:16+00:00",
-      "seenAt": "2026-12-09T08:00:23+00:00"
+      "seenAt": "2026-12-12T08:00:20+00:00"
      },
      "live": true,
      "perf": {
@@ -3569,7 +3807,7 @@
      "installed": {
       "version": "1.22.2_GIT",
       "installedAt": "2026-06-23T09:50:39+00:00",
-      "seenAt": "2026-12-09T08:00:24+00:00"
+      "seenAt": "2026-12-12T08:00:20+00:00"
      },
      "live": true,
      "perf": {
@@ -3602,7 +3840,7 @@
      "installed": {
       "version": "20250425",
       "installedAt": "2026-06-23T09:50:15+00:00",
-      "seenAt": "2026-12-09T08:00:19+00:00"
+      "seenAt": "2026-12-12T08:00:17+00:00"
      },
      "live": true,
      "perf": {
@@ -3635,7 +3873,7 @@
      "installed": {
       "version": "2.1.0",
       "installedAt": "2026-11-05T22:18:36+00:00",
-      "seenAt": "2026-12-09T08:00:40+00:00"
+      "seenAt": "2026-12-12T08:00:31+00:00"
      },
      "live": true,
      "perf": {
@@ -3668,7 +3906,7 @@
      "installed": {
       "version": "0b11201",
       "installedAt": "2026-08-27T07:15:30+00:00",
-      "seenAt": "2026-12-09T08:00:20+00:00"
+      "seenAt": "2026-12-12T08:00:18+00:00"
      },
      "live": true,
      "perf": {
