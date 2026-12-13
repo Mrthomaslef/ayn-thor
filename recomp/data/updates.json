@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T08:00:32+00:00",
+ "generatedAt": "2026-12-13T08:30:29+00:00",
  "aynConnected": true,
  "stats": {
   "recommended": 16,
@@ -34,21 +34,83 @@
      "installed": {
       "version": "0.3.1-beta",
       "installedAt": "2026-11-05T22:32:00+00:00",
-      "seenAt": "2026-12-12T08:00:25+00:00"
+      "seenAt": "2026-12-13T08:30:23+00:00"
      },
      "live": true,
      "perf": {
-      "score": 61,
+      "score": 64,
       "top": [
-       "APK com nome do AnTuTu (696, 684). Junto com o APK normal vai o -antutu, o mesmo app com o nome de pacote do AnTuTu. Alguns sistemas mantêm o clock da GPU mais alto para benchmarks (um POCO X8 Pro foi…",
-       "Driver badge in the overlay (710). The performance overlay names the driver you chose in drivers/ in an orange badge (TURNIP, PANVK, RADV…). With the system driver, no orange badge.",
-       "AnTuTu-named APK (696, 684). Next to the normal APK comes -antutu, the same app under AnTuTu's package name. Some systems keep GPU clocks higher for benchmarks (a POCO X8 Pro went from 45 to 60 fps). …"
+       "Calor a 120 fps. Com 30 fps quando o celular esquenta ligado, a 120 o jogo desce primeiro para 60 e só vai a 30 se continuar quente por mais um minuto.",
+       "Heat at 120 fps. With 30 fps when the phone overheats on, at 120 the game steps to 60 first and goes to 30 only if the phone stays too hot a minute more.",
+       "Overlay. A new Frame rate only style, a 0-100 % background, and a colored frame rate (green, yellow, red). Asked for on Discord."
       ]
      },
-     "latest": "v0.6.5-beta",
-     "latestDate": "2026-12-10T16:33:09Z",
+     "latest": "v0.7.0-beta",
+     "latestDate": "2026-12-12T12:46:14Z",
      "basis": "version",
      "releases": [
+      {
+       "tag": "v0.7.0-beta",
+       "name": "BOTWRecompAndroid 0.7.0 (beta 57) — 120 fps, co-op com Savage Wind Co-op 0.6 e saves no app Arquivos",
+       "date": "2026-12-12T12:46:14Z",
+       "pre": true,
+       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.7.0-beta",
+       "highlights": [
+        {
+         "text": "Calor a 120 fps. Com 30 fps quando o celular esquenta ligado, a 120 o jogo desce primeiro para 60 e só vai a 30 se continuar quente por mais um minuto.",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Heat at 120 fps. With 30 fps when the phone overheats on, at 120 the game steps to 60 first and goes to 30 only if the phone stays too hot a minute more.",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Overlay. A new Frame rate only style, a 0-100 % background, and a colored frame rate (green, yellow, red). Asked for on Discord.",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Os dados do jogo no app Arquivos (711, 600, 589). O BOTWRecompAndroid aparece como um local no seletor de arquivos do Android (app Arquivos, ZArchiver, MT Manager…). Dá para copiar saves, mods e o cac…",
+         "tags": [
+          "android",
+          "save"
+         ]
+        },
+        {
+         "text": "Diagnóstico. Crash na Mali com render passes (707): o log diz as últimas passadas. Mods de arquivos soltos (703): o log lista cada arquivo trocado e o tamanho.",
+         "tags": [
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "The game's data in the Files app (711, 600, 589). BOTWRecompAndroid shows up as a location in Android's file picker (Files, ZArchiver, MT Manager…). Saves, mods and the shader cache can be copied with…",
+         "tags": [
+          "android",
+          "save"
+         ]
+        },
+        {
+         "text": "Diagnostics. Mali crash on render passes (707): the log names the last passes. Loose-file mods (703): the log lists each replaced file and its size.",
+         "tags": [
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Drivers Qualcomm 891.x no Android 15. Esses pacotes não carregavam no Android 15 (faltava uma função do Android 16), e o jogo voltava em silêncio para o driver do sistema. Agora carregam.",
+         "tags": [
+          "android"
+         ]
+        }
+       ],
+       "more": 32
+      },
       {
        "tag": "v0.6.5-beta",
        "name": "BOTWRecompAndroid 0.6.5 (beta 56) — mods do BCML, cheats, cor e 1.6.0 em tela livre",
@@ -327,70 +389,12 @@
         }
        ],
        "more": 28
-      },
-      {
-       "tag": "v0.6.0-beta",
-       "name": "BOTWRecompAndroid 0.6.0 (beta 51): co-op, menus novos, câmera direta",
-       "date": "2026-12-02T02:44:07Z",
-       "pre": true,
-       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.6.0-beta",
-       "highlights": [
-        {
-         "text": "Chamadas mais baratas para o runtime no modo Nativo (633): na torre do POCO F7 Ultra, de 50,6 para 55,1 fps (+6 a +9%). Cópias das listas de comandos vêm de um pool (inspirado no PR 100 do TOTKDroid, …",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "Cheaper calls into the runtime in Native mode (633): at the tower on a POCO F7 Ultra, 50.6 to 55.1 fps (+6 to +9%). Command-list copies come from a pool (after TOTKDroid's PR 100 by never-stock, MIT).",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "Como ligar: Configurações Multijogador Ativar co-op, e reinicie o jogo. Escolha um apelido e a cor do marcador. Carregue o seu save e depois Criar sala (o botão fica desativado até o save carregar).",
-         "tags": [
-          "save"
-         ]
-        },
-        {
-         "text": "Entrar no mundo do anfitrião: quem entra pode jogar no mundo de quem criou a sala, levando o seu próprio Link (corações, vigor, itens, armaduras). Ao sair, o que o seu Link ganhou volta para o seu sav…",
-         "tags": [
-          "save"
-         ]
-        },
-        {
-         "text": "Compartilhado: os outros Links com armas, escudos, arcos, armaduras e animações; inimigos (com dano exato e quem ataca quem), baús, itens e progresso; hora e clima; lua de sangue; cavalos; runas (bomb…",
-         "tags": [
-          "mac"
-         ]
-        },
-        {
-         "text": "Aviso de DLC misturada na romfs do jogo (632, 615, 617): a tela inicial avisa quando os arquivos da DLC estão dentro da romfs do jogo, a causa provável da tela branca depois da intro. O jogo ainda ini…",
-         "tags": [
-          "compat"
-         ]
-        },
-        {
-         "text": "Turn it on: Settings Multiplayer Enable co-op, and restart the game. Pick a nickname and a marker colour. Load your save, then Create room (disabled until a save is loaded).",
-         "tags": [
-          "save"
-         ]
-        },
-        {
-         "text": "Enter the host's world: guests can play in the host's world with their own Link (hearts, stamina, items, armor). On leaving, what their Link earned comes back to their own save; the world's progress (…",
-         "tags": [
-          "save"
-         ]
-        }
-       ],
-       "more": 28
       }
      ],
-     "olderHidden": 22,
+     "olderHidden": 23,
      "newerPre": null,
      "status": "recommended",
-     "reason": "28 nouvelles versions · spécifique Android, Performances, Correctifs, Compatibilité"
+     "reason": "29 nouvelles versions · spécifique Android, Performances, Correctifs, Compatibilité"
     }
    ]
   },
@@ -409,18 +413,18 @@
      "installed": {
       "version": "a00f03b",
       "installedAt": "2026-11-08T14:21:34+08:00",
-      "seenAt": "2026-12-06T08:30:30+00:00"
+      "seenAt": "2026-12-13T08:30:25+00:00"
      },
-     "live": false,
-     "latest": "924c55a",
-     "latestDate": "2026-12-12T03:30:52Z",
+     "live": true,
+     "latest": "e1a80b6",
+     "latestDate": "2026-12-13T08:19:13Z",
      "basis": "commit",
      "newerPre": null,
      "releases": [
       {
-       "tag": "2543 commits",
+       "tag": "2609 commits",
        "name": "Nouveaux commits sur main",
-       "date": "2026-12-12T03:30:52Z",
+       "date": "2026-12-13T08:19:13Z",
        "pre": false,
        "url": "https://github.com/seedds/nxnative/compare/a00f03b...main",
        "highlights": [
@@ -446,24 +450,33 @@
          ]
         },
         {
-         "text": "mac/pack_app: bundle nso.py and xlate sources in runtime shader compiler",
+         "text": "shader_split: read CryEngine .pak archives and CPCK shader caches",
          "tags": [
-          "perf",
-          "mac"
+          "perf"
          ]
         },
         {
-         "text": "rewriter/fps: support runtime 30/60 toggle for fps_60 MATCH_CUTS",
+         "text": "games/mgs4: target 60 fps in Guns of the Patriots",
          "tags": [
-          "perf",
-          "compat"
+          "perf"
          ]
         },
         {
-         "text": "tools/unity_fps: support Unity 2022.3 offset icall tables and enable 60 fps on Dungeons 4",
+         "text": "games/Luigi's Mansion 2 HD: target 60 fps through the present interval",
          "tags": [
-          "perf",
-          "compat"
+          "perf"
+         ]
+        },
+        {
+         "text": "games/0100522020894000: target 60 fps in ISLANDERS: New Shores",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "tools/prewarm: speed up large inbox imports",
+         "tags": [
+          "perf"
          ]
         },
         {
@@ -477,25 +490,13 @@
          "tags": [
           "perf"
          ]
-        },
-        {
-         "text": "gfx/shaders: handle Ampere GPR BMOV 0x355/0x356 and enable Oblivion Remastered 60 fps",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "game: enable 60 fps for Alba by default",
-         "tags": [
-          "perf"
-         ]
         }
        ],
-       "more": 226
+       "more": 228
       }
      ],
      "perf": {
-      "score": 29,
+      "score": 27,
       "top": [
        "gfx/nvn: bypass CAMetalDisplayLink for plain 60/30 fps in ProMotion fullscreen",
        "host/fps: support 60 fps in EA SPORTS FC 25",
@@ -503,7 +504,7 @@
       ]
      },
      "status": "recommended",
-     "reason": "2543 commits depuis ta compilation · spécifique Mac, Performances, Correctifs, Compatibilité"
+     "reason": "2609 commits depuis ta compilation · spécifique Mac, Performances, Correctifs, Compatibilité"
     }
    ]
   },
@@ -522,7 +523,7 @@
      "installed": {
       "version": "0.5.1",
       "installedAt": "2026-11-11T10:39:01+00:00",
-      "seenAt": "2026-12-12T08:00:24+00:00"
+      "seenAt": "2026-12-13T08:30:22+00:00"
      },
      "live": true,
      "perf": {
@@ -856,7 +857,7 @@
      "installed": {
       "version": "0.5.0",
       "installedAt": "2026-11-05T16:42:04+00:00",
-      "seenAt": "2026-12-12T08:00:24+00:00"
+      "seenAt": "2026-12-13T08:30:22+00:00"
      },
      "live": true,
      "perf": {
@@ -1265,7 +1266,7 @@
      "installed": {
       "version": "2126.2",
       "installedAt": "2026-10-08T21:50:54+00:00",
-      "seenAt": "2026-12-12T08:00:07+00:00"
+      "seenAt": "2026-12-13T08:30:07+00:00"
      },
      "live": true,
      "perf": {
@@ -1464,7 +1465,7 @@
      "installed": {
       "version": "2126.2-vanilla",
       "installedAt": "2026-11-11T10:38:13+00:00",
-      "seenAt": "2026-12-12T08:00:07+00:00"
+      "seenAt": "2026-12-13T08:30:07+00:00"
      },
      "live": true,
      "perf": {
@@ -1674,7 +1675,7 @@
      "installed": {
       "version": "2.0.3",
       "installedAt": "2026-11-06T05:36:58+00:00",
-      "seenAt": "2026-12-12T08:00:23+00:00"
+      "seenAt": "2026-12-13T08:30:21+00:00"
      },
      "live": true,
      "perf": {
@@ -1696,7 +1697,7 @@
      "installed": {
       "version": "0.1.0",
       "installedAt": "2026-07-28T07:05:23+00:00",
-      "seenAt": "2026-12-12T08:00:23+00:00"
+      "seenAt": "2026-12-13T08:30:21+00:00"
      },
      "live": true,
      "perf": {
@@ -1985,7 +1986,7 @@
      "installed": {
       "version": "1.4.0",
       "installedAt": "2026-11-11T10:38:35+00:00",
-      "seenAt": "2026-12-12T08:00:22+00:00"
+      "seenAt": "2026-12-13T08:30:20+00:00"
      },
      "live": true,
      "perf": {
@@ -2152,18 +2153,18 @@
      "installed": {
       "version": "5843ee5",
       "installedAt": "2026-11-04T22:50:36+01:00",
-      "seenAt": "2026-12-06T08:30:28+00:00"
+      "seenAt": "2026-12-13T08:30:23+00:00"
      },
-     "live": false,
-     "latest": "7e0d2d7",
-     "latestDate": "2026-12-12T01:11:15Z",
+     "live": true,
+     "latest": "c40fd46",
+     "latestDate": "2026-12-12T13:46:28Z",
      "basis": "commit",
      "newerPre": null,
      "releases": [
       {
-       "tag": "18 commits",
+       "tag": "12 commits",
        "name": "Nouveaux commits sur main",
-       "date": "2026-12-12T01:11:15Z",
+       "date": "2026-12-12T13:46:28Z",
        "pre": false,
        "url": "https://github.com/ly05010419/MacNativeGames/compare/5843ee5...main",
        "highlights": [
@@ -2196,14 +2197,6 @@
          "tags": [
           "focus",
           "perf"
-         ]
-        },
-        {
-         "text": "fix: edge smoothing's transparents: no message to a freed scene view, BotW 1.9.0 Mac only",
-         "tags": [
-          "focus",
-          "fix",
-          "mac"
          ]
         },
         {
@@ -2240,9 +2233,16 @@
           "focus",
           "save"
          ]
+        },
+        {
+         "text": "feat(botw): 金手指 and 角色替换 pages, restart into the save, BCML packages merged with the player's own files",
+         "tags": [
+          "focus",
+          "save"
+         ]
         }
        ],
-       "more": 8
+       "more": 2
       }
      ],
      "perf": {
@@ -2254,7 +2254,7 @@
       ]
      },
      "status": "recommended",
-     "reason": "18 commits sur ton jeu depuis ta compilation · spécifique Mac, Performances, Correctifs, Sauvegardes"
+     "reason": "12 commits sur ton jeu depuis ta compilation · Performances, Correctifs, Sauvegardes"
     }
    ]
   },
@@ -2273,9 +2273,9 @@
      "installed": {
       "version": "v0.3.0",
       "installedAt": "2026-11-05T07:18:57+00:00",
-      "seenAt": "2026-12-06T08:30:33+00:00"
+      "seenAt": "2026-12-13T08:30:27+00:00"
      },
-     "live": false,
+     "live": true,
      "perf": {
       "score": 3,
       "top": [
@@ -2433,9 +2433,9 @@
      "installed": {
       "version": "1.3.3",
       "installedAt": "2025-10-11T07:19:21+00:00",
-      "seenAt": "2026-12-06T08:30:14+00:00"
+      "seenAt": "2026-12-13T08:30:11+00:00"
      },
-     "live": false,
+     "live": true,
      "perf": {
       "score": 3,
       "top": [
@@ -2541,7 +2541,7 @@
      "installed": {
       "version": "1.3.4",
       "installedAt": "2026-11-05T22:32:10+00:00",
-      "seenAt": "2026-12-12T08:00:14+00:00"
+      "seenAt": "2026-12-13T08:30:12+00:00"
      },
      "live": true,
      "perf": {
@@ -2744,7 +2744,7 @@
      "installed": {
       "version": "2.0.2",
       "installedAt": "2026-11-05T22:41:43+00:00",
-      "seenAt": "2026-12-12T08:00:31+00:00"
+      "seenAt": "2026-12-13T08:30:27+00:00"
      },
      "live": true,
      "perf": {
@@ -2907,7 +2907,7 @@
      "installed": {
       "version": "0.1-12442-gdd4a0eb77",
       "installedAt": "2026-10-25T01:51:16+00:00",
-      "seenAt": "2026-12-12T08:00:19+00:00"
+      "seenAt": "2026-12-13T08:30:18+00:00"
      },
      "live": true,
      "perf": {
@@ -3242,7 +3242,7 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "preview",
-      "date": "2026-12-12T06:12:43Z",
+      "date": "2026-12-13T06:03:18Z",
       "url": "https://github.com/stenzek/duckstation/releases/tag/preview"
      },
      "status": "recommended",
@@ -3265,17 +3265,37 @@
      "installed": {
       "version": "v39",
       "installedAt": "2026-11-09T21:40:19+00:00",
-      "seenAt": "2026-12-06T08:30:36+00:00"
+      "seenAt": "2026-12-13T08:30:29+00:00"
      },
-     "live": false,
+     "live": true,
      "perf": {
       "score": 0,
       "top": []
      },
-     "latest": "v40",
-     "latestDate": "2026-11-23T13:20:22Z",
+     "latest": "v27-r4",
+     "latestDate": "2026-12-13T08:07:09Z",
      "basis": "version",
      "releases": [
+      {
+       "tag": "v27-r4",
+       "name": "Turnip Gen8 V41 / Turnip v27.0.0-R4",
+       "date": "2026-12-13T08:07:09Z",
+       "pre": false,
+       "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v27-r4",
+       "highlights": [
+        {
+         "text": "Vulkan Version 1.4.370",
+         "tags": [
+          "graphics"
+         ]
+        },
+        {
+         "text": "V41 / v27-R4 build from upstream mesa",
+         "tags": []
+        }
+       ],
+       "more": 0
+      },
       {
        "tag": "v40",
        "name": "Turnip v27.0.0-R3",
@@ -3306,7 +3326,7 @@
      "olderHidden": 0,
      "newerPre": null,
      "status": "recommended",
-     "reason": "1 nouvelle version"
+     "reason": "2 nouvelles versions · Graphismes"
     }
    ]
   },
@@ -3325,7 +3345,7 @@
      "installed": {
       "version": "1.20.4",
       "installedAt": "2026-05-16T12:44:42+00:00",
-      "seenAt": "2026-12-12T08:00:19+00:00"
+      "seenAt": "2026-12-13T08:30:19+00:00"
      },
      "live": true,
      "perf": {
@@ -3372,7 +3392,7 @@
      "installed": {
       "version": "v1.20.4",
       "installedAt": "2026-06-23T09:50:03+00:00",
-      "seenAt": "2026-12-12T08:00:20+00:00"
+      "seenAt": "2026-12-13T08:30:19+00:00"
      },
      "live": true,
      "perf": {
@@ -3430,7 +3450,7 @@
      "installed": {
       "version": "2.41",
       "installedAt": "2026-08-06T05:58:30+00:00",
-      "seenAt": "2026-12-12T08:00:17+00:00"
+      "seenAt": "2026-12-13T08:30:16+00:00"
      },
      "live": true,
      "perf": {
@@ -3491,7 +3511,7 @@
      "installed": {
       "version": "2609a",
       "installedAt": "2026-10-08T01:08:05+00:00",
-      "seenAt": "2026-12-12T08:00:11+00:00"
+      "seenAt": "2026-12-13T08:30:10+00:00"
      },
      "live": true,
      "perf": {
@@ -3523,7 +3543,7 @@
      "installed": {
       "version": "2606",
       "installedAt": "2026-06-25T15:35:59+00:00",
-      "seenAt": "2026-12-12T08:00:11+00:00"
+      "seenAt": "2026-12-13T08:30:10+00:00"
      },
      "live": true,
      "perf": {
@@ -3593,7 +3613,7 @@
      "installed": {
       "version": "0.0.43",
       "installedAt": "2026-10-30T13:26:30+00:00",
-      "seenAt": "2026-12-12T08:00:16+00:00"
+      "seenAt": "2026-12-13T08:30:16+00:00"
      },
      "live": true,
      "perf": {
@@ -3649,7 +3669,7 @@
      "installed": {
       "version": "2.6.0",
       "installedAt": "2025-02-06T12:03:46+00:00",
-      "seenAt": "2026-12-12T08:00:12+00:00"
+      "seenAt": "2026-12-13T08:30:11+00:00"
      },
      "live": true,
      "perf": {
@@ -3682,7 +3702,7 @@
      "installed": {
       "version": "1f6734c",
       "installedAt": "2026-06-23T09:48:51+00:00",
-      "seenAt": "2026-12-12T08:00:13+00:00"
+      "seenAt": "2026-12-13T08:30:12+00:00"
      },
      "live": true,
      "perf": {
@@ -3715,7 +3735,7 @@
      "installed": {
       "version": "2.4.1",
       "installedAt": "2023-12-30T00:16:26+00:00",
-      "seenAt": "2026-12-12T08:00:21+00:00"
+      "seenAt": "2026-12-13T08:30:20+00:00"
      },
      "live": true,
      "perf": {
@@ -3748,7 +3768,7 @@
      "installed": {
       "version": "v2.8.2",
       "installedAt": "2026-09-04T16:20:46+00:00",
-      "seenAt": "2026-12-12T08:00:15+00:00"
+      "seenAt": "2026-12-13T08:30:15+00:00"
      },
      "live": true,
      "perf": {
@@ -3785,7 +3805,7 @@
      "installed": {
       "version": "1.22.2",
       "installedAt": "2025-11-20T02:38:16+00:00",
-      "seenAt": "2026-12-12T08:00:20+00:00"
+      "seenAt": "2026-12-13T08:30:19+00:00"
      },
      "live": true,
      "perf": {
@@ -3807,7 +3827,7 @@
      "installed": {
       "version": "1.22.2_GIT",
       "installedAt": "2026-06-23T09:50:39+00:00",
-      "seenAt": "2026-12-12T08:00:20+00:00"
+      "seenAt": "2026-12-13T08:30:19+00:00"
      },
      "live": true,
      "perf": {
@@ -3840,7 +3860,7 @@
      "installed": {
       "version": "20250425",
       "installedAt": "2026-06-23T09:50:15+00:00",
-      "seenAt": "2026-12-12T08:00:17+00:00"
+      "seenAt": "2026-12-13T08:30:17+00:00"
      },
      "live": true,
      "perf": {
@@ -3873,7 +3893,7 @@
      "installed": {
       "version": "2.1.0",
       "installedAt": "2026-11-05T22:18:36+00:00",
-      "seenAt": "2026-12-12T08:00:31+00:00"
+      "seenAt": "2026-12-13T08:30:28+00:00"
      },
      "live": true,
      "perf": {
@@ -3906,7 +3926,7 @@
      "installed": {
       "version": "0b11201",
       "installedAt": "2026-08-27T07:15:30+00:00",
-      "seenAt": "2026-12-12T08:00:18+00:00"
+      "seenAt": "2026-12-13T08:30:17+00:00"
      },
      "live": true,
      "perf": {
