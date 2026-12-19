@@ -1,5 +1,5 @@
-// Self-clearing Service Worker v9 — purges any old cached index.html
-const CACHE_NAME = "ayn-thor-switch-dl-v9";
+// Self-clearing Service Worker v10 — purges any old cached index.html
+const CACHE_NAME = "ayn-thor-switch-dl-v10";
 
 self.addEventListener("install", (event) => {
   self.skipWaiting();

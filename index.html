@@ -760,6 +760,25 @@
     }
 
     let API_BASE = "";
+    // Code d'accès au Mac mini (demandé une seule fois, gardé sur cet appareil)
+    const AYN_CODE_KEY = "ayn_thor_code_v1";
+    let AYN_NEEDS_CODE = false;
+    const nativeFetch = window.fetch.bind(window);
+    window.fetch = (input, init = {}) => {
+      const url = typeof input === "string" ? input : (input && input.url) || "";
+      const code = localStorage.getItem(AYN_CODE_KEY) || "";
+      if (code && url.includes("/api/")) {
+        const headers = new Headers(init.headers || {});
+        headers.set("X-Ayn-Code", code);
+        init = { ...init, headers };
+      }
+      return nativeFetch(input, init);
+    };
+    function askAccessCode() {
+      const v = (window.prompt("Code d'accès AYN Thor (Mac mini) :") || "").trim().toUpperCase();
+      if (v) localStorage.setItem(AYN_CODE_KEY, v);
+      return !!v;
+    }
     let ACTIVE_SYSTEM = "switch";
     let NXBREW_FORMAT = "all";
     let NXBREW_RECOMP = "all";
@@ -1746,6 +1765,7 @@
       try {
         const res = await fetch(url + "/api/nxbrew-jobs", { signal: ctrl.signal });
         clearTimeout(t);
+        if (res.status === 401) AYN_NEEDS_CODE = true;
         if (res.ok) {
           const data = await res.json();
           if (data && data.ok) return url;
@@ -1756,7 +1776,7 @@
       throw new Error("unreachable");
     }
 
-    async function resolveBackend() {
+    async function resolveBackend(retry = true) {
       const candidates = new Set();
       if (location.port === "8798") {
         candidates.add(location.origin);
@@ -1783,6 +1803,10 @@
         return { ok: true, url: winner };
       } catch (_) {
         API_BASE = "";
+        if (retry && AYN_NEEDS_CODE) {
+          AYN_NEEDS_CODE = false;
+          if (askAccessCode()) return resolveBackend(false);
+        }
         return null;
       }
     }

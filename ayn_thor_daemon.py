@@ -10,6 +10,7 @@ Daemon de contrôle et configuration à distance de l'AYN Thor branchée au Mac 
 """
 import datetime
 import glob
+import hmac
 import http.server
 import json
 import mimetypes
@@ -39,6 +40,35 @@ ADB_LOCK = threading.Lock()
 CURRENT_TUNNEL_URL = ""
 LAST_STATUS_CACHE = None
 LAST_STATUS_TS = 0.0
+
+# Code d'accès : exigé pour toute requête venant d'Internet (tunnel) ou du réseau local.
+# Les scripts lancés sur le Mac lui-même (127.0.0.1 sans en-tête Cloudflare) n'en ont pas besoin.
+ACCESS_CODE_FILE = os.path.expanduser("~/.t3/secure/ayn_thor_code")
+OPEN_API_PATHS = {"/api/ping"}
+AUTH_FAILS = []
+AUTH_LOCK = threading.Lock()
+
+
+def load_access_code() -> str:
+    try:
+        with open(ACCESS_CODE_FILE, "r", encoding="utf-8") as f:
+            return f.read().strip()
+    except Exception:
+        return ""
+
+
+ACCESS_CODE = load_access_code()
+
+
+def load_public_files() -> set:
+    """Fichiers déjà publics (suivis par git, donc sur GitHub Pages) : seuls servis à distance."""
+    rc, out, _ = run_cmd(["git", "-C", ROOT_DIR, "ls-files"], timeout=10)
+    if rc != 0:
+        return set()
+    return {os.path.realpath(os.path.join(ROOT_DIR, line)) for line in out.splitlines() if line}
+
+
+PUBLIC_FILES = set()
 
 
 def run_cmd(args, timeout=8):
@@ -225,7 +255,7 @@ class AynThorHandler(http.server.BaseHTTPRequestHandler):
     def _send_cors(self):
         self.send_header("Access-Control-Allow-Origin", "*")
         self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
-        self.send_header("Access-Control-Allow-Headers", "Content-Type")
+        self.send_header("Access-Control-Allow-Headers", "Content-Type, X-Ayn-Code")
         self.send_header("Cache-Control", "no-store, no-cache, must-revalidate")
 
     def _send_json(self, payload, code=200):
@@ -237,6 +267,36 @@ class AynThorHandler(http.server.BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(raw)
 
+    def _is_local_mac(self) -> bool:
+        if self.client_address[0] not in ("127.0.0.1", "::1"):
+            return False
+        return not (self.headers.get("Cf-Ray") or self.headers.get("Cf-Connecting-Ip"))
+
+    def _code_ok(self, qs) -> bool:
+        if self._is_local_mac():
+            return True
+        if not ACCESS_CODE:
+            return False
+        given = (self.headers.get("X-Ayn-Code") or (qs.get("code") or [""])[0] or "").strip().upper()
+        now = time.time()
+        with AUTH_LOCK:
+            AUTH_FAILS[:] = [t for t in AUTH_FAILS if now - t < 600]
+            if len(AUTH_FAILS) >= 20:
+                return False
+            if given and hmac.compare_digest(given.encode(), ACCESS_CODE.encode()):
+                return True
+            AUTH_FAILS.append(now)
+        return False
+
+    def _guard(self, path, qs) -> bool:
+        """True si la requête doit être refusée (réponse déjà envoyée)."""
+        if not path.startswith("/api/") or path in OPEN_API_PATHS:
+            return False
+        if self._code_ok(qs):
+            return False
+        self._send_json({"ok": False, "error": "code", "needCode": True}, 401)
+        return True
+
     def do_OPTIONS(self):
         self.send_response(204)
         self._send_cors()
@@ -246,6 +306,8 @@ class AynThorHandler(http.server.BaseHTTPRequestHandler):
         parsed = urllib.parse.urlparse(self.path)
         path = parsed.path
         qs = urllib.parse.parse_qs(parsed.query)
+        if self._guard(path, qs):
+            return
 
         if path == "/api/ping":
             return self._send_json({"ok": True, "lanUrl": LAN_URL, "tunnelUrl": CURRENT_TUNNEL_URL})
@@ -598,7 +660,9 @@ class AynThorHandler(http.server.BaseHTTPRequestHandler):
         # Serve static files from ROOT_DIR
         rel = path.lstrip("/") or "index.html"
         full_path = os.path.realpath(os.path.join(ROOT_DIR, rel))
-        if not full_path.startswith(os.path.realpath(ROOT_DIR)) or not os.path.isfile(full_path):
+        if not full_path.startswith(os.path.realpath(ROOT_DIR)) or not os.path.isfile(full_path) or (
+            not self._is_local_mac() and full_path not in PUBLIC_FILES
+        ):
             self.send_response(404)
             self._send_cors()
             self.end_headers()
@@ -616,6 +680,8 @@ class AynThorHandler(http.server.BaseHTTPRequestHandler):
     def do_POST(self):
         parsed = urllib.parse.urlparse(self.path)
         path = parsed.path
+        if self._guard(path, urllib.parse.parse_qs(parsed.query)):
+            return
         length = int(self.headers.get("Content-Length", "0"))
         body = {}
         if length > 0:
@@ -1112,6 +1178,10 @@ def run_tunnel_forever() -> None:
 
 def main():
     os.makedirs(DATA_DIR, exist_ok=True)
+    global PUBLIC_FILES
+    PUBLIC_FILES = load_public_files()
+    if not ACCESS_CODE:
+        print(f"[AYN] Code d'accès absent ({ACCESS_CODE_FILE}) : accès distant refusé", flush=True)
     server = ThreadedHTTPServer(("0.0.0.0", PORT), AynThorHandler)
     threading.Thread(target=usb_adb_watchdog, daemon=True).start()
     threading.Thread(target=run_tunnel_forever, daemon=True).start()
