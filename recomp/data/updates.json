@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T08:30:33+00:00",
+ "generatedAt": "2026-12-21T08:00:30+00:00",
  "aynConnected": true,
  "stats": {
   "recommended": 17,
@@ -34,7 +34,7 @@
      "installed": {
       "version": "0.3.1-beta",
       "installedAt": "2026-11-05T22:32:00+00:00",
-      "seenAt": "2026-12-20T08:30:27+00:00"
+      "seenAt": "2026-12-21T08:00:23+00:00"
      },
      "live": true,
      "perf": {
@@ -381,113 +381,6 @@
    ]
   },
   {
-   "id": "nxnative",
-   "name": "nxnative (OoT natif Mac)",
-   "kind": "recomp",
-   "sys": "Zelda Ocarina of Time (Switch 2)",
-   "repo": "https://github.com/seedds/nxnative",
-   "notesUrl": null,
-   "rebuild": true,
-   "targets": [
-    {
-     "device": "mac",
-     "label": null,
-     "installed": {
-      "version": "a00f03b",
-      "installedAt": "2026-11-08T14:21:34+08:00",
-      "seenAt": "2026-12-20T08:30:29+00:00"
-     },
-     "live": true,
-     "latest": "6870c56",
-     "latestDate": "2026-12-20T05:44:52Z",
-     "basis": "commit",
-     "newerPre": null,
-     "releases": [
-      {
-       "tag": "2975 commits",
-       "name": "Nouveaux commits sur main",
-       "date": "2026-12-20T05:44:52Z",
-       "pre": false,
-       "url": "https://github.com/seedds/nxnative/compare/a00f03b...main",
-       "highlights": [
-        {
-         "text": "gfx/nvn,tools/fps: radix gmem_map, structural Anvil 60 fps, and submission-scoped pool floor",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/01001C700873E000: port GOD EATER 3 2.5.1 at 60 fps",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "game: Life is Strange Remastered 1.0.1 profile at 60 fps",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games: add Moving Out 2 1.3.315 profile at 60 fps",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games: enable 60 fps display pacing for Cricket 24",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/lies-of-p: target 60 fps with the shared Unreal limiter",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/0100B2301F4A8000: target 60 FPS in Life is Strange: Double Exposure",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "gfx/nvn: scale DM_DETCLOCK_PACE by frame-step cap below 60 fps",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/lis2: target 60 fps with the shared Unreal limiter",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "game/legends-za: convert 60 fps mode patch to structural locator",
-         "tags": [
-          "perf"
-         ]
-        }
-       ],
-       "more": 229
-      }
-     ],
-     "perf": {
-      "score": 19,
-      "top": [
-       "gfx/nvn,tools/fps: radix gmem_map, structural Anvil 60 fps, and submission-scoped pool floor",
-       "games/01001C700873E000: port GOD EATER 3 2.5.1 at 60 fps",
-       "game: Life is Strange Remastered 1.0.1 profile at 60 fps"
-      ]
-     },
-     "status": "recommended",
-     "reason": "2975 commits depuis ta compilation · Performances"
-    }
-   ]
-  },
-  {
    "id": "wwhd",
    "name": "Wind Waker HD Recomp",
    "kind": "recomp",
@@ -502,7 +395,7 @@
      "installed": {
       "version": "0.5.1",
       "installedAt": "2026-11-11T10:39:01+00:00",
-      "seenAt": "2026-12-20T08:30:26+00:00"
+      "seenAt": "2026-12-21T08:00:22+00:00"
      },
      "live": true,
      "perf": {
@@ -824,7 +717,7 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "devel-build",
-      "date": "2026-12-18T14:23:42Z",
+      "date": "2026-12-20T22:28:40Z",
       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
      },
      "status": "recommended",
@@ -836,7 +729,7 @@
      "installed": {
       "version": "0.5.0",
       "installedAt": "2026-11-05T16:42:04+00:00",
-      "seenAt": "2026-12-20T08:30:26+00:00"
+      "seenAt": "2026-12-21T08:00:22+00:00"
      },
      "live": true,
      "perf": {
@@ -1222,11 +1115,119 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "devel-build",
-      "date": "2026-12-18T14:23:42Z",
+      "date": "2026-12-20T22:28:40Z",
       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
      },
      "status": "recommended",
      "reason": "6 nouvelles versions · spécifique Android, Performances, Correctifs, Graphismes"
+    }
+   ]
+  },
+  {
+   "id": "nxnative",
+   "name": "nxnative (OoT natif Mac)",
+   "kind": "recomp",
+   "sys": "Zelda Ocarina of Time (Switch 2)",
+   "repo": "https://github.com/seedds/nxnative",
+   "notesUrl": null,
+   "rebuild": true,
+   "targets": [
+    {
+     "device": "mac",
+     "label": null,
+     "installed": {
+      "version": "a00f03b",
+      "installedAt": "2026-11-08T14:21:34+08:00",
+      "seenAt": "2026-12-20T08:30:29+00:00"
+     },
+     "live": false,
+     "latest": "1edad36",
+     "latestDate": "2026-12-21T07:28:54Z",
+     "basis": "commit",
+     "newerPre": null,
+     "releases": [
+      {
+       "tag": "3016 commits",
+       "name": "Nouveaux commits sur main",
+       "date": "2026-12-21T07:28:54Z",
+       "pre": false,
+       "url": "https://github.com/seedds/nxnative/compare/a00f03b...main",
+       "highlights": [
+        {
+         "text": "fpslock/katana: support native MaxFPSType enum for 60 fps",
+         "tags": [
+          "perf",
+          "compat"
+         ]
+        },
+        {
+         "text": "tools/rewriter: scale BF2 simulation, SceneView, events and Tiger! Tiger! for 60 fps",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games/010023201421E000: port Atelier Firis DX 1.0.4 at 60 fps",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games/0100C4C00E73E000: port Moving Out 1.0.6 at 60 fps",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "gfx/nvn,tools/fps: radix gmem_map, structural Anvil 60 fps, and submission-scoped pool floor",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games/01001C700873E000: port GOD EATER 3 2.5.1 at 60 fps",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "game: Life is Strange Remastered 1.0.1 profile at 60 fps",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games: add Moving Out 2 1.3.315 profile at 60 fps",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games: enable 60 fps display pacing for Cricket 24",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games/lies-of-p: target 60 fps with the shared Unreal limiter",
+         "tags": [
+          "perf"
+         ]
+        }
+       ],
+       "more": 230
+      }
+     ],
+     "perf": {
+      "score": 18,
+      "top": [
+       "fpslock/katana: support native MaxFPSType enum for 60 fps",
+       "tools/rewriter: scale BF2 simulation, SceneView, events and Tiger! Tiger! for 60 fps",
+       "games/010023201421E000: port Atelier Firis DX 1.0.4 at 60 fps"
+      ]
+     },
+     "status": "recommended",
+     "reason": "3016 commits depuis ta compilation · Performances, Compatibilité"
     }
    ]
   },
@@ -1245,7 +1246,7 @@
      "installed": {
       "version": "2126.2",
       "installedAt": "2026-10-08T21:50:54+00:00",
-      "seenAt": "2026-12-20T08:30:10+00:00"
+      "seenAt": "2026-12-21T08:00:04+00:00"
      },
      "live": true,
      "perf": {
@@ -1475,7 +1476,7 @@
      "installed": {
       "version": "2126.2-vanilla",
       "installedAt": "2026-11-11T10:38:13+00:00",
-      "seenAt": "2026-12-20T08:30:11+00:00"
+      "seenAt": "2026-12-21T08:00:04+00:00"
      },
      "live": true,
      "perf": {
@@ -1716,7 +1717,7 @@
      "installed": {
       "version": "2.0.3",
       "installedAt": "2026-11-06T05:36:58+00:00",
-      "seenAt": "2026-12-20T08:30:25+00:00"
+      "seenAt": "2026-12-21T08:00:21+00:00"
      },
      "live": true,
      "perf": {
@@ -1799,7 +1800,7 @@
      "installed": {
       "version": "0.1.0",
       "installedAt": "2026-07-28T07:05:23+00:00",
-      "seenAt": "2026-12-20T08:30:25+00:00"
+      "seenAt": "2026-12-21T08:00:21+00:00"
      },
      "live": true,
      "perf": {
@@ -2148,7 +2149,7 @@
      "installed": {
       "version": "1.4.0",
       "installedAt": "2026-11-11T10:38:35+00:00",
-      "seenAt": "2026-12-20T08:30:24+00:00"
+      "seenAt": "2026-12-21T08:00:20+00:00"
      },
      "live": true,
      "perf": {
@@ -2315,7 +2316,7 @@
      "installed": {
       "version": "0.1-12442-gdd4a0eb77",
       "installedAt": "2026-10-25T01:51:16+00:00",
-      "seenAt": "2026-12-20T08:30:22+00:00"
+      "seenAt": "2026-12-21T08:00:17+00:00"
      },
      "live": true,
      "perf": {
@@ -2714,7 +2715,7 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "preview",
-      "date": "2026-12-20T08:14:53Z",
+      "date": "2026-12-21T05:44:55Z",
       "url": "https://github.com/stenzek/duckstation/releases/tag/preview"
      },
      "status": "recommended",
@@ -2737,7 +2738,7 @@
      "installed": {
       "version": "1.3.4",
       "installedAt": "2026-11-05T22:32:10+00:00",
-      "seenAt": "2026-12-20T08:30:17+00:00"
+      "seenAt": "2026-12-21T08:00:12+00:00"
      },
      "live": true,
      "perf": {
@@ -2997,7 +2998,7 @@
       "installedAt": "2026-11-05T07:18:57+00:00",
       "seenAt": "2026-12-20T08:30:31+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 3,
       "top": [
@@ -3157,7 +3158,7 @@
       "installedAt": "2025-10-11T07:19:21+00:00",
       "seenAt": "2026-12-20T08:30:16+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 3,
       "top": [
@@ -3263,7 +3264,7 @@
      "installed": {
       "version": "2.0.2",
       "installedAt": "2026-11-05T22:41:43+00:00",
-      "seenAt": "2026-12-20T08:30:32+00:00"
+      "seenAt": "2026-12-21T08:00:28+00:00"
      },
      "live": true,
      "perf": {
@@ -3428,16 +3429,16 @@
       "installedAt": "2026-11-04T22:50:36+01:00",
       "seenAt": "2026-12-20T08:30:27+00:00"
      },
-     "live": true,
-     "latest": "cdac199",
-     "latestDate": "2026-12-19T12:21:21Z",
+     "live": false,
+     "latest": "c8d0187",
+     "latestDate": "2026-12-20T21:46:00Z",
      "basis": "commit",
      "newerPre": null,
      "releases": [
       {
        "tag": "8 commits",
        "name": "Nouveaux commits sur main",
-       "date": "2026-12-19T12:21:21Z",
+       "date": "2026-12-20T21:46:00Z",
        "pre": false,
        "url": "https://github.com/ly05010419/MacNativeGames/compare/5843ee5...main",
        "highlights": [
@@ -3526,7 +3527,7 @@
       "installedAt": "2026-11-09T21:40:19+00:00",
       "seenAt": "2026-12-20T08:30:33+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 0,
       "top": []
@@ -3637,7 +3638,7 @@
      "installed": {
       "version": "1.20.4",
       "installedAt": "2026-05-16T12:44:42+00:00",
-      "seenAt": "2026-12-20T08:30:23+00:00"
+      "seenAt": "2026-12-21T08:00:18+00:00"
      },
      "live": true,
      "perf": {
@@ -3698,7 +3699,7 @@
      "installed": {
       "version": "v1.20.4",
       "installedAt": "2026-06-23T09:50:03+00:00",
-      "seenAt": "2026-12-20T08:30:23+00:00"
+      "seenAt": "2026-12-21T08:00:18+00:00"
      },
      "live": true,
      "perf": {
@@ -3770,7 +3771,7 @@
      "installed": {
       "version": "2.41",
       "installedAt": "2026-08-06T05:58:30+00:00",
-      "seenAt": "2026-12-20T08:30:20+00:00"
+      "seenAt": "2026-12-21T08:00:15+00:00"
      },
      "live": true,
      "perf": {
@@ -3831,7 +3832,7 @@
      "installed": {
       "version": "2609a",
       "installedAt": "2026-10-08T01:08:05+00:00",
-      "seenAt": "2026-12-20T08:30:14+00:00"
+      "seenAt": "2026-12-21T08:00:09+00:00"
      },
      "live": true,
      "perf": {
@@ -3863,7 +3864,7 @@
      "installed": {
       "version": "2606",
       "installedAt": "2026-06-25T15:35:59+00:00",
-      "seenAt": "2026-12-20T08:30:14+00:00"
+      "seenAt": "2026-12-21T08:00:09+00:00"
      },
      "live": true,
      "perf": {
@@ -3933,7 +3934,7 @@
      "installed": {
       "version": "0.0.43",
       "installedAt": "2026-10-30T13:26:30+00:00",
-      "seenAt": "2026-12-20T08:30:19+00:00"
+      "seenAt": "2026-12-21T08:00:15+00:00"
      },
      "live": true,
      "perf": {
@@ -3989,7 +3990,7 @@
      "installed": {
       "version": "2.6.0",
       "installedAt": "2025-02-06T12:03:46+00:00",
-      "seenAt": "2026-12-20T08:30:15+00:00"
+      "seenAt": "2026-12-21T08:00:10+00:00"
      },
      "live": true,
      "perf": {
@@ -4022,7 +4023,7 @@
      "installed": {
       "version": "1f6734c",
       "installedAt": "2026-06-23T09:48:51+00:00",
-      "seenAt": "2026-12-20T08:30:16+00:00"
+      "seenAt": "2026-12-21T08:00:11+00:00"
      },
      "live": true,
      "perf": {
@@ -4055,7 +4056,7 @@
      "installed": {
       "version": "2.4.1",
       "installedAt": "2023-12-30T00:16:26+00:00",
-      "seenAt": "2026-12-20T08:30:24+00:00"
+      "seenAt": "2026-12-21T08:00:20+00:00"
      },
      "live": true,
      "perf": {
@@ -4088,7 +4089,7 @@
      "installed": {
       "version": "v2.8.2",
       "installedAt": "2026-09-04T16:20:46+00:00",
-      "seenAt": "2026-12-20T08:30:18+00:00"
+      "seenAt": "2026-12-21T08:00:14+00:00"
      },
      "live": true,
      "perf": {
@@ -4101,9 +4102,9 @@
      "releases": [],
      "olderHidden": 0,
      "newerPre": {
-      "tag": "v2.9.243",
-      "date": "2026-12-19T20:33:39Z",
-      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.243"
+      "tag": "v2.9.249",
+      "date": "2026-12-21T06:30:26Z",
+      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.249"
      },
      "status": "uptodate",
      "reason": "Tu as la dernière version."
@@ -4125,7 +4126,7 @@
      "installed": {
       "version": "1.22.2",
       "installedAt": "2025-11-20T02:38:16+00:00",
-      "seenAt": "2026-12-20T08:30:23+00:00"
+      "seenAt": "2026-12-21T08:00:19+00:00"
      },
      "live": true,
      "perf": {
@@ -4147,7 +4148,7 @@
      "installed": {
       "version": "1.22.2_GIT",
       "installedAt": "2026-06-23T09:50:39+00:00",
-      "seenAt": "2026-12-20T08:30:23+00:00"
+      "seenAt": "2026-12-21T08:00:19+00:00"
      },
      "live": true,
      "perf": {
@@ -4180,7 +4181,7 @@
      "installed": {
       "version": "20250425",
       "installedAt": "2026-06-23T09:50:15+00:00",
-      "seenAt": "2026-12-20T08:30:20+00:00"
+      "seenAt": "2026-12-21T08:00:16+00:00"
      },
      "live": true,
      "perf": {
@@ -4213,7 +4214,7 @@
      "installed": {
       "version": "2.1.0",
       "installedAt": "2026-11-05T22:18:36+00:00",
-      "seenAt": "2026-12-20T08:30:32+00:00"
+      "seenAt": "2026-12-21T08:00:29+00:00"
      },
      "live": true,
      "perf": {
@@ -4246,7 +4247,7 @@
      "installed": {
       "version": "0b11201",
       "installedAt": "2026-08-27T07:15:30+00:00",
-      "seenAt": "2026-12-20T08:30:21+00:00"
+      "seenAt": "2026-12-21T08:00:17+00:00"
      },
      "live": true,
      "perf": {
