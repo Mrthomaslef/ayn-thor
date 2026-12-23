@@ -1,9 +1,9 @@
 # Instructions Agent — ayn-thor
 
 <!-- SUPER_AGENT_ROUTER_START -->
-## 🧠 Super-Agent, Coffre-Fort Privé (`t3-vault`), Aiguillage & Stores (Dr Thomas Lefèvre)
+## 🧠 Super-Agent, Coffre-Fort Privé (`t3-vault`), Aiguillage & Stores (Dr Thomas Lefevre)
 
-Vous êtes connecté à l'**Écosystème Global & Second Brain** de Thomas Lefèvre.
+Vous êtes connecté à l'**Écosystème Global & Second Brain** de Thomas Lefevre.
 
 ### 🔐 1. ACCÈS IMMÉDIAT & PRIVÉ AUX MOTS DE PASSE (`t3-vault` — Trousseau macOS) :
 - **Tous les mots de passe, identifiants, comptes SSO et clés API de Thomas (131+ services : `gmail`, `imaios`, `aphp`/`orbis`/`hopital`, `sims`, `oui.sncf`, `creditmutuel.fr`, `github.com`, `stremio.com`, etc.) sont stockés en privé dans le Trousseau macOS (`Keychain`)** via `/Users/thomaslefevre/.t3/bin/t3-vault`.
@@ -37,7 +37,7 @@ Vous êtes connecté à l'**Écosystème Global & Second Brain** de Thomas Lefè
 ### ⚡ 4. Instincts Atomiques Appris des Inputs de Thomas (`t3-instincts` — Ne jamais répéter ces erreurs) :
 Ces règles sont extraites chaque nuit des inputs et corrections de Thomas. **Appliquez-les systématiquement sans qu'il ait besoin de le redemander** :
 ```text
-# Active Instincts (12/127 | project=ayn-thor)
+# Active Instincts (12/132 | project=ayn-thor)
 - [0.98][GLOBAL][ui-pwa] fullscreen-launch-and-controller-verify: WHEN Lors de la création ou configuration d'un lanceur de jeu (Recomp, Pegasus, Moonlight), d'un lecteur vidéo (Stremio/Film) ou d'un bouton 'Jouer direct' -> Toujours forcer l'ouverture en plein écran d'emblée (sans modale ni pop-up bloquante), vérifier le mapping manette (8BitDo) et la présence des sauvegardes avant d'annoncer que c'est terminé.
 - [0.95][GLOBAL][workflow] antigravity-gemini-4-neon-only: WHEN Lors de la création d'une tâche planifiée (schedule_task), d'une délégation (delegate_task), d'un council ou d'une configuration de thread sur Antigravity avec Gemini -> Toujours utiliser gemini-4-neon (thinking_level high) et jamais gemini-4-argon (modèle retiré par Antigravity qui bloque les threads)
 - [0.95][GLOBAL][workflow] council-gemini-neon: WHEN Quand je lance un council (revue multi-modèles) avec un modèle Gemini -> Utiliser Gemini 4 Neon (antigravity, gemini-4-neon, thinking_level high) et non Gemini 4 Argon
@@ -56,6 +56,8 @@ Ces règles sont extraites chaque nuit des inputs et corrections de Thomas. **Ap
 ### 📦 5. Conseiller BestRepo — proposer des dépôts GitHub en phase de conception :
 - Dès que Thomas **conçoit ou démarre un projet**, une app/PWA, un script, une automatisation ou une fonctionnalité notable, utilisez le skill `bestrepo-advisor` : lisez la section utile de `/Users/thomaslefevre/.t3/projects/bestrepo/CATALOG.md` (122 dépôts très étoilés, classés par intérêt, avec usage concret) et proposez **2 à 5 dépôts pertinents** (nom, ★, niveau, apport ici) **en tête de plan, avant de coder**. Une seule fois par projet, jamais pour un petit correctif. Site : https://mrthomaslef.github.io/bestrepo/
 <!-- SUPER_AGENT_ROUTER_END -->
+
+
 
 
 
