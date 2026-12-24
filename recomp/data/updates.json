@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T08:00:30+00:00",
+ "generatedAt": "2026-12-24T06:16:19+00:00",
  "aynConnected": true,
  "stats": {
   "recommended": 17,
@@ -34,21 +34,141 @@
      "installed": {
       "version": "0.3.1-beta",
       "installedAt": "2026-11-05T22:32:00+00:00",
-      "seenAt": "2026-12-21T08:00:23+00:00"
+      "seenAt": "2026-12-24T06:16:07+00:00"
      },
      "live": true,
      "perf": {
-      "score": 71,
+      "score": 58,
       "top": [
+       "Use um de cada vez. Com os dois ligados e 60 fps, a GPU do nosso aparelho chegou ao limite nos lugares mais pesados (14 a 18 ms por quadro) e o jogo ficou em 57 fps na média, com menos fluidez.",
        "Água branca/leitosa na Mali e em GPUs sem heap import (PanVK, Arm Mali, Xclipse, Maleoon): o período de estabilização do Sync lag após cada carregamento (LAGSETTLE) voltou para 300 quadros automaticam…",
-       "High frame rates: Savage Wind's game-logic fixes for 60 and 120 fps are in (1.8.2 and 1.9.0, Recompiled and Native). The UI speed now also follows the real time between frames.",
-       "1% Low no overlay de desempenho. É o fps dos 1% de quadros mais lentos nos últimos 10 s. Ele cai com as travadinhas que uma média estável esconde."
+       "High frame rates: Savage Wind's game-logic fixes for 60 and 120 fps are in (1.8.2 and 1.9.0, Recompiled and Native). The UI speed now also follows the real time between frames."
       ]
      },
-     "latest": "v0.8.2-beta",
-     "latestDate": "2026-12-17T21:57:06Z",
+     "latest": "v0.9.2-beta",
+     "latestDate": "2026-12-24T01:46:33Z",
      "basis": "date",
      "releases": [
+      {
+       "tag": "v0.9.2-beta",
+       "name": "0.9.2-beta",
+       "date": "2026-12-24T01:46:33Z",
+       "pre": true,
+       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.9.2-beta",
+       "highlights": [
+        {
+         "text": "BOTWRecompAndroid-0.9.2-beta-antutu.apk — mesmo app sob o pacote do AnTuTu (com.antutu.ABenchMark), para aparelhos em que o sistema limita os clocks da GPU fora de benchmarks (684). Usa pasta própria …",
+         "tags": [
+          "android",
+          "save"
+         ]
+        },
+        {
+         "text": "Ainda fecha? Abra o app só mais uma vez e mande o botwrecomp-log-previous.txt com o modelo do celular e o driver. Os fechamentos com o driver Turnipv27.0.0-R4-patch (825) são outro erro, ainda sem cau…",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "BOTWRecompAndroid-0.9.2-beta.apk — versão padrão (com.botwrecomp.android). Recomendada para a maioria dos aparelhos.",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Se você colocou LARECOMPGLJOIN=0 em Variáveis do driver por causa disso, pode remover.",
+         "tags": []
+        }
+       ],
+       "more": 0
+      },
+      {
+       "tag": "v0.9.1-beta",
+       "name": "0.9.1-beta",
+       "date": "2026-12-23T15:36:50Z",
+       "pre": true,
+       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.9.1-beta",
+       "highlights": [
+        {
+         "text": "BOTWRecompAndroid-0.9.1-beta-antutu.apk — mesmo app sob o pacote do AnTuTu (com.antutu.ABenchMark), para aparelhos em que o sistema limita os clocks da GPU fora de benchmarks (684). Usa pasta própria …",
+         "tags": [
+          "android",
+          "save"
+         ]
+        },
+        {
+         "text": "BOTWRecompAndroid-0.9.1-beta.apk — versão padrão (com.botwrecomp.android). Recomendada para a maioria dos aparelhos.",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Se você colocou LARECOMPNOGUISPEED=1 em Variáveis do driver por causa disso, pode remover.",
+         "tags": []
+        },
+        {
+         "text": "Abaixo de 30 fps, as animações dos menus agora ficam mais lentas junto com o jogo, em vez de acelerar para compensar.",
+         "tags": []
+        }
+       ],
+       "more": 0
+      },
+      {
+       "tag": "v0.9.0-beta",
+       "name": "0.9.0-beta",
+       "date": "2026-12-22T12:18:34Z",
+       "pre": true,
+       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.9.0-beta",
+       "highlights": [
+        {
+         "text": "Use um de cada vez. Com os dois ligados e 60 fps, a GPU do nosso aparelho chegou ao limite nos lugares mais pesados (14 a 18 ms por quadro) e o jogo ficou em 57 fps na média, com menos fluidez.",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "S2NSR, ampliação pela NPU (Vídeo Upscaler). Uma rede pequena treinada com o BOTW. Só aparece nos Snapdragon 8 Gen 2, 8 Gen 3, 8 Elite e 8 Elite Gen 5. No nosso teste os contornos ficaram mais lisos qu…",
+         "tags": [
+          "android",
+          "graphics"
+         ]
+        },
+        {
+         "text": "BOTWRecompAndroid-0.9.0-beta-antutu.apk — mesmo app sob o pacote do AnTuTu (com.antutu.ABenchMark), para aparelhos em que o sistema limita os clocks da GPU fora de benchmarks (684). Usa pasta própria …",
+         "tags": [
+          "android",
+          "save"
+         ]
+        },
+        {
+         "text": "Turnip: as cópias extras de imagem que vieram na 0.8.1 ficam desligadas por padrão. Numa Adreno 830, em Hateno, a GPU foi de cerca de 14,8 para 13,2 ms por quadro (805).",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Correções na gravação da memória do jogo, que podia ser sobrescrita com dados antigos. É a causa provável do crash da 731, ainda sem confirmação.",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "BOTWRecompAndroid-0.9.0-beta.apk — versão padrão (com.botwrecomp.android). Recomendada para a maioria dos aparelhos.",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "S2NFG, geração de quadros sem Lossless.dll (Vídeo Geração de quadros Gerador). Cria um quadro para cada quadro do jogo com a profundidade e a câmera do próprio jogo, sem atrasar a imagem. O que se mov…",
+         "tags": []
+        },
+        {
+         "text": "Tocar para manter o escudo (ZL) e Tocar para continuar correndo (B): um toque segura o botão até o próximo.",
+         "tags": []
+        }
+       ],
+       "more": 13
+      },
       {
        "tag": "v0.8.2-beta",
        "name": "0.8.2-beta",
@@ -203,180 +323,121 @@
         }
        ],
        "more": 38
-      },
-      {
-       "tag": "v0.7.1-beta",
-       "name": "BOTWRecompAndroid 0.7.1 (beta 58) — vida dos inimigos no co-op",
-       "date": "2026-12-13T12:40:01Z",
-       "pre": true,
-       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.7.1-beta",
-       "highlights": [
-        {
-         "text": "Vida dos inimigos no co-op (733). Quanto mais jogadores na sala, mais vida têm os inimigos compartilhados, como no co-op do Genshin. O anfitrião escolhe em Configurações Multijogador Vida dos inimigos…",
-         "tags": []
-        },
-        {
-         "text": "Todos com a mesma vida. A escolha do anfitrião vale para a sala inteira. Quem entra como convidado vê o valor do anfitrião em cinza.",
-         "tags": []
-        },
-        {
-         "text": "Quando alguém entra no meio da luta, a vida sobe na hora e o dano já feito continua valendo. Quando alguém sai, a vida só desce quando a sala acaba, então uma queda de rede não cura os inimigos.",
-         "tags": []
-        },
-        {
-         "text": "Chefes e Guardiões também escalam: Lynel, Hinox, Talus, Molduga, Pragas e Ganon. Animais e o corpo dos Stal não escalam.",
-         "tags": []
-        },
-        {
-         "text": "Com o PC: é a mesma regra do Enemy life do Savage Wind Co-op 0.6. Antes, quando um PC hospedava com essa opção ligada, o celular ignorava e os inimigos podiam morrer antes no celular. Agora vale nos d…",
-         "tags": []
-        },
-        {
-         "text": "Testado com POCO F7 Ultra hospedando e Redmi Note 12 Pro+ entrando no mesmo mundo: Bokoblins Azuis com 108 de vida (72 x 1,5) nos dois celulares, o dano de cada um chegando ao outro e as mortes nos do…",
-         "tags": []
-        },
-        {
-         "text": "Enemy life in co-op (733). The more players in the room, the more life shared enemies have, like Genshin's co-op. The host picks it in Settings Multiplayer Enemy life: Off, or +25% to +200% for each p…",
-         "tags": []
-        },
-        {
-         "text": "Everyone sees the same life. The host's choice applies to the whole room. A guest sees the host's value, greyed out.",
-         "tags": []
-        }
-       ],
-       "more": 4
-      },
-      {
-       "tag": "v0.7.0-beta",
-       "name": "BOTWRecompAndroid 0.7.0 (beta 57) — 120 fps, co-op com Savage Wind Co-op 0.6 e saves no app Arquivos",
-       "date": "2026-12-12T12:46:14Z",
-       "pre": true,
-       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.7.0-beta",
-       "highlights": [
-        {
-         "text": "Calor a 120 fps. Com 30 fps quando o celular esquenta ligado, a 120 o jogo desce primeiro para 60 e só vai a 30 se continuar quente por mais um minuto.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "Heat at 120 fps. With 30 fps when the phone overheats on, at 120 the game steps to 60 first and goes to 30 only if the phone stays too hot a minute more.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "Overlay. A new Frame rate only style, a 0-100 % background, and a colored frame rate (green, yellow, red). Asked for on Discord.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "Os dados do jogo no app Arquivos (711, 600, 589). O BOTWRecompAndroid aparece como um local no seletor de arquivos do Android (app Arquivos, ZArchiver, MT Manager…). Dá para copiar saves, mods e o cac…",
-         "tags": [
-          "android",
-          "save"
-         ]
-        },
-        {
-         "text": "Diagnóstico. Crash na Mali com render passes (707): o log diz as últimas passadas. Mods de arquivos soltos (703): o log lista cada arquivo trocado e o tamanho.",
-         "tags": [
-          "fix",
-          "graphics"
-         ]
-        },
-        {
-         "text": "The game's data in the Files app (711, 600, 589). BOTWRecompAndroid shows up as a location in Android's file picker (Files, ZArchiver, MT Manager…). Saves, mods and the shader cache can be copied with…",
-         "tags": [
-          "android",
-          "save"
-         ]
-        },
-        {
-         "text": "Diagnostics. Mali crash on render passes (707): the log names the last passes. Loose-file mods (703): the log lists each replaced file and its size.",
-         "tags": [
-          "fix",
-          "graphics"
-         ]
-        },
-        {
-         "text": "Drivers Qualcomm 891.x no Android 15. Esses pacotes não carregavam no Android 15 (faltava uma função do Android 16), e o jogo voltava em silêncio para o driver do sistema. Agora carregam.",
-         "tags": [
-          "android"
-         ]
-        }
-       ],
-       "more": 32
-      },
-      {
-       "tag": "v0.6.5-beta",
-       "name": "BOTWRecompAndroid 0.6.5 (beta 56) — mods do BCML, cheats, cor e 1.6.0 em tela livre",
-       "date": "2026-12-10T16:33:09Z",
-       "pre": true,
-       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.6.5-beta",
-       "highlights": [
-        {
-         "text": "APK com nome do AnTuTu (696, 684). Junto com o APK normal vai o -antutu, o mesmo app com o nome de pacote do AnTuTu. Alguns sistemas mantêm o clock da GPU mais alto para benchmarks (um POCO X8 Pro foi…",
-         "tags": [
-          "perf",
-          "android"
-         ]
-        },
-        {
-         "text": "Driver badge in the overlay (710). The performance overlay names the driver you chose in drivers/ in an orange badge (TURNIP, PANVK, RADV…). With the system driver, no orange badge.",
-         "tags": [
-          "perf",
-          "android"
-         ]
-        },
-        {
-         "text": "AnTuTu-named APK (696, 684). Next to the normal APK comes -antutu, the same app under AnTuTu's package name. Some systems keep GPU clocks higher for benchmarks (a POCO X8 Pro went from 45 to 60 fps). …",
-         "tags": [
-          "perf",
-          "android"
-         ]
-        },
-        {
-         "text": "Geração de quadros (679). Um quadro lento isolado não desliga mais a geração de quadros por um segundo (o pisca-pisca a 15–20 fps). Relato no Discord.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "Frame generation (679). A single slow frame no longer turns frame generation off for a second (the flicker at 15–20 fps). Reported on Discord.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "BCML mods (.bnp, Switch) (695, 708). On the Mods page, Import a .bnp file (BCML) imports a BCML mod. At each game start, the .bnp mods that are on are merged with your game files: packs (nested ones t…",
-         "tags": [
-          "fix",
-          "save"
-         ]
-        },
-        {
-         "text": "Saves that survive a crash (697). If the phone freezes or powers off in the middle of a save, the save goes back to the last complete one instead of coming back empty or half written. Idea from Peanut…",
-         "tags": [
-          "fix",
-          "save"
-         ]
-        },
-        {
-         "text": "Controls (698, 370). New Anti dead zone option for the sticks (Controls, under Stick dead zone). Controllers SDL doesn't recognise are now read from Android's own events (right stick, triggers and d-p…",
-         "tags": [
-          "android",
-          "controller"
-         ]
-        }
-       ],
-       "more": 20
       }
      ],
      "olderHidden": 24,
      "newerPre": null,
      "status": "recommended",
      "reason": "30 nouvelles versions · spécifique Android, Performances, Correctifs, Compatibilité"
+    }
+   ]
+  },
+  {
+   "id": "nxnative",
+   "name": "nxnative (OoT natif Mac)",
+   "kind": "recomp",
+   "sys": "Zelda Ocarina of Time (Switch 2)",
+   "repo": "https://github.com/seedds/nxnative",
+   "notesUrl": null,
+   "rebuild": true,
+   "targets": [
+    {
+     "device": "mac",
+     "label": null,
+     "installed": {
+      "version": "a00f03b",
+      "installedAt": "2026-11-08T14:21:34+08:00",
+      "seenAt": "2026-12-20T08:30:29+00:00"
+     },
+     "live": false,
+     "latest": "4ceb438",
+     "latestDate": "2026-12-24T05:57:18Z",
+     "basis": "commit",
+     "newerPre": null,
+     "releases": [
+      {
+       "tag": "3157 commits",
+       "name": "Nouveaux commits sur main",
+       "date": "2026-12-24T05:57:18Z",
+       "pre": false,
+       "url": "https://github.com/seedds/nxnative/compare/a00f03b...main",
+       "highlights": [
+        {
+         "text": "host/fpslock: add structural CryEngine 60 fps support for Kingdom Come: Deliverance",
+         "tags": [
+          "perf",
+          "compat"
+         ]
+        },
+        {
+         "text": "fpslock/katana: support native MaxFPSType enum for 60 fps",
+         "tags": [
+          "perf",
+          "compat"
+         ]
+        },
+        {
+         "text": "games/tinykin: add profile for 0100A73016576000 (1.1.1, 60 fps)",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games/30xx: add profile for 010059B017F9E000 (1.3.6, 60 fps)",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games/velocity-2x: add profile for 010002800B818000 (1.0.10, 60 fps)",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games/bustafellows: add profile for 0100A9101418C000 (1.0.3, 60 fps)",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games/bustafellows-season2: add profile for 0100F6F0207CC000 (1.0.3, 60 fps)",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games/grindstone: add profile for 0100538012496000 (1.1.35, 60 fps)",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games/zenonia-1: add profile for 01006BE029808000 (1.1.1, 60 fps)",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games/cities-skylines: add profile for 0100D8800B87C000 (1.0.3.37670, 60 fps)",
+         "tags": [
+          "perf"
+         ]
+        }
+       ],
+       "more": 228
+      }
+     ],
+     "perf": {
+      "score": 23,
+      "top": [
+       "host/fpslock: add structural CryEngine 60 fps support for Kingdom Come: Deliverance",
+       "fpslock/katana: support native MaxFPSType enum for 60 fps",
+       "games/tinykin: add profile for 0100A73016576000 (1.1.1, 60 fps)"
+      ]
+     },
+     "status": "recommended",
+     "reason": "3157 commits depuis ta compilation · Performances, Compatibilité"
     }
    ]
   },
@@ -395,7 +456,7 @@
      "installed": {
       "version": "0.5.1",
       "installedAt": "2026-11-11T10:39:01+00:00",
-      "seenAt": "2026-12-21T08:00:22+00:00"
+      "seenAt": "2026-12-24T06:16:06+00:00"
      },
      "live": true,
      "perf": {
@@ -717,7 +778,7 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "devel-build",
-      "date": "2026-12-20T22:28:40Z",
+      "date": "2026-12-21T22:34:58Z",
       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
      },
      "status": "recommended",
@@ -729,7 +790,7 @@
      "installed": {
       "version": "0.5.0",
       "installedAt": "2026-11-05T16:42:04+00:00",
-      "seenAt": "2026-12-21T08:00:22+00:00"
+      "seenAt": "2026-12-24T06:16:06+00:00"
      },
      "live": true,
      "perf": {
@@ -1115,119 +1176,11 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "devel-build",
-      "date": "2026-12-20T22:28:40Z",
+      "date": "2026-12-21T22:34:58Z",
       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
      },
      "status": "recommended",
      "reason": "6 nouvelles versions · spécifique Android, Performances, Correctifs, Graphismes"
-    }
-   ]
-  },
-  {
-   "id": "nxnative",
-   "name": "nxnative (OoT natif Mac)",
-   "kind": "recomp",
-   "sys": "Zelda Ocarina of Time (Switch 2)",
-   "repo": "https://github.com/seedds/nxnative",
-   "notesUrl": null,
-   "rebuild": true,
-   "targets": [
-    {
-     "device": "mac",
-     "label": null,
-     "installed": {
-      "version": "a00f03b",
-      "installedAt": "2026-11-08T14:21:34+08:00",
-      "seenAt": "2026-12-20T08:30:29+00:00"
-     },
-     "live": false,
-     "latest": "1edad36",
-     "latestDate": "2026-12-21T07:28:54Z",
-     "basis": "commit",
-     "newerPre": null,
-     "releases": [
-      {
-       "tag": "3016 commits",
-       "name": "Nouveaux commits sur main",
-       "date": "2026-12-21T07:28:54Z",
-       "pre": false,
-       "url": "https://github.com/seedds/nxnative/compare/a00f03b...main",
-       "highlights": [
-        {
-         "text": "fpslock/katana: support native MaxFPSType enum for 60 fps",
-         "tags": [
-          "perf",
-          "compat"
-         ]
-        },
-        {
-         "text": "tools/rewriter: scale BF2 simulation, SceneView, events and Tiger! Tiger! for 60 fps",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/010023201421E000: port Atelier Firis DX 1.0.4 at 60 fps",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/0100C4C00E73E000: port Moving Out 1.0.6 at 60 fps",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "gfx/nvn,tools/fps: radix gmem_map, structural Anvil 60 fps, and submission-scoped pool floor",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/01001C700873E000: port GOD EATER 3 2.5.1 at 60 fps",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "game: Life is Strange Remastered 1.0.1 profile at 60 fps",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games: add Moving Out 2 1.3.315 profile at 60 fps",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games: enable 60 fps display pacing for Cricket 24",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/lies-of-p: target 60 fps with the shared Unreal limiter",
-         "tags": [
-          "perf"
-         ]
-        }
-       ],
-       "more": 230
-      }
-     ],
-     "perf": {
-      "score": 18,
-      "top": [
-       "fpslock/katana: support native MaxFPSType enum for 60 fps",
-       "tools/rewriter: scale BF2 simulation, SceneView, events and Tiger! Tiger! for 60 fps",
-       "games/010023201421E000: port Atelier Firis DX 1.0.4 at 60 fps"
-      ]
-     },
-     "status": "recommended",
-     "reason": "3016 commits depuis ta compilation · Performances, Compatibilité"
     }
    ]
   },
@@ -1246,7 +1199,7 @@
      "installed": {
       "version": "2126.2",
       "installedAt": "2026-10-08T21:50:54+00:00",
-      "seenAt": "2026-12-21T08:00:04+00:00"
+      "seenAt": "2026-12-24T06:15:43+00:00"
      },
      "live": true,
      "perf": {
@@ -1476,7 +1429,7 @@
      "installed": {
       "version": "2126.2-vanilla",
       "installedAt": "2026-11-11T10:38:13+00:00",
-      "seenAt": "2026-12-21T08:00:04+00:00"
+      "seenAt": "2026-12-24T06:15:43+00:00"
      },
      "live": true,
      "perf": {
@@ -1717,7 +1670,7 @@
      "installed": {
       "version": "2.0.3",
       "installedAt": "2026-11-06T05:36:58+00:00",
-      "seenAt": "2026-12-21T08:00:21+00:00"
+      "seenAt": "2026-12-24T06:16:04+00:00"
      },
      "live": true,
      "perf": {
@@ -1800,7 +1753,7 @@
      "installed": {
       "version": "0.1.0",
       "installedAt": "2026-07-28T07:05:23+00:00",
-      "seenAt": "2026-12-21T08:00:21+00:00"
+      "seenAt": "2026-12-24T06:16:04+00:00"
      },
      "live": true,
      "perf": {
@@ -2149,7 +2102,7 @@
      "installed": {
       "version": "1.4.0",
       "installedAt": "2026-11-11T10:38:35+00:00",
-      "seenAt": "2026-12-21T08:00:20+00:00"
+      "seenAt": "2026-12-24T06:16:02+00:00"
      },
      "live": true,
      "perf": {
@@ -2316,7 +2269,7 @@
      "installed": {
       "version": "0.1-12442-gdd4a0eb77",
       "installedAt": "2026-10-25T01:51:16+00:00",
-      "seenAt": "2026-12-21T08:00:17+00:00"
+      "seenAt": "2026-12-24T06:15:59+00:00"
      },
      "live": true,
      "perf": {
@@ -2715,7 +2668,7 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "preview",
-      "date": "2026-12-21T05:44:55Z",
+      "date": "2026-12-24T05:24:38Z",
       "url": "https://github.com/stenzek/duckstation/releases/tag/preview"
      },
      "status": "recommended",
@@ -2738,7 +2691,7 @@
      "installed": {
       "version": "1.3.4",
       "installedAt": "2026-11-05T22:32:10+00:00",
-      "seenAt": "2026-12-21T08:00:12+00:00"
+      "seenAt": "2026-12-24T06:15:51+00:00"
      },
      "live": true,
      "perf": {
@@ -3264,7 +3217,7 @@
      "installed": {
       "version": "2.0.2",
       "installedAt": "2026-11-05T22:41:43+00:00",
-      "seenAt": "2026-12-21T08:00:28+00:00"
+      "seenAt": "2026-12-24T06:16:18+00:00"
      },
      "live": true,
      "perf": {
@@ -3430,15 +3383,15 @@
       "seenAt": "2026-12-20T08:30:27+00:00"
      },
      "live": false,
-     "latest": "c8d0187",
-     "latestDate": "2026-12-20T21:46:00Z",
+     "latest": "2a0dc18",
+     "latestDate": "2026-12-23T22:43:36Z",
      "basis": "commit",
      "newerPre": null,
      "releases": [
       {
-       "tag": "8 commits",
+       "tag": "10 commits",
        "name": "Nouveaux commits sur main",
-       "date": "2026-12-20T21:46:00Z",
+       "date": "2026-12-23T22:43:36Z",
        "pre": false,
        "url": "https://github.com/ly05010419/MacNativeGames/compare/5843ee5...main",
        "highlights": [
@@ -3450,11 +3403,26 @@
          ]
         },
         {
+         "text": "fix: Breath of the Wild mods: the flags and the save list are merged entry by entry",
+         "tags": [
+          "focus",
+          "fix",
+          "save"
+         ]
+        },
+        {
          "text": "fix(botw): the 1.9.0 graphics heap keeps the game's own ratio to the picture",
          "tags": [
           "focus",
           "fix",
           "graphics"
+         ]
+        },
+        {
+         "text": "fix: Breath of the Wild NS2 no longer runs out of memory during a movie",
+         "tags": [
+          "focus",
+          "fix"
          ]
         },
         {
@@ -3506,7 +3474,7 @@
       ]
      },
      "status": "recommended",
-     "reason": "8 commits sur ton jeu depuis ta compilation · spécifique Mac, Performances, Correctifs, Graphismes"
+     "reason": "10 commits sur ton jeu depuis ta compilation · spécifique Mac, Performances, Correctifs, Graphismes"
     }
    ]
   },
@@ -3638,17 +3606,31 @@
      "installed": {
       "version": "1.20.4",
       "installedAt": "2026-05-16T12:44:42+00:00",
-      "seenAt": "2026-12-21T08:00:18+00:00"
+      "seenAt": "2026-12-24T06:16:00+00:00"
      },
      "live": true,
      "perf": {
       "score": 0,
       "top": []
      },
-     "latest": "v2.0.1",
-     "latestDate": "2026-12-16T20:55:29Z",
+     "latest": "v2.0.2",
+     "latestDate": "2026-12-22T18:07:30Z",
      "basis": "version",
      "releases": [
+      {
+       "tag": "v2.0.2",
+       "name": "v2.0.2",
+       "date": "2026-12-22T18:07:30Z",
+       "pre": false,
+       "url": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0.2",
+       "highlights": [
+        {
+         "text": "PPSSPP is a cross-platform PSP emulator. See the release announcement for what's new, and the downloads page for all platforms.",
+         "tags": []
+        }
+       ],
+       "more": 0
+      },
       {
        "tag": "v2.0.1",
        "name": "v2.0.1",
@@ -3691,7 +3673,7 @@
      "olderHidden": 0,
      "newerPre": null,
      "status": "recommended",
-     "reason": "2 nouvelles versions · spécifique Mac"
+     "reason": "3 nouvelles versions · spécifique Mac"
     },
     {
      "device": "ayn",
@@ -3699,17 +3681,31 @@
      "installed": {
       "version": "v1.20.4",
       "installedAt": "2026-06-23T09:50:03+00:00",
-      "seenAt": "2026-12-21T08:00:18+00:00"
+      "seenAt": "2026-12-24T06:16:00+00:00"
      },
      "live": true,
      "perf": {
       "score": 0,
       "top": []
      },
-     "latest": "v2.0.1",
-     "latestDate": "2026-12-16T20:55:29Z",
+     "latest": "v2.0.2",
+     "latestDate": "2026-12-22T18:07:30Z",
      "basis": "version",
      "releases": [
+      {
+       "tag": "v2.0.2",
+       "name": "v2.0.2",
+       "date": "2026-12-22T18:07:30Z",
+       "pre": false,
+       "url": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0.2",
+       "highlights": [
+        {
+         "text": "PPSSPP is a cross-platform PSP emulator. See the release announcement for what's new, and the downloads page for all platforms.",
+         "tags": []
+        }
+       ],
+       "more": 0
+      },
       {
        "tag": "v2.0.1",
        "name": "v2.0.1",
@@ -3752,7 +3748,7 @@
      "olderHidden": 0,
      "newerPre": null,
      "status": "optional",
-     "reason": "2 nouvelles versions"
+     "reason": "3 nouvelles versions"
     }
    ]
   },
@@ -3771,7 +3767,7 @@
      "installed": {
       "version": "2.41",
       "installedAt": "2026-08-06T05:58:30+00:00",
-      "seenAt": "2026-12-21T08:00:15+00:00"
+      "seenAt": "2026-12-24T06:15:55+00:00"
      },
      "live": true,
      "perf": {
@@ -3832,7 +3828,7 @@
      "installed": {
       "version": "2609a",
       "installedAt": "2026-10-08T01:08:05+00:00",
-      "seenAt": "2026-12-21T08:00:09+00:00"
+      "seenAt": "2026-12-24T06:15:48+00:00"
      },
      "live": true,
      "perf": {
@@ -3864,7 +3860,7 @@
      "installed": {
       "version": "2606",
       "installedAt": "2026-06-25T15:35:59+00:00",
-      "seenAt": "2026-12-21T08:00:09+00:00"
+      "seenAt": "2026-12-24T06:15:48+00:00"
      },
      "live": true,
      "perf": {
@@ -3934,7 +3930,7 @@
      "installed": {
       "version": "0.0.43",
       "installedAt": "2026-10-30T13:26:30+00:00",
-      "seenAt": "2026-12-21T08:00:15+00:00"
+      "seenAt": "2026-12-24T06:15:55+00:00"
      },
      "live": true,
      "perf": {
@@ -3990,7 +3986,7 @@
      "installed": {
       "version": "2.6.0",
       "installedAt": "2025-02-06T12:03:46+00:00",
-      "seenAt": "2026-12-21T08:00:10+00:00"
+      "seenAt": "2026-12-24T06:15:49+00:00"
      },
      "live": true,
      "perf": {
@@ -4023,7 +4019,7 @@
      "installed": {
       "version": "1f6734c",
       "installedAt": "2026-06-23T09:48:51+00:00",
-      "seenAt": "2026-12-21T08:00:11+00:00"
+      "seenAt": "2026-12-24T06:15:51+00:00"
      },
      "live": true,
      "perf": {
@@ -4056,7 +4052,7 @@
      "installed": {
       "version": "2.4.1",
       "installedAt": "2023-12-30T00:16:26+00:00",
-      "seenAt": "2026-12-21T08:00:20+00:00"
+      "seenAt": "2026-12-24T06:16:02+00:00"
      },
      "live": true,
      "perf": {
@@ -4089,7 +4085,7 @@
      "installed": {
       "version": "v2.8.2",
       "installedAt": "2026-09-04T16:20:46+00:00",
-      "seenAt": "2026-12-21T08:00:14+00:00"
+      "seenAt": "2026-12-24T06:15:54+00:00"
      },
      "live": true,
      "perf": {
@@ -4102,9 +4098,9 @@
      "releases": [],
      "olderHidden": 0,
      "newerPre": {
-      "tag": "v2.9.249",
-      "date": "2026-12-21T06:30:26Z",
-      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.249"
+      "tag": "v2.9.263",
+      "date": "2026-12-23T22:20:31Z",
+      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.263"
      },
      "status": "uptodate",
      "reason": "Tu as la dernière version."
@@ -4126,7 +4122,7 @@
      "installed": {
       "version": "1.22.2",
       "installedAt": "2025-11-20T02:38:16+00:00",
-      "seenAt": "2026-12-21T08:00:19+00:00"
+      "seenAt": "2026-12-24T06:16:01+00:00"
      },
      "live": true,
      "perf": {
@@ -4148,7 +4144,7 @@
      "installed": {
       "version": "1.22.2_GIT",
       "installedAt": "2026-06-23T09:50:39+00:00",
-      "seenAt": "2026-12-21T08:00:19+00:00"
+      "seenAt": "2026-12-24T06:16:01+00:00"
      },
      "live": true,
      "perf": {
@@ -4181,7 +4177,7 @@
      "installed": {
       "version": "20250425",
       "installedAt": "2026-06-23T09:50:15+00:00",
-      "seenAt": "2026-12-21T08:00:16+00:00"
+      "seenAt": "2026-12-24T06:15:56+00:00"
      },
      "live": true,
      "perf": {
@@ -4214,7 +4210,7 @@
      "installed": {
       "version": "2.1.0",
       "installedAt": "2026-11-05T22:18:36+00:00",
-      "seenAt": "2026-12-21T08:00:29+00:00"
+      "seenAt": "2026-12-24T06:16:18+00:00"
      },
      "live": true,
      "perf": {
@@ -4247,7 +4243,7 @@
      "installed": {
       "version": "0b11201",
       "installedAt": "2026-08-27T07:15:30+00:00",
-      "seenAt": "2026-12-21T08:00:17+00:00"
+      "seenAt": "2026-12-24T06:15:57+00:00"
      },
      "live": true,
      "perf": {
