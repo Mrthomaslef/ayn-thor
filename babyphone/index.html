@@ -99,10 +99,10 @@
   <!-- ACCUEIL -->
   <section id="home">
     <div class="tiles">
-      <button class="tile" data-role="baby"><div class="ico">👶</div><div><b>Côté bébé</b><span>À lancer sur l'AYN Thor, posé près d'Émile</span></div></button>
+      <button class="tile" data-role="baby"><div class="ico">👶</div><div><b>Côté bébé</b><span>À lancer sur l'AYN Thor, posé près du lit</span></div></button>
       <button class="tile" data-role="parent"><div class="ico">📱</div><div><b>Côté parent</b><span>À lancer sur l'iPhone pour écouter</span></div></button>
     </div>
-    <p class="mut" style="margin-top:16px">Les deux appareils se relient directement (WebRTC chiffré), en Wi-Fi ou en 4G/5G. Plusieurs iPhones (Thomas + Marie) peuvent écouter en même temps.</p>
+    <p class="mut" style="margin-top:16px">Les deux appareils se relient directement (WebRTC chiffré), en Wi-Fi ou en 4G/5G. Plusieurs iPhones peuvent écouter en même temps.</p>
   </section>
 
   <!-- BÉBÉ -->
@@ -141,7 +141,7 @@
       <div class="mut" style="margin-bottom:8px">Code affiché sur l'AYN Thor</div>
       <input type="text" id="pCode" maxlength="9" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX">
       <div style="height:12px"></div>
-      <button class="btn" id="pStart">🎧 Écouter Émile</button>
+      <button class="btn" id="pStart">🎧 Écouter la chambre</button>
     </div>
     <div id="pLive" class="hidden">
       <div class="card pcard">
@@ -371,7 +371,7 @@ $("bStart").addEventListener("click", async () => {
       bHist.push(bPeak >= bThr ? 1 : 0); if (bHist.length > 8) bHist.shift();
       if (bHist.reduce((a, b) => a + b, 0) >= 3 && Date.now() - bLastNotif > NOTIF_COOLDOWN) {
         bLastNotif = Date.now(); bHist = [];
-        babyNotify("👶 Émile fait du bruit", "Bruit fort dans la chambre à " + hhmm() + " (niveau " + Math.round(bPeak) + "/100)", 5, "baby,loud_sound");
+        babyNotify("👶 Bébé fait du bruit", "Bruit fort dans la chambre à " + hhmm() + " (niveau " + Math.round(bPeak) + "/100)", 5, "baby,loud_sound");
       }
       if (bBattery && bBattery.level <= 0.15 && !bBattery.charging && !bLowBatSent) {
         bLowBatSent = true; babyNotify("🔋 Batterie AYN faible", "Batterie à " + Math.round(bBattery.level * 100) + " % : branche l'AYN Thor", 4, "battery");
@@ -647,7 +647,7 @@ function onBabyData(d) {
   $("pFace").textContent = d.v >= thr ? "😭" : d.v >= thr * 0.6 ? "😕" : "😴";
   if (pOver >= 3 && !pAlertOn) {
     pAlertOn = true; document.body.classList.add("alert");
-    if (Date.now() - pLastAlert > 20000) { beep("cry"); log("😭 Émile fait du bruit (niveau " + d.v + ")"); }
+    if (Date.now() - pLastAlert > 20000) { beep("cry"); log("😭 Bébé fait du bruit (niveau " + d.v + ")"); }
     pLastAlert = Date.now();
   }
   if (pAlertOn && pOver === 0) { pAlertOn = false; document.body.classList.remove("alert"); }
