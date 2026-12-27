@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T06:16:19+00:00",
+ "generatedAt": "2026-12-27T06:37:19+00:00",
  "aynConnected": true,
  "stats": {
   "recommended": 17,
@@ -34,7 +34,7 @@
      "installed": {
       "version": "0.3.1-beta",
       "installedAt": "2026-11-05T22:32:00+00:00",
-      "seenAt": "2026-12-24T06:16:07+00:00"
+      "seenAt": "2026-12-27T06:37:12+00:00"
      },
      "live": true,
      "perf": {
@@ -333,115 +333,6 @@
    ]
   },
   {
-   "id": "nxnative",
-   "name": "nxnative (OoT natif Mac)",
-   "kind": "recomp",
-   "sys": "Zelda Ocarina of Time (Switch 2)",
-   "repo": "https://github.com/seedds/nxnative",
-   "notesUrl": null,
-   "rebuild": true,
-   "targets": [
-    {
-     "device": "mac",
-     "label": null,
-     "installed": {
-      "version": "a00f03b",
-      "installedAt": "2026-11-08T14:21:34+08:00",
-      "seenAt": "2026-12-20T08:30:29+00:00"
-     },
-     "live": false,
-     "latest": "4ceb438",
-     "latestDate": "2026-12-24T05:57:18Z",
-     "basis": "commit",
-     "newerPre": null,
-     "releases": [
-      {
-       "tag": "3157 commits",
-       "name": "Nouveaux commits sur main",
-       "date": "2026-12-24T05:57:18Z",
-       "pre": false,
-       "url": "https://github.com/seedds/nxnative/compare/a00f03b...main",
-       "highlights": [
-        {
-         "text": "host/fpslock: add structural CryEngine 60 fps support for Kingdom Come: Deliverance",
-         "tags": [
-          "perf",
-          "compat"
-         ]
-        },
-        {
-         "text": "fpslock/katana: support native MaxFPSType enum for 60 fps",
-         "tags": [
-          "perf",
-          "compat"
-         ]
-        },
-        {
-         "text": "games/tinykin: add profile for 0100A73016576000 (1.1.1, 60 fps)",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/30xx: add profile for 010059B017F9E000 (1.3.6, 60 fps)",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/velocity-2x: add profile for 010002800B818000 (1.0.10, 60 fps)",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/bustafellows: add profile for 0100A9101418C000 (1.0.3, 60 fps)",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/bustafellows-season2: add profile for 0100F6F0207CC000 (1.0.3, 60 fps)",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/grindstone: add profile for 0100538012496000 (1.1.35, 60 fps)",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/zenonia-1: add profile for 01006BE029808000 (1.1.1, 60 fps)",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/cities-skylines: add profile for 0100D8800B87C000 (1.0.3.37670, 60 fps)",
-         "tags": [
-          "perf"
-         ]
-        }
-       ],
-       "more": 228
-      }
-     ],
-     "perf": {
-      "score": 23,
-      "top": [
-       "host/fpslock: add structural CryEngine 60 fps support for Kingdom Come: Deliverance",
-       "fpslock/katana: support native MaxFPSType enum for 60 fps",
-       "games/tinykin: add profile for 0100A73016576000 (1.1.1, 60 fps)"
-      ]
-     },
-     "status": "recommended",
-     "reason": "3157 commits depuis ta compilation · Performances, Compatibilité"
-    }
-   ]
-  },
-  {
    "id": "wwhd",
    "name": "Wind Waker HD Recomp",
    "kind": "recomp",
@@ -456,7 +347,7 @@
      "installed": {
       "version": "0.5.1",
       "installedAt": "2026-11-11T10:39:01+00:00",
-      "seenAt": "2026-12-24T06:16:06+00:00"
+      "seenAt": "2026-12-27T06:37:11+00:00"
      },
      "live": true,
      "perf": {
@@ -778,7 +669,7 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "devel-build",
-      "date": "2026-12-21T22:34:58Z",
+      "date": "2026-12-27T01:43:49Z",
       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
      },
      "status": "recommended",
@@ -790,7 +681,7 @@
      "installed": {
       "version": "0.5.0",
       "installedAt": "2026-11-05T16:42:04+00:00",
-      "seenAt": "2026-12-24T06:16:06+00:00"
+      "seenAt": "2026-12-27T06:37:11+00:00"
      },
      "live": true,
      "perf": {
@@ -1176,11 +1067,122 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "devel-build",
-      "date": "2026-12-21T22:34:58Z",
+      "date": "2026-12-27T01:43:49Z",
       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
      },
      "status": "recommended",
      "reason": "6 nouvelles versions · spécifique Android, Performances, Correctifs, Graphismes"
+    }
+   ]
+  },
+  {
+   "id": "nxnative",
+   "name": "nxnative (OoT natif Mac)",
+   "kind": "recomp",
+   "sys": "Zelda Ocarina of Time (Switch 2)",
+   "repo": "https://github.com/seedds/nxnative",
+   "notesUrl": null,
+   "rebuild": true,
+   "targets": [
+    {
+     "device": "mac",
+     "label": null,
+     "installed": {
+      "version": "a00f03b",
+      "installedAt": "2026-11-08T14:21:34+08:00",
+      "seenAt": "2026-12-20T08:30:29+00:00"
+     },
+     "live": false,
+     "latest": "3348825",
+     "latestDate": "2026-12-27T05:01:06Z",
+     "basis": "commit",
+     "newerPre": null,
+     "releases": [
+      {
+       "tag": "3295 commits",
+       "name": "Nouveaux commits sur main",
+       "date": "2026-12-27T05:01:06Z",
+       "pre": false,
+       "url": "https://github.com/seedds/nxnative/compare/a00f03b...main",
+       "highlights": [
+        {
+         "text": "games/sword-shield: fix 60 fps battle, text, and input timing structurally",
+         "tags": [
+          "perf",
+          "fix",
+          "controller"
+         ]
+        },
+        {
+         "text": "host/rewriter: unlock Katana 20-byte FPS table mode and fix worker wake race",
+         "tags": [
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "games/sword-shield: fix 60 fps cutscene timing and material atlas flicker",
+         "tags": [
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "tools/check_ci: speed up pre-push checks and share worktree caches",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games/tinykin: add profile for 0100A73016576000 (1.1.1, 60 fps)",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games/30xx: add profile for 010059B017F9E000 (1.3.6, 60 fps)",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games/velocity-2x: add profile for 010002800B818000 (1.0.10, 60 fps)",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games/bustafellows: add profile for 0100A9101418C000 (1.0.3, 60 fps)",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games/bustafellows-season2: add profile for 0100F6F0207CC000 (1.0.3, 60 fps)",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games/grindstone: add profile for 0100538012496000 (1.1.35, 60 fps)",
+         "tags": [
+          "perf"
+         ]
+        }
+       ],
+       "more": 231
+      }
+     ],
+     "perf": {
+      "score": 15,
+      "top": [
+       "games/sword-shield: fix 60 fps battle, text, and input timing structurally",
+       "host/rewriter: unlock Katana 20-byte FPS table mode and fix worker wake race",
+       "games/sword-shield: fix 60 fps cutscene timing and material atlas flicker"
+      ]
+     },
+     "status": "recommended",
+     "reason": "3295 commits depuis ta compilation · Performances, Correctifs, Manettes"
     }
    ]
   },
@@ -1199,7 +1201,7 @@
      "installed": {
       "version": "2126.2",
       "installedAt": "2026-10-08T21:50:54+00:00",
-      "seenAt": "2026-12-24T06:15:43+00:00"
+      "seenAt": "2026-12-27T06:36:53+00:00"
      },
      "live": true,
      "perf": {
@@ -1429,7 +1431,7 @@
      "installed": {
       "version": "2126.2-vanilla",
       "installedAt": "2026-11-11T10:38:13+00:00",
-      "seenAt": "2026-12-24T06:15:43+00:00"
+      "seenAt": "2026-12-27T06:36:53+00:00"
      },
      "live": true,
      "perf": {
@@ -1670,7 +1672,7 @@
      "installed": {
       "version": "2.0.3",
       "installedAt": "2026-11-06T05:36:58+00:00",
-      "seenAt": "2026-12-24T06:16:04+00:00"
+      "seenAt": "2026-12-27T06:37:10+00:00"
      },
      "live": true,
      "perf": {
@@ -1753,7 +1755,7 @@
      "installed": {
       "version": "0.1.0",
       "installedAt": "2026-07-28T07:05:23+00:00",
-      "seenAt": "2026-12-24T06:16:04+00:00"
+      "seenAt": "2026-12-27T06:37:10+00:00"
      },
      "live": true,
      "perf": {
@@ -2102,7 +2104,7 @@
      "installed": {
       "version": "1.4.0",
       "installedAt": "2026-11-11T10:38:35+00:00",
-      "seenAt": "2026-12-24T06:16:02+00:00"
+      "seenAt": "2026-12-27T06:37:09+00:00"
      },
      "live": true,
      "perf": {
@@ -2245,9 +2247,9 @@
      ],
      "olderHidden": 0,
      "newerPre": {
-      "tag": "v1.4.2-prerelease",
-      "date": "2026-12-03T13:29:10Z",
-      "url": "https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.2-prerelease"
+      "tag": "v1.4.3-prerelease",
+      "date": "2026-12-25T15:20:14Z",
+      "url": "https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.3-prerelease"
      },
      "status": "recommended",
      "reason": "2 nouvelles versions · spécifique Android, Performances, Correctifs, Compatibilité"
@@ -2269,7 +2271,7 @@
      "installed": {
       "version": "0.1-12442-gdd4a0eb77",
       "installedAt": "2026-10-25T01:51:16+00:00",
-      "seenAt": "2026-12-24T06:15:59+00:00"
+      "seenAt": "2026-12-27T06:37:07+00:00"
      },
      "live": true,
      "perf": {
@@ -2281,15 +2283,77 @@
       ]
      },
      "latest": "latest",
-     "latestDate": "2026-12-18T03:14:15Z",
+     "latestDate": "2026-12-26T03:04:07Z",
      "basis": "version",
      "releases": [
       {
        "tag": "latest",
        "name": "Stable Release",
-       "date": "2026-12-18T03:14:15Z",
+       "date": "2026-12-26T03:04:07Z",
        "pre": false,
        "url": "https://github.com/stenzek/duckstation/releases/tag/latest",
+       "highlights": [
+        {
+         "text": "GPU/HW: Fix flipped textured rectangles at 1x",
+         "tags": [
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "GPU/HW: Fix stale VRAM reads when falling back from texture cache",
+         "tags": [
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "GPU/HW: Fix broken textures after disabling PGXP",
+         "tags": [
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "GPU/HW: Fix color interpolation after enabling texture correction",
+         "tags": [
+          "fix",
+          "graphics"
+         ]
+        },
+        {
+         "text": "GameList: Support category properties",
+         "tags": [
+          "compat"
+         ]
+        },
+        {
+         "text": "Qt: Define fixed Sort By menu actions in mainwindow.ui",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "GameList: Fix custom properties of games in relative scan directories",
+         "tags": [
+          "fix"
+         ]
+        },
+        {
+         "text": "GPU/HW: List the hash of the duplicate texture when loading",
+         "tags": [
+          "graphics"
+         ]
+        }
+       ],
+       "more": 85
+      },
+      {
+       "tag": "v0.1-13282",
+       "name": "v0.1-13282",
+       "date": "2026-12-18T03:14:15Z",
+       "pre": false,
+       "url": "https://github.com/stenzek/duckstation/releases/tag/v0.1-13282",
        "highlights": [
         {
          "text": "GameDB: Disable fast forward memory card access for Vagrant Story, increase cdromMaxReadSpeedupCycles for Discworld I/II (3846)",
@@ -2596,83 +2660,16 @@
         }
        ],
        "more": 127
-      },
-      {
-       "tag": "v0.1-12640",
-       "name": "v0.1-12640",
-       "date": "2026-11-19T02:54:55Z",
-       "pre": false,
-       "url": "https://github.com/stenzek/duckstation/releases/tag/v0.1-12640",
-       "highlights": [
-        {
-         "text": "MetalDevice: Fix renderer correctness issues and enable compute",
-         "tags": [
-          "fix",
-          "mac",
-          "graphics"
-         ]
-        },
-        {
-         "text": "FullscreenUI: Fix ForceKeyNavEnabled() clobbering gamepad nav source",
-         "tags": [
-          "fix",
-          "controller"
-         ]
-        },
-        {
-         "text": "SDLInputSource: Fix sensor enable early return",
-         "tags": [
-          "fix",
-          "controller"
-         ]
-        },
-        {
-         "text": "FullscreenUI: Fix clear binding button clearing all",
-         "tags": [
-          "fix",
-          "controller"
-         ]
-        },
-        {
-         "text": "InputManager: Device notification fixes",
-         "tags": [
-          "fix",
-          "controller"
-         ]
-        },
-        {
-         "text": "Regtest: Support queued controller input",
-         "tags": [
-          "compat",
-          "controller"
-         ]
-        },
-        {
-         "text": "MemoryCard: Fix OSD icon on first save",
-         "tags": [
-          "fix",
-          "save"
-         ]
-        },
-        {
-         "text": "Qt: Attach memory card editor import/extract icon menus to buttons",
-         "tags": [
-          "controller",
-          "save"
-         ]
-        }
-       ],
-       "more": 183
       }
      ],
-     "olderHidden": 0,
+     "olderHidden": 1,
      "newerPre": {
       "tag": "preview",
-      "date": "2026-12-24T05:24:38Z",
+      "date": "2026-12-27T03:54:53Z",
       "url": "https://github.com/stenzek/duckstation/releases/tag/preview"
      },
      "status": "recommended",
-     "reason": "6 nouvelles versions · spécifique Mac, Performances, Correctifs, Compatibilité"
+     "reason": "7 nouvelles versions · spécifique Mac, Performances, Correctifs, Compatibilité"
     }
    ]
   },
@@ -2691,7 +2688,7 @@
      "installed": {
       "version": "1.3.4",
       "installedAt": "2026-11-05T22:32:10+00:00",
-      "seenAt": "2026-12-24T06:15:51+00:00"
+      "seenAt": "2026-12-27T06:37:02+00:00"
      },
      "live": true,
      "perf": {
@@ -3217,7 +3214,7 @@
      "installed": {
       "version": "2.0.2",
       "installedAt": "2026-11-05T22:41:43+00:00",
-      "seenAt": "2026-12-24T06:16:18+00:00"
+      "seenAt": "2026-12-27T06:37:17+00:00"
      },
      "live": true,
      "perf": {
@@ -3383,23 +3380,25 @@
       "seenAt": "2026-12-20T08:30:27+00:00"
      },
      "live": false,
-     "latest": "2a0dc18",
-     "latestDate": "2026-12-23T22:43:36Z",
+     "latest": "dff28e4",
+     "latestDate": "2026-12-27T02:12:12Z",
      "basis": "commit",
      "newerPre": null,
      "releases": [
       {
-       "tag": "10 commits",
+       "tag": "7 commits",
        "name": "Nouveaux commits sur main",
-       "date": "2026-12-23T22:43:36Z",
+       "date": "2026-12-27T02:12:12Z",
        "pre": false,
        "url": "https://github.com/ly05010419/MacNativeGames/compare/5843ee5...main",
        "highlights": [
         {
-         "text": "feat(bw2): Breath of the Wild NS2 runs at real time at any frame rate",
+         "text": "feat(botw): support Switch 2 Pro Controller over Bluetooth LE on Mac",
          "tags": [
           "focus",
-          "perf"
+          "compat",
+          "mac",
+          "controller"
          ]
         },
         {
@@ -3419,48 +3418,31 @@
          ]
         },
         {
-         "text": "fix: Breath of the Wild NS2 no longer runs out of memory during a movie",
+         "text": "fix(build): a Breath of the Wild card image without add-on content builds, and a failed step's ERROR line says why",
          "tags": [
           "focus",
           "fix"
          ]
         },
         {
-         "text": "feat(botw2): Breath of the Wild NS2 has the settings panel's resolution, up to 4K and 5K",
+         "text": "fix(mods): a Breath of the Wild screen made for another version no longer ends the game at its start (reports 1738-1740)",
          "tags": [
           "focus",
-          "graphics"
+          "fix"
          ]
         },
         {
-         "text": "feat(bw2): Breath of the Wild, Nintendo Switch 2 Edition 1.9.0 builds from its .nup and runs on the Mac",
+         "text": "fix(botw): a failed add-on extraction says what hactool said (reports 957-960)",
          "tags": [
           "focus",
-          "mac"
+          "fix"
          ]
         },
         {
-         "text": "feat(botw2): Breath of the Wild NS2 has the picture ratios, and the map's ground keeps under its markers",
+         "text": "fix: Breath of the Wild NS2 no longer runs out of memory during a movie",
          "tags": [
-          "focus"
-         ]
-        },
-        {
-         "text": "feat(botw2): Breath of the Wild NS2 has its shader list, carried from the Switch 1 list",
-         "tags": [
-          "focus"
-         ]
-        },
-        {
-         "text": "test(bw2): the build-rule count includes Breath of the Wild NS2",
-         "tags": [
-          "focus"
-         ]
-        },
-        {
-         "text": "feat(launcher): Breath of the Wild's Nintendo Switch 2 Edition in MNG Launcher",
-         "tags": [
-          "focus"
+          "focus",
+          "fix"
          ]
         }
        ],
@@ -3468,13 +3450,11 @@
       }
      ],
      "perf": {
-      "score": 1,
-      "top": [
-       "feat(bw2): Breath of the Wild NS2 runs at real time at any frame rate"
-      ]
+      "score": 0,
+      "top": []
      },
      "status": "recommended",
-     "reason": "10 commits sur ton jeu depuis ta compilation · spécifique Mac, Performances, Correctifs, Graphismes"
+     "reason": "7 commits sur ton jeu depuis ta compilation · spécifique Mac, Correctifs, Compatibilité, Graphismes"
     }
    ]
   },
@@ -3606,7 +3586,7 @@
      "installed": {
       "version": "1.20.4",
       "installedAt": "2026-05-16T12:44:42+00:00",
-      "seenAt": "2026-12-24T06:16:00+00:00"
+      "seenAt": "2026-12-27T06:37:07+00:00"
      },
      "live": true,
      "perf": {
@@ -3681,7 +3661,7 @@
      "installed": {
       "version": "v1.20.4",
       "installedAt": "2026-06-23T09:50:03+00:00",
-      "seenAt": "2026-12-24T06:16:00+00:00"
+      "seenAt": "2026-12-27T06:37:08+00:00"
      },
      "live": true,
      "perf": {
@@ -3767,7 +3747,7 @@
      "installed": {
       "version": "2.41",
       "installedAt": "2026-08-06T05:58:30+00:00",
-      "seenAt": "2026-12-24T06:15:55+00:00"
+      "seenAt": "2026-12-27T06:37:05+00:00"
      },
      "live": true,
      "perf": {
@@ -3828,17 +3808,26 @@
      "installed": {
       "version": "2609a",
       "installedAt": "2026-10-08T01:08:05+00:00",
-      "seenAt": "2026-12-24T06:15:48+00:00"
+      "seenAt": "2026-12-27T06:36:59+00:00"
      },
      "live": true,
      "perf": {
       "score": 0,
       "top": []
      },
-     "latest": "2609b",
-     "latestDate": "2026-11-07T23:39:14Z",
+     "latest": "2612",
+     "latestDate": "2026-12-25T02:21:17Z",
      "basis": "version",
      "releases": [
+      {
+       "tag": "2612",
+       "name": "Dolphin 2612",
+       "date": "2026-12-25T02:21:17Z",
+       "pre": false,
+       "url": "https://github.com/dolphin-emu/dolphin/releases/tag/2612",
+       "highlights": [],
+       "more": 0
+      },
       {
        "tag": "2609b",
        "name": "Dolphin 2609b",
@@ -3852,7 +3841,7 @@
      "olderHidden": 0,
      "newerPre": null,
      "status": "optional",
-     "reason": "1 nouvelle version"
+     "reason": "2 nouvelles versions"
     },
     {
      "device": "ayn",
@@ -3860,17 +3849,26 @@
      "installed": {
       "version": "2606",
       "installedAt": "2026-06-25T15:35:59+00:00",
-      "seenAt": "2026-12-24T06:15:48+00:00"
+      "seenAt": "2026-12-27T06:36:59+00:00"
      },
      "live": true,
      "perf": {
       "score": 0,
       "top": []
      },
-     "latest": "2609b",
-     "latestDate": "2026-11-07T23:39:14Z",
+     "latest": "2612",
+     "latestDate": "2026-12-25T02:21:17Z",
      "basis": "version",
      "releases": [
+      {
+       "tag": "2612",
+       "name": "Dolphin 2612",
+       "date": "2026-12-25T02:21:17Z",
+       "pre": false,
+       "url": "https://github.com/dolphin-emu/dolphin/releases/tag/2612",
+       "highlights": [],
+       "more": 0
+      },
       {
        "tag": "2609b",
        "name": "Dolphin 2609b",
@@ -3911,7 +3909,7 @@
      "olderHidden": 0,
      "newerPre": null,
      "status": "optional",
-     "reason": "4 nouvelles versions"
+     "reason": "5 nouvelles versions"
     }
    ]
   },
@@ -3930,7 +3928,7 @@
      "installed": {
       "version": "0.0.43",
       "installedAt": "2026-10-30T13:26:30+00:00",
-      "seenAt": "2026-12-24T06:15:55+00:00"
+      "seenAt": "2026-12-27T06:37:04+00:00"
      },
      "live": true,
      "perf": {
@@ -3986,7 +3984,7 @@
      "installed": {
       "version": "2.6.0",
       "installedAt": "2025-02-06T12:03:46+00:00",
-      "seenAt": "2026-12-24T06:15:49+00:00"
+      "seenAt": "2026-12-27T06:37:00+00:00"
      },
      "live": true,
      "perf": {
@@ -4019,7 +4017,7 @@
      "installed": {
       "version": "1f6734c",
       "installedAt": "2026-06-23T09:48:51+00:00",
-      "seenAt": "2026-12-24T06:15:51+00:00"
+      "seenAt": "2026-12-27T06:37:01+00:00"
      },
      "live": true,
      "perf": {
@@ -4052,7 +4050,7 @@
      "installed": {
       "version": "2.4.1",
       "installedAt": "2023-12-30T00:16:26+00:00",
-      "seenAt": "2026-12-24T06:16:02+00:00"
+      "seenAt": "2026-12-27T06:37:09+00:00"
      },
      "live": true,
      "perf": {
@@ -4085,7 +4083,7 @@
      "installed": {
       "version": "v2.8.2",
       "installedAt": "2026-09-04T16:20:46+00:00",
-      "seenAt": "2026-12-24T06:15:54+00:00"
+      "seenAt": "2026-12-27T06:37:03+00:00"
      },
      "live": true,
      "perf": {
@@ -4098,9 +4096,9 @@
      "releases": [],
      "olderHidden": 0,
      "newerPre": {
-      "tag": "v2.9.263",
-      "date": "2026-12-23T22:20:31Z",
-      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.263"
+      "tag": "v2.9.265",
+      "date": "2026-12-27T04:30:05Z",
+      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.265"
      },
      "status": "uptodate",
      "reason": "Tu as la dernière version."
@@ -4122,7 +4120,7 @@
      "installed": {
       "version": "1.22.2",
       "installedAt": "2025-11-20T02:38:16+00:00",
-      "seenAt": "2026-12-24T06:16:01+00:00"
+      "seenAt": "2026-12-27T06:37:08+00:00"
      },
      "live": true,
      "perf": {
@@ -4144,7 +4142,7 @@
      "installed": {
       "version": "1.22.2_GIT",
       "installedAt": "2026-06-23T09:50:39+00:00",
-      "seenAt": "2026-12-24T06:16:01+00:00"
+      "seenAt": "2026-12-27T06:37:08+00:00"
      },
      "live": true,
      "perf": {
@@ -4177,7 +4175,7 @@
      "installed": {
       "version": "20250425",
       "installedAt": "2026-06-23T09:50:15+00:00",
-      "seenAt": "2026-12-24T06:15:56+00:00"
+      "seenAt": "2026-12-27T06:37:05+00:00"
      },
      "live": true,
      "perf": {
@@ -4210,7 +4208,7 @@
      "installed": {
       "version": "2.1.0",
       "installedAt": "2026-11-05T22:18:36+00:00",
-      "seenAt": "2026-12-24T06:16:18+00:00"
+      "seenAt": "2026-12-27T06:37:18+00:00"
      },
      "live": true,
      "perf": {
@@ -4243,7 +4241,7 @@
      "installed": {
       "version": "0b11201",
       "installedAt": "2026-08-27T07:15:30+00:00",
-      "seenAt": "2026-12-24T06:15:57+00:00"
+      "seenAt": "2026-12-27T06:37:06+00:00"
      },
      "live": true,
      "perf": {
