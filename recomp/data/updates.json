@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T09:01:02+00:00",
+ "generatedAt": "2026-12-30T08:00:29+00:00",
  "aynConnected": true,
  "stats": {
   "recommended": 17,
@@ -34,21 +34,158 @@
      "installed": {
       "version": "0.3.1-beta",
       "installedAt": "2026-11-05T22:32:00+00:00",
-      "seenAt": "2026-12-27T09:00:56+00:00"
+      "seenAt": "2026-12-30T08:00:23+00:00"
      },
      "live": true,
      "perf": {
-      "score": 58,
+      "score": 53,
       "top": [
-       "Use um de cada vez. Com os dois ligados e 60 fps, a GPU do nosso aparelho chegou ao limite nos lugares mais pesados (14 a 18 ms por quadro) e o jogo ficou em 57 fps na média, com menos fluidez.",
-       "Água branca/leitosa na Mali e em GPUs sem heap import (PanVK, Arm Mali, Xclipse, Maleoon): o período de estabilização do Sync lag após cada carregamento (LAGSETTLE) voltou para 300 quadros automaticam…",
-       "High frame rates: Savage Wind's game-logic fixes for 60 and 120 fps are in (1.8.2 and 1.9.0, Recompiled and Native). The UI speed now also follows the real time between frames."
+       "Imagem congelada nas Adreno 8xx: a tela podia parar por 10 segundos ou mais enquanto o jogo seguia rodando. No Automático, Esperar a tela (FIFO) agora fica ligado também nessas GPUs. No nosso POCO iss…",
+       "O relatório traz FPS médio, melhor e pior segundo, 1% e 0,1% low, tempos de CPU e GPU, travadinhas, temperatura e consumo. Copiar resultado gera um texto para colar numa issue ou no Discord.",
+       "Mais FPS com o driver RADV: a GPU gasta de 6% a 17% menos tempo por quadro na Xclipse 940, e de 12% a 29% menos na 960. No Campo de Hyrule, a 940 foi de 34 para 41 FPS."
       ]
      },
-     "latest": "v0.9.2-beta",
-     "latestDate": "2026-12-24T01:46:33Z",
+     "latest": "v0.9.5-beta",
+     "latestDate": "2026-12-29T21:13:22Z",
      "basis": "date",
      "releases": [
+      {
+       "tag": "v0.9.5-beta",
+       "name": "0.9.5-beta",
+       "date": "2026-12-29T21:13:22Z",
+       "pre": true,
+       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.9.5-beta",
+       "highlights": [
+        {
+         "text": "Imagem congelada nas Adreno 8xx: a tela podia parar por 10 segundos ou mais enquanto o jogo seguia rodando. No Automático, Esperar a tela (FIFO) agora fica ligado também nessas GPUs. No nosso POCO iss…",
+         "tags": [
+          "perf",
+          "android"
+         ]
+        },
+        {
+         "text": "O relatório traz FPS médio, melhor e pior segundo, 1% e 0,1% low, tempos de CPU e GPU, travadinhas, temperatura e consumo. Copiar resultado gera um texto para colar numa issue ou no Discord.",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Mais FPS com o driver RADV: a GPU gasta de 6% a 17% menos tempo por quadro na Xclipse 940, e de 12% a 29% menos na 960. No Campo de Hyrule, a 940 foi de 34 para 41 FPS.",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Celulares de até 8 GB de RAM: o jogo segura menos memória da GPU. Nos nossos testes, de 0,1 a 0,6 GB a menos. No driver da Arm para Mali, isso custou cerca de 2% de FPS. Para voltar ao comportamento a…",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "LARECOMPCBREACH=1: menos trabalho para a CPU. Deu 3,7% mais FPS numa Xclipse 960. (757)",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "BOTWRecompAndroid-0.9.5-beta-antutu.apk — mesmo app sob o pacote do AnTuTu (com.antutu.ABenchMark), para aparelhos em que o sistema limita os clocks da GPU fora de benchmarks (684). Usa pasta própria …",
+         "tags": [
+          "android",
+          "save"
+         ]
+        },
+        {
+         "text": "Usa um save próprio. Os seus saves não são lidos nem alterados.",
+         "tags": [
+          "save"
+         ]
+        },
+        {
+         "text": "Sombra embaixo das árvores e dos telhados: ficava clara demais depois de carregar um save, até o Link andar. Corrigido. Este ajuste vale para todos os celulares.",
+         "tags": [
+          "save"
+         ]
+        }
+       ],
+       "more": 15
+      },
+      {
+       "tag": "v0.9.4-beta",
+       "name": "0.9.4-beta",
+       "date": "2026-12-29T02:37:00Z",
+       "pre": true,
+       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.9.4-beta",
+       "highlights": [
+        {
+         "text": "BOTWRecompAndroid-0.9.4-beta-antutu.apk — mesmo app sob o pacote do AnTuTu (com.antutu.ABenchMark), para aparelhos em que o sistema limita os clocks da GPU fora de benchmarks (684). Usa pasta própria …",
+         "tags": [
+          "android",
+          "save"
+         ]
+        },
+        {
+         "text": "BOTWRecompAndroid-0.9.4-beta.apk — versão padrão (com.botwrecomp.android). Recomendada para a maioria dos aparelhos.",
+         "tags": [
+          "android"
+         ]
+        }
+       ],
+       "more": 0
+      },
+      {
+       "tag": "v0.9.3-beta",
+       "name": "0.9.3-beta",
+       "date": "2026-12-28T22:38:27Z",
+       "pre": true,
+       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.9.3-beta",
+       "highlights": [
+        {
+         "text": "Consumo a 20 e 30 fps: com o Clock mínimo da GPU em Ligado, o app gastava energia à toa. Numa Adreno 830 a 30 fps, foram 3,97 W com ele ligado contra 3,62 W desligado. Agora ele só segura o clock quan…",
+         "tags": [
+          "perf",
+          "android"
+         ]
+        },
+        {
+         "text": "BOTWRecompAndroid-0.9.3-beta-antutu.apk — mesmo app sob o pacote do AnTuTu (com.antutu.ABenchMark), para aparelhos em que o sistema limita os clocks da GPU fora de benchmarks (684). Usa pasta própria …",
+         "tags": [
+          "android",
+          "save"
+         ]
+        },
+        {
+         "text": "Quanto demora: de 40 a 55 segundos numa Adreno 830. Numa Mali-G68, de 1min40 a 2min20. Dá para pular ou deixar em segundo plano.",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Link sumindo ao levar um golpe: na primeira vez que ele apanhava, o Link ou partes dele sumiam por alguns quadros, porque os shaders do clarão vermelho ainda não estavam prontos. Agora eles são prepar…",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "BOTWRecompAndroid-0.9.3-beta.apk — versão padrão (com.botwrecomp.android). Recomendada para a maioria dos aparelhos.",
+         "tags": [
+          "android"
+         ]
+        },
+        {
+         "text": "Quando repete: só com um driver ainda não preparado, ou quando uma versão nova do app mudar essa parte. Voltar para o driver anterior não repete.",
+         "tags": []
+        },
+        {
+         "text": "O que melhora: menos espera por shaders. Numa Mali-G68 com o cache do driver vazio, a espera numa partida curta caiu de 11,9 para 8,0 segundos, e para 1,2 quando o app já conhecia o que uma partida an…",
+         "tags": []
+        },
+        {
+         "text": "Espaço: os shaders agora ficam comprimidos num arquivo só, e os milhares de arquivos antigos são apagados depois de copiados. No nosso POCO, 899 MB viraram 156 MB.",
+         "tags": []
+        }
+       ],
+       "more": 4
+      },
       {
        "tag": "v0.9.2-beta",
        "name": "0.9.2-beta",
@@ -168,167 +305,12 @@
         }
        ],
        "more": 13
-      },
-      {
-       "tag": "v0.8.2-beta",
-       "name": "0.8.2-beta",
-       "date": "2026-12-17T21:57:06Z",
-       "pre": true,
-       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.8.2-beta",
-       "highlights": [
-        {
-         "text": "Água branca/leitosa na Mali e em GPUs sem heap import (PanVK, Arm Mali, Xclipse, Maleoon): o período de estabilização do Sync lag após cada carregamento (LAGSETTLE) voltou para 300 quadros automaticam…",
-         "tags": [
-          "perf",
-          "android"
-         ]
-        },
-        {
-         "text": "BOTWRecompAndroid-0.8.2-beta-antutu.apk — mesmo app sob o pacote do AnTuTu (com.antutu.ABenchMark), para aparelhos em que o sistema limita os clocks da GPU fora de benchmarks (684). Usa pasta própria …",
-         "tags": [
-          "android",
-          "save"
-         ]
-        },
-        {
-         "text": "BOTWRecompAndroid-0.8.2-beta.apk — versão padrão (com.botwrecomp.android). Recomendada para a maioria dos aparelhos.",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "Blacklist de compute shaders do PanVK versionado por driver (cache/panvkcshangs.txt): o arquivo agora grava o cabeçalho driver: e limpa entradas antigas automaticamente quando o usuário atualiza ou tr…",
-         "tags": []
-        }
-       ],
-       "more": 0
-      },
-      {
-       "tag": "v0.8.1-beta",
-       "name": "BOTWRecompAndroid 0.8.1 (beta 60) — otimizações do TOTK, Mali/PanVK e correções no Android 11",
-       "date": "2026-12-17T16:38:27Z",
-       "pre": true,
-       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.8.1-beta",
-       "highlights": [
-        {
-         "text": "Android 11 com drivers customizados (Turnip) (790, 786): corrigido o crash imediato na inicialização introduzido na 0.7.0 (libhookimpl.so agora usa version script para exportar apenas os 8 símbolos ne…",
-         "tags": [
-          "fix",
-          "compat",
-          "android"
-         ]
-        },
-        {
-         "text": "Opções experimentais (desligadas por padrão, via variáveis de driver): LARECOMPFEEDBACKINPUTATT=1 (Mali M09 input attachments), LARECOMPBCEAC=1 + LARECOMPBCKEEPFLAG4=1 (Mali M05 BC4/BC5→EAC R11/RG11),…",
-         "tags": [
-          "controller",
-          "graphics"
-         ]
-        },
-        {
-         "text": "BOTWRecompAndroid-0.8.1-beta-antutu.apk — mesmo app sob o pacote do AnTuTu (com.antutu.ABenchMark), para aparelhos em que o sistema limita os clocks da GPU fora de benchmarks (684). Usa pasta própria …",
-         "tags": [
-          "android",
-          "save"
-         ]
-        },
-        {
-         "text": "Filtro de ampliação bicúbico na Mali-G720 (784): o shader presentbicubic.frag passou a usar textureLod(..., 0.0) em todos os acessos (sem texelFetch nem derivadas de LOD sobre bordas de floor()), elim…",
-         "tags": [
-          "graphics"
-         ]
-        },
-        {
-         "text": "Cache de shaders do Mesa no Android (783, @brLFC): drivers Mesa customizados (PanVK, Turnip, RADV) agora salvam o cache de shaders na pasta de cache gravável do app (MESASHADERCACHEDIR), evitando erro…",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "Xclipse / RADV (789, 782, @brLFC): lista de formatos em render targets ativada por padrão em GPUs Samsung Xclipse (0x144D) e carregamento inline de pipelines em cache ativado por padrão no RADV.",
-         "tags": [
-          "graphics"
-         ]
-        },
-        {
-         "text": "Fallback para VKKHRvertexattributedivisor (PanVK/Turnip) além de EXT.",
-         "tags": [
-          "android"
-         ]
-        },
-        {
-         "text": "LARECOMPFEEDBACKSNAPLARGE=1 ativo por padrão no Turnip.",
-         "tags": [
-          "android"
-         ]
-        }
-       ],
-       "more": 17
-      },
-      {
-       "tag": "v0.8.0-beta",
-       "name": "BOTWRecompAndroid 0.8.0 (beta 59) — filtro de ampliação, efeitos, 60/120 fps do Savage Wind e importar cheats",
-       "date": "2026-12-14T18:51:33Z",
-       "pre": true,
-       "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.8.0-beta",
-       "highlights": [
-        {
-         "text": "High frame rates: Savage Wind's game-logic fixes for 60 and 120 fps are in (1.8.2 and 1.9.0, Recompiled and Native). The UI speed now also follows the real time between frames.",
-         "tags": [
-          "perf",
-          "fix"
-         ]
-        },
-        {
-         "text": "1% Low no overlay de desempenho. É o fps dos 1% de quadros mais lentos nos últimos 10 s. Ele cai com as travadinhas que uma média estável esconde.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "Taxas altas de quadros: entraram as correções da lógica do jogo do Savage Wind para 60 e 120 fps (1.8.2 e 1.9.0, nos modos Recompilado e Nativo). A velocidade da interface também passou a seguir o tem…",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "1% Low in the performance overlay. The fps of the slowest 1% of frames over the last 10 s. It drops with the stutters a steady average hides.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "Fewer CPU hitches",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "The figure is sent faster.",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "Uma correção para a cena preta com só as luzes aparecendo depois de santuários (607). As janelas de memória que os shaders aprenderam voltam para a tabela quando ficam de fora.",
-         "tags": [
-          "graphics"
-         ]
-        },
-        {
-         "text": "Importar arquivo de cheats na aba Cheats (735, 728). Abre o seletor de arquivos do Android e copia o .txt para a pasta certa, com o nome certo. A lista atualiza na hora. Serve para celulares em que nã…",
-         "tags": [
-          "android"
-         ]
-        }
-       ],
-       "more": 38
       }
      ],
      "olderHidden": 24,
      "newerPre": null,
      "status": "recommended",
-     "reason": "30 nouvelles versions · spécifique Android, Performances, Correctifs, Compatibilité"
+     "reason": "30 nouvelles versions · spécifique Android, Performances, Correctifs, Graphismes"
     }
    ]
   },
@@ -347,21 +329,85 @@
      "installed": {
       "version": "0.5.1",
       "installedAt": "2026-11-11T10:39:01+00:00",
-      "seenAt": "2026-12-27T09:00:56+00:00"
+      "seenAt": "2026-12-30T08:00:22+00:00"
      },
      "live": true,
      "perf": {
-      "score": 15,
+      "score": 20,
       "top": [
-       "90 fps true logic (decomp version). Graphics › Frame rate › 90 fps (true logic): the game logic runs 90",
-       "True logic at 60, 90 or 120 fps (decomp version): the Telescope's \"B Back\" no longer flickers (1019). With a",
-       "90 fps (frame interpolation). A new choice between 60 and 120 fps (Settings › Graphics › Frame rate, the"
+       "@TitanTerminalFail (1005), @Senooy (1113) and @CharlieMacnamara (1133): render-thread performance.",
+       "Decomp version: the King of Red Lions no longer flickers on the title screen with \"Faster rendering\" (1128).",
+       "Frame interpolation: no crash when 40 fps or more comes back on (1112). When interpolation paused (a phone's"
       ]
      },
-     "latest": "v0.6.2",
-     "latestDate": "2026-12-10T04:29:14Z",
+     "latest": "v0.6.3",
+     "latestDate": "2026-12-29T17:34:31Z",
      "basis": "version",
      "releases": [
+      {
+       "tag": "v0.6.3",
+       "name": "v0.6.3",
+       "date": "2026-12-29T17:34:31Z",
+       "pre": false,
+       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.6.3",
+       "highlights": [
+        {
+         "text": "@TitanTerminalFail (1005), @Senooy (1113) and @CharlieMacnamara (1133): render-thread performance.",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Decomp version: the King of Red Lions no longer flickers on the title screen with \"Faster rendering\" (1128).",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Frame interpolation: no crash when 40 fps or more comes back on (1112). When interpolation paused (a phone's",
+         "tags": [
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "True logic 60 / 90 / 120 fps: no more shimmer while you turn the camera (1038, decomp version). Turning the",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Frame interpolation: the camera stays smooth against walls. Above 30 fps the camera moved in 30 Hz steps while",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Android (arm64, Android 13+, Vulkan 1.3): install the android-arm64.apk (android-x8664 is for",
+         "tags": [
+          "android",
+          "graphics"
+         ]
+        },
+        {
+         "text": "@Pyronewbic: the phone GamePad on Linux and the Android and Linux GamePad apps (1053, 1063, 1067, 1069, 1071,",
+         "tags": [
+          "android",
+          "controller"
+         ]
+        },
+        {
+         "text": "Android touch controls: stick clicks, pinned buttons and Show HUD (1129). There is now an R3 button (first",
+         "tags": [
+          "android",
+          "controller"
+         ]
+        }
+       ],
+       "more": 72
+      },
       {
        "tag": "v0.6.2",
        "name": "v0.6.2",
@@ -669,11 +715,11 @@
      "olderHidden": 0,
      "newerPre": {
       "tag": "devel-build",
-      "date": "2026-12-27T01:43:49Z",
+      "date": "2026-12-29T06:44:12Z",
       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
      },
      "status": "recommended",
-     "reason": "5 nouvelles versions · spécifique Mac, Performances, Correctifs, Graphismes"
+     "reason": "6 nouvelles versions · spécifique Mac, Performances, Correctifs, Graphismes"
     },
     {
      "device": "ayn",
@@ -681,21 +727,85 @@
      "installed": {
       "version": "0.5.0",
       "installedAt": "2026-11-05T16:42:04+00:00",
-      "seenAt": "2026-12-27T09:00:56+00:00"
+      "seenAt": "2026-12-30T08:00:22+00:00"
      },
      "live": true,
      "perf": {
-      "score": 19,
+      "score": 24,
       "top": [
-       "90 fps true logic (decomp version). Graphics › Frame rate › 90 fps (true logic): the game logic runs 90",
-       "True logic at 60, 90 or 120 fps (decomp version): the Telescope's \"B Back\" no longer flickers (1019). With a",
-       "90 fps (frame interpolation). A new choice between 60 and 120 fps (Settings › Graphics › Frame rate, the"
+       "@TitanTerminalFail (1005), @Senooy (1113) and @CharlieMacnamara (1133): render-thread performance.",
+       "Decomp version: the King of Red Lions no longer flickers on the title screen with \"Faster rendering\" (1128).",
+       "Frame interpolation: no crash when 40 fps or more comes back on (1112). When interpolation paused (a phone's"
       ]
      },
-     "latest": "v0.6.2",
-     "latestDate": "2026-12-10T04:29:14Z",
+     "latest": "v0.6.3",
+     "latestDate": "2026-12-29T17:34:31Z",
      "basis": "version",
      "releases": [
+      {
+       "tag": "v0.6.3",
+       "name": "v0.6.3",
+       "date": "2026-12-29T17:34:31Z",
+       "pre": false,
+       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.6.3",
+       "highlights": [
+        {
+         "text": "@TitanTerminalFail (1005), @Senooy (1113) and @CharlieMacnamara (1133): render-thread performance.",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Decomp version: the King of Red Lions no longer flickers on the title screen with \"Faster rendering\" (1128).",
+         "tags": [
+          "perf",
+          "graphics"
+         ]
+        },
+        {
+         "text": "Frame interpolation: no crash when 40 fps or more comes back on (1112). When interpolation paused (a phone's",
+         "tags": [
+          "perf",
+          "fix"
+         ]
+        },
+        {
+         "text": "True logic 60 / 90 / 120 fps: no more shimmer while you turn the camera (1038, decomp version). Turning the",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Frame interpolation: the camera stays smooth against walls. Above 30 fps the camera moved in 30 Hz steps while",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "Android (arm64, Android 13+, Vulkan 1.3): install the android-arm64.apk (android-x8664 is for",
+         "tags": [
+          "android",
+          "graphics"
+         ]
+        },
+        {
+         "text": "@Pyronewbic: the phone GamePad on Linux and the Android and Linux GamePad apps (1053, 1063, 1067, 1069, 1071,",
+         "tags": [
+          "android",
+          "controller"
+         ]
+        },
+        {
+         "text": "Android touch controls: stick clicks, pinned buttons and Show HUD (1129). There is now an R3 button (first",
+         "tags": [
+          "android",
+          "controller"
+         ]
+        }
+       ],
+       "more": 72
+      },
       {
        "tag": "v0.6.2",
        "name": "v0.6.2",
@@ -998,191 +1108,16 @@
         }
        ],
        "more": 99
-      },
-      {
-       "tag": "v0.5.1",
-       "name": "v0.5.1",
-       "date": "2026-11-06T14:33:31Z",
-       "pre": false,
-       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.5.1",
-       "highlights": [
-        {
-         "text": "60 fps (generated), experimental (425, from the GreenNaugahyde and Nycolazs Android forks, thanks",
-         "tags": [
-          "perf",
-          "android"
-         ]
-        },
-        {
-         "text": "60 fps frame interpolation plays exactly like 30 fps (436). Before, some characters behaved differently at",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "True 60 is retired (407). The experimental \"True 60\" frame rate (Link and the camera at 60 game steps a",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "Android (arm64, Android 13+, Vulkan 1.3): install the android-arm64.apk (android-x8664 is for",
-         "tags": [
-          "android",
-          "graphics"
-         ]
-        },
-        {
-         "text": "@GenissonEmilio: Android touch on the title screen, file select and name entry (340), safer save import (339),",
-         "tags": [
-          "android",
-          "save"
-         ]
-        },
-        {
-         "text": "@davidsgullick: controller rumble (347) and Steam Controllers (348) on macOS",
-         "tags": [
-          "mac",
-          "controller"
-         ]
-        },
-        {
-         "text": "@mkopec: HDR metadata (337) and the Mali (panvk) sky fix (317)",
-         "tags": [
-          "fix",
-          "graphics"
-         ]
-        },
-        {
-         "text": "@DaniXK-96: a Vulkan colour-target fix (399)",
-         "tags": [
-          "fix",
-          "graphics"
-         ]
-        }
-       ],
-       "more": 85
       }
      ],
-     "olderHidden": 0,
+     "olderHidden": 1,
      "newerPre": {
       "tag": "devel-build",
-      "date": "2026-12-27T01:43:49Z",
+      "date": "2026-12-29T06:44:12Z",
       "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
      },
      "status": "recommended",
-     "reason": "6 nouvelles versions · spécifique Android, Performances, Correctifs, Graphismes"
-    }
-   ]
-  },
-  {
-   "id": "nxnative",
-   "name": "nxnative (OoT natif Mac)",
-   "kind": "recomp",
-   "sys": "Zelda Ocarina of Time (Switch 2)",
-   "repo": "https://github.com/seedds/nxnative",
-   "notesUrl": null,
-   "rebuild": true,
-   "targets": [
-    {
-     "device": "mac",
-     "label": null,
-     "installed": {
-      "version": "a00f03b",
-      "installedAt": "2026-11-08T14:21:34+08:00",
-      "seenAt": "2026-12-27T09:00:58+00:00"
-     },
-     "live": true,
-     "latest": "65ef5cb",
-     "latestDate": "2026-12-27T08:38:50Z",
-     "basis": "commit",
-     "newerPre": null,
-     "releases": [
-      {
-       "tag": "3297 commits",
-       "name": "Nouveaux commits sur main",
-       "date": "2026-12-27T08:38:50Z",
-       "pre": false,
-       "url": "https://github.com/seedds/nxnative/compare/a00f03b...main",
-       "highlights": [
-        {
-         "text": "games/sword-shield: fix 60 fps battle, text, and input timing structurally",
-         "tags": [
-          "perf",
-          "fix",
-          "controller"
-         ]
-        },
-        {
-         "text": "host/rewriter: unlock Katana 20-byte FPS table mode and fix worker wake race",
-         "tags": [
-          "perf",
-          "fix"
-         ]
-        },
-        {
-         "text": "games/sword-shield: fix 60 fps cutscene timing and material atlas flicker",
-         "tags": [
-          "perf",
-          "fix"
-         ]
-        },
-        {
-         "text": "tools/check_ci: speed up pre-push checks and share worktree caches",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/tinykin: add profile for 0100A73016576000 (1.1.1, 60 fps)",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/30xx: add profile for 010059B017F9E000 (1.3.6, 60 fps)",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/velocity-2x: add profile for 010002800B818000 (1.0.10, 60 fps)",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/bustafellows: add profile for 0100A9101418C000 (1.0.3, 60 fps)",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/bustafellows-season2: add profile for 0100F6F0207CC000 (1.0.3, 60 fps)",
-         "tags": [
-          "perf"
-         ]
-        },
-        {
-         "text": "games/grindstone: add profile for 0100538012496000 (1.1.35, 60 fps)",
-         "tags": [
-          "perf"
-         ]
-        }
-       ],
-       "more": 231
-      }
-     ],
-     "perf": {
-      "score": 15,
-      "top": [
-       "games/sword-shield: fix 60 fps battle, text, and input timing structurally",
-       "host/rewriter: unlock Katana 20-byte FPS table mode and fix worker wake race",
-       "games/sword-shield: fix 60 fps cutscene timing and material atlas flicker"
-      ]
-     },
-     "status": "recommended",
-     "reason": "3297 commits depuis ta compilation · Performances, Correctifs, Manettes"
+     "reason": "7 nouvelles versions · spécifique Android, Performances, Correctifs, Graphismes"
     }
    ]
   },
@@ -1201,7 +1136,7 @@
      "installed": {
       "version": "2126.2",
       "installedAt": "2026-10-08T21:50:54+00:00",
-      "seenAt": "2026-12-27T09:00:41+00:00"
+      "seenAt": "2026-12-30T08:00:04+00:00"
      },
      "live": true,
      "perf": {
@@ -1431,7 +1366,7 @@
      "installed": {
       "version": "2126.2-vanilla",
       "installedAt": "2026-11-11T10:38:13+00:00",
-      "seenAt": "2026-12-27T09:00:41+00:00"
+      "seenAt": "2026-12-30T08:00:04+00:00"
      },
      "live": true,
      "perf": {
@@ -1672,7 +1607,7 @@
      "installed": {
       "version": "2.0.3",
       "installedAt": "2026-11-06T05:36:58+00:00",
-      "seenAt": "2026-12-27T09:00:55+00:00"
+      "seenAt": "2026-12-30T08:00:20+00:00"
      },
      "live": true,
      "perf": {
@@ -1755,7 +1690,7 @@
      "installed": {
       "version": "0.1.0",
       "installedAt": "2026-07-28T07:05:23+00:00",
-      "seenAt": "2026-12-27T09:00:55+00:00"
+      "seenAt": "2026-12-30T08:00:21+00:00"
      },
      "live": true,
      "perf": {
@@ -2104,7 +2039,7 @@
      "installed": {
       "version": "1.4.0",
       "installedAt": "2026-11-11T10:38:35+00:00",
-      "seenAt": "2026-12-27T09:00:54+00:00"
+      "seenAt": "2026-12-30T08:00:20+00:00"
      },
      "live": true,
      "perf": {
@@ -2257,6 +2192,120 @@
    ]
   },
   {
+   "id": "nxnative",
+   "name": "nxnative (OoT natif Mac)",
+   "kind": "recomp",
+   "sys": "Zelda Ocarina of Time (Switch 2)",
+   "repo": "https://github.com/seedds/nxnative",
+   "notesUrl": null,
+   "rebuild": true,
+   "targets": [
+    {
+     "device": "mac",
+     "label": null,
+     "installed": {
+      "version": "a00f03b",
+      "installedAt": "2026-11-08T14:21:34+08:00",
+      "seenAt": "2026-12-27T09:00:58+00:00"
+     },
+     "live": false,
+     "latest": "5e1a5d5",
+     "latestDate": "2026-12-30T07:56:51Z",
+     "basis": "commit",
+     "newerPre": null,
+     "releases": [
+      {
+       "tag": "3468 commits",
+       "name": "Nouveaux commits sur main",
+       "date": "2026-12-30T07:56:51Z",
+       "pre": false,
+       "url": "https://github.com/seedds/nxnative/compare/a00f03b...main",
+       "highlights": [
+        {
+         "text": "host/threads: show Darwin thread ID in DM_HITCH_DUMP host stacks (#4622)",
+         "tags": [
+          "perf",
+          "mac"
+         ]
+        },
+        {
+         "text": "tools/katana: verify wake ownership/receiver and FPS table index dataflow",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "games/010055D009F78000: restore Fire Emblem: Three Houses 60 fps default (#4665)",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "tools/check_ci: speed up pre-push checks and share worktree caches",
+         "tags": [
+          "perf"
+         ]
+        },
+        {
+         "text": "docs/ocarina: record M1 Ultra hardware for historical by-value subgroup run",
+         "tags": [
+          "focus",
+          "mac"
+         ]
+        },
+        {
+         "text": "host/haptics: stop rumble while the Mac window hold stops the game (#4690)",
+         "tags": [
+          "mac",
+          "controller"
+         ]
+        },
+        {
+         "text": "tools/regress: match Vulkan reflection rows to their Metal entry points",
+         "tags": [
+          "mac",
+          "graphics"
+         ]
+        },
+        {
+         "text": "mac/input: close the Home quit prompt when its last controller disconnects",
+         "tags": [
+          "mac",
+          "controller"
+         ]
+        },
+        {
+         "text": "mac/launcher: lock the Cloud saves row while Play checks the save (#4584)",
+         "tags": [
+          "mac",
+          "save"
+         ]
+        },
+        {
+         "text": "gfx/nvn: skip OS-incompatible archives in Metal 4 admission",
+         "tags": [
+          "compat",
+          "mac"
+         ]
+        }
+       ],
+       "more": 232
+      }
+     ],
+     "perf": {
+      "score": 4,
+      "top": [
+       "host/threads: show Darwin thread ID in DM_HITCH_DUMP host stacks (#4622)",
+       "tools/katana: verify wake ownership/receiver and FPS table index dataflow",
+       "games/010055D009F78000: restore Fire Emblem: Three Houses 60 fps default (#4665)"
+      ]
+     },
+     "status": "recommended",
+     "reason": "3468 commits depuis ta compilation · spécifique Mac, Performances, Compatibilité, Graphismes"
+    }
+   ]
+  },
+  {
    "id": "duckstation",
    "name": "DuckStation",
    "kind": "emu",
@@ -2271,7 +2320,7 @@
      "installed": {
       "version": "0.1-12442-gdd4a0eb77",
       "installedAt": "2026-10-25T01:51:16+00:00",
-      "seenAt": "2026-12-27T09:00:51+00:00"
+      "seenAt": "2026-12-30T08:00:17+00:00"
      },
      "live": true,
      "perf": {
@@ -2665,7 +2714,7 @@
      "olderHidden": 1,
      "newerPre": {
       "tag": "preview",
-      "date": "2026-12-27T03:54:53Z",
+      "date": "2026-12-29T13:58:59Z",
       "url": "https://github.com/stenzek/duckstation/releases/tag/preview"
      },
      "status": "recommended",
@@ -2688,7 +2737,7 @@
      "installed": {
       "version": "1.3.4",
       "installedAt": "2026-11-05T22:32:10+00:00",
-      "seenAt": "2026-12-27T09:00:47+00:00"
+      "seenAt": "2026-12-30T08:00:11+00:00"
      },
      "live": true,
      "perf": {
@@ -2948,7 +2997,7 @@
       "installedAt": "2026-11-05T07:18:57+00:00",
       "seenAt": "2026-12-27T09:01:00+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 3,
       "top": [
@@ -3108,7 +3157,7 @@
       "installedAt": "2025-10-11T07:19:21+00:00",
       "seenAt": "2026-12-27T09:00:46+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 3,
       "top": [
@@ -3214,7 +3263,7 @@
      "installed": {
       "version": "2.0.2",
       "installedAt": "2026-11-05T22:41:43+00:00",
-      "seenAt": "2026-12-27T09:01:01+00:00"
+      "seenAt": "2026-12-30T08:00:28+00:00"
      },
      "live": true,
      "perf": {
@@ -3379,16 +3428,16 @@
       "installedAt": "2026-11-04T22:50:36+01:00",
       "seenAt": "2026-12-27T09:00:57+00:00"
      },
-     "live": true,
-     "latest": "2f72a03",
-     "latestDate": "2026-12-27T08:45:03Z",
+     "live": false,
+     "latest": "3414c0c",
+     "latestDate": "2026-12-29T13:16:00Z",
      "basis": "commit",
      "newerPre": null,
      "releases": [
       {
-       "tag": "7 commits",
+       "tag": "15 commits",
        "name": "Nouveaux commits sur main",
-       "date": "2026-12-27T08:45:03Z",
+       "date": "2026-12-29T13:16:00Z",
        "pre": false,
        "url": "https://github.com/ly05010419/MacNativeGames/compare/5843ee5...main",
        "highlights": [
@@ -3402,6 +3451,14 @@
          ]
         },
         {
+         "text": "fix(input): use BotW key labels on bw2 and add DualSense haptics persistence regression test (#2672)",
+         "tags": [
+          "focus",
+          "fix",
+          "controller"
+         ]
+        },
+        {
          "text": "fix: Breath of the Wild mods: the flags and the save list are merged entry by entry",
          "tags": [
           "focus",
@@ -3410,11 +3467,31 @@
          ]
         },
         {
-         "text": "fix(botw): the 1.9.0 graphics heap keeps the game's own ratio to the picture",
+         "text": "fix(botw,botw2): address Codex R1 review items for tilt mode (#1354)",
          "tags": [
           "focus",
-          "fix",
-          "graphics"
+          "fix"
+         ]
+        },
+        {
+         "text": "feat(botw,botw2): controller tilt mode for motion-control puzzles (rebased from #1354)",
+         "tags": [
+          "focus",
+          "controller"
+         ]
+        },
+        {
+         "text": "fix(botw,botw2): harden direct mouse camera ABI, guards, link safety, and locks",
+         "tags": [
+          "focus",
+          "fix"
+         ]
+        },
+        {
+         "text": "fix(totk): the BotW 1.9.0 durability cheat leaves felled trunks alone (#2652)",
+         "tags": [
+          "focus",
+          "fix"
          ]
         },
         {
@@ -3437,16 +3514,9 @@
           "focus",
           "fix"
          ]
-        },
-        {
-         "text": "fix: Breath of the Wild NS2 no longer runs out of memory during a movie",
-         "tags": [
-          "focus",
-          "fix"
-         ]
         }
        ],
-       "more": 0
+       "more": 5
       }
      ],
      "perf": {
@@ -3454,7 +3524,7 @@
       "top": []
      },
      "status": "recommended",
-     "reason": "7 commits sur ton jeu depuis ta compilation · spécifique Mac, Correctifs, Compatibilité, Graphismes"
+     "reason": "15 commits sur ton jeu depuis ta compilation · spécifique Mac, Correctifs, Compatibilité, Manettes"
     }
    ]
   },
@@ -3475,7 +3545,7 @@
       "installedAt": "2026-11-09T21:40:19+00:00",
       "seenAt": "2026-12-27T09:01:02+00:00"
      },
-     "live": true,
+     "live": false,
      "perf": {
       "score": 0,
       "top": []
@@ -3586,7 +3656,7 @@
      "installed": {
       "version": "1.20.4",
       "installedAt": "2026-05-16T12:44:42+00:00",
-      "seenAt": "2026-12-27T09:00:52+00:00"
+      "seenAt": "2026-12-30T08:00:17+00:00"
      },
      "live": true,
      "perf": {
@@ -3661,7 +3731,7 @@
      "installed": {
       "version": "v1.20.4",
       "installedAt": "2026-06-23T09:50:03+00:00",
-      "seenAt": "2026-12-27T09:00:52+00:00"
+      "seenAt": "2026-12-30T08:00:17+00:00"
      },
      "live": true,
      "perf": {
@@ -3747,7 +3817,7 @@
      "installed": {
       "version": "2.41",
       "installedAt": "2026-08-06T05:58:30+00:00",
-      "seenAt": "2026-12-27T09:00:49+00:00"
+      "seenAt": "2026-12-30T08:00:14+00:00"
      },
      "live": true,
      "perf": {
@@ -3808,7 +3878,7 @@
      "installed": {
       "version": "2609a",
       "installedAt": "2026-10-08T01:08:05+00:00",
-      "seenAt": "2026-12-27T09:00:44+00:00"
+      "seenAt": "2026-12-30T08:00:09+00:00"
      },
      "live": true,
      "perf": {
@@ -3849,7 +3919,7 @@
      "installed": {
       "version": "2606",
       "installedAt": "2026-06-25T15:35:59+00:00",
-      "seenAt": "2026-12-27T09:00:44+00:00"
+      "seenAt": "2026-12-30T08:00:09+00:00"
      },
      "live": true,
      "perf": {
@@ -3928,7 +3998,7 @@
      "installed": {
       "version": "0.0.43",
       "installedAt": "2026-10-30T13:26:30+00:00",
-      "seenAt": "2026-12-27T09:00:49+00:00"
+      "seenAt": "2026-12-30T08:00:14+00:00"
      },
      "live": true,
      "perf": {
@@ -3984,7 +4054,7 @@
      "installed": {
       "version": "2.6.0",
       "installedAt": "2025-02-06T12:03:46+00:00",
-      "seenAt": "2026-12-27T09:00:45+00:00"
+      "seenAt": "2026-12-30T08:00:10+00:00"
      },
      "live": true,
      "perf": {
@@ -4017,7 +4087,7 @@
      "installed": {
       "version": "1f6734c",
       "installedAt": "2026-06-23T09:48:51+00:00",
-      "seenAt": "2026-12-27T09:00:46+00:00"
+      "seenAt": "2026-12-30T08:00:11+00:00"
      },
      "live": true,
      "perf": {
@@ -4050,7 +4120,7 @@
      "installed": {
       "version": "2.4.1",
       "installedAt": "2023-12-30T00:16:26+00:00",
-      "seenAt": "2026-12-27T09:00:53+00:00"
+      "seenAt": "2026-12-30T08:00:19+00:00"
      },
      "live": true,
      "perf": {
@@ -4083,7 +4153,7 @@
      "installed": {
       "version": "v2.8.2",
       "installedAt": "2026-09-04T16:20:46+00:00",
-      "seenAt": "2026-12-27T09:00:48+00:00"
+      "seenAt": "2026-12-30T08:00:13+00:00"
      },
      "live": true,
      "perf": {
@@ -4096,9 +4166,9 @@
      "releases": [],
      "olderHidden": 0,
      "newerPre": {
-      "tag": "v2.9.265",
-      "date": "2026-12-27T04:30:05Z",
-      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.265"
+      "tag": "v2.9.275",
+      "date": "2026-12-30T02:00:50Z",
+      "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.275"
      },
      "status": "uptodate",
      "reason": "Tu as la dernière version."
@@ -4120,7 +4190,7 @@
      "installed": {
       "version": "1.22.2",
       "installedAt": "2025-11-20T02:38:16+00:00",
-      "seenAt": "2026-12-27T09:00:52+00:00"
+      "seenAt": "2026-12-30T08:00:18+00:00"
      },
      "live": true,
      "perf": {
@@ -4142,7 +4212,7 @@
      "installed": {
       "version": "1.22.2_GIT",
       "installedAt": "2026-06-23T09:50:39+00:00",
-      "seenAt": "2026-12-27T09:00:52+00:00"
+      "seenAt": "2026-12-30T08:00:18+00:00"
      },
      "live": true,
      "perf": {
@@ -4175,7 +4245,7 @@
      "installed": {
       "version": "20250425",
       "installedAt": "2026-06-23T09:50:15+00:00",
-      "seenAt": "2026-12-27T09:00:50+00:00"
+      "seenAt": "2026-12-30T08:00:15+00:00"
      },
      "live": true,
      "perf": {
@@ -4208,7 +4278,7 @@
      "installed": {
       "version": "2.1.0",
       "installedAt": "2026-11-05T22:18:36+00:00",
-      "seenAt": "2026-12-27T09:01:01+00:00"
+      "seenAt": "2026-12-30T08:00:28+00:00"
      },
      "live": true,
      "perf": {
@@ -4241,7 +4311,7 @@
      "installed": {
       "version": "0b11201",
       "installedAt": "2026-08-27T07:15:30+00:00",
-      "seenAt": "2026-12-27T09:00:50+00:00"
+      "seenAt": "2026-12-30T08:00:16+00:00"
      },
      "live": true,
      "perf": {
